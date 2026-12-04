@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" width="780" height="320" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>数形结合示意图</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect width="780" height="320" fill="#ffffff"/>
+<text x="390" y="32" font-size="18" fill="#374151" text-anchor="middle" font-weight="bold">数形结合：|x − 2| = 3 就是“到 2 的距离是 3 的点”</text>
+<line x1="63.99999999999999" y1="170" x2="736.0" y2="170" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="100" y1="164" x2="100" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="100" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">-3</text>
+<line x1="160" y1="164" x2="160" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="160" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">-2</text>
+<line x1="220" y1="164" x2="220" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="220" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">-1</text>
+<line x1="280" y1="164" x2="280" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="280" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">0</text>
+<line x1="340" y1="164" x2="340" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="340" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">1</text>
+<line x1="400" y1="164" x2="400" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="400" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">2</text>
+<line x1="460" y1="164" x2="460" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="460" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">3</text>
+<line x1="520" y1="164" x2="520" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="520" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">4</text>
+<line x1="580" y1="164" x2="580" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="580" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">5</text>
+<line x1="640" y1="164" x2="640" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="640" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">6</text>
+<line x1="700" y1="164" x2="700" y2="176" stroke="#374151" stroke-width="2"/>
+<text x="700" y="198" font-size="15" fill="#374151" text-anchor="middle" font-weight="normal">7</text>
+<circle cx="400" cy="170" r="8" fill="#2563eb"/>
+<text x="400" y="85" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">从 2 出发</text>
+<circle cx="220" cy="170" r="9" fill="#16a34a"/>
+<circle cx="580" cy="170" r="9" fill="#16a34a"/>
+<path d="M400,158 Q310.0,80 220,156" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrO)"/>
+<path d="M400,158 Q490.0,80 580,156" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrO)"/>
+<text x="310.0" y="112" font-size="14" fill="#d97706" text-anchor="middle" font-weight="normal">向左走 3</text>
+<text x="490.0" y="112" font-size="14" fill="#d97706" text-anchor="middle" font-weight="normal">向右走 3</text>
+<text x="220" y="225" font-size="16" fill="#16a34a" text-anchor="middle" font-weight="bold">x = −1</text>
+<text x="580" y="225" font-size="16" fill="#16a34a" text-anchor="middle" font-weight="bold">x = 5</text>
+<rect x="60" y="250" width="320" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="220.0" y="279.9" font-size="14" fill="#374151" text-anchor="middle" font-weight="normal">没有：死记“分两种情况”，常常漏解</text>
+<rect x="400" y="250" width="320" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="560.0" y="279.9" font-size="14" fill="#374151" text-anchor="middle" font-weight="normal">有：画在数轴上，两个解一眼看出</text>
+</svg>
