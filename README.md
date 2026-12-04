@@ -35,6 +35,6 @@
 
 ![共同教育愿景](01-顶层设计/images/双向学习理念.svg)
 
-- [数学思维培养理念与方法论](01-顶层设计/数学思维培养理念与方法论.md)
-- [数学知识与思维融合机制](https://github.com/yinhao131415/knowledge_doc/blob/main/00-顶层设计/数学知识与思维融合机制.md)
+- [数学思维培养理念与方法论](01-顶层设计/README.md#数学思维培养理念与方法论)
+- [数学知识与思维融合机制](https://github.com/yinhao131415/knowledge_doc/blob/main/00-顶层设计/README.md#数学知识与思维融合机制)
 - [AI 内容建设约束](AGENTS.md)
