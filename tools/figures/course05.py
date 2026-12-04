@@ -289,34 +289,45 @@ ask(f, Y + 112, "倒推：5 + 2 = 7 米是全长的 70%，全长 7 ÷ 0.7 = 10 �
 f.save()
 
 # ---- L4 ----
-f = Fig("05-L4-例1", W, 0, "和是 16，积是 60", "两数写成 8+t 和 8−t，积 = 64 − t²（纵轴从 40 开始）")
-tones = ["slate"] * 5
-tones[2] = "green"
-bars(f, 130, 300, [64, 63, 60, 55, 48], ["8×8", "9×7", "10×6", "11×5", "12×4"], 8, 80, 40, tones, 40)
-for i, t in enumerate(range(5)):
-    f.text(130 + i * 120 + 40, 340, f"t = {t}", 12, T["blue"][0])
-ask(f, 364, "64 − t² = 60，t² = 4，t = 2：两数是 10 和 6。", tag="解")
+def pair_table(f, y, pairs, hit, unit=""):
+    """因数对表：上行 a × b，下行 a + b；hit 是命中的那一列。"""
+    cw = min(118, (W - 140) // len(pairs))
+    x0 = 110
+    f.text(x0 - 14, y + 27, "积", 13, MUTED, "end", bold=True)
+    f.text(x0 - 14, y + 79, "和", 13, MUTED, "end", bold=True)
+    for i, (a, b) in enumerate(pairs):
+        tone = "green" if i == hit else "slate"
+        x = x0 + i * cw
+        f.rect(x, y, cw - 8, 42, tone, rx=6, fill=None if i == hit else "#FFFFFF")
+        f.text(x + (cw - 8) / 2, y + 27, f"{a} × {b}", 14, INK, bold=True)
+        f.rect(x, y + 52, cw - 8, 42, tone, rx=6, fill=None if i == hit else "#FFFFFF")
+        f.text(x + (cw - 8) / 2, y + 79, f"{a + b}{unit}", 14, T[tone][0] if i == hit else INK, bold=True)
+
+
+f = Fig("05-L4-例1", W, 0, "和是 16，积是 60", "从积出发：把 60 写成两个正整数相乘，按较小的数从 1 开始列，再看和")
+pair_table(f, 110, [(1, 60), (2, 30), (3, 20), (4, 15), (5, 12), (6, 10)], 5)
+f.text(110, 236, "较小的数再往上试：7、8 不能整除 60，到 8 × 8 = 64 已超过 60，停止。", 13, INK, "start")
+ask(f, 262, "和是 16 的只有 6 × 10：两数是 10 和 6。检验：10 + 6 = 16，10 × 6 = 60。", tag="解")
 f.save()
 
-f = Fig("05-L4-例2", W, 0, "36 米栏杆围花坛，面积 77", "长 + 宽 = 18：写成 9+t 和 9−t，面积 = 81 − t²（按比例画）")
-k = 15
-base = 262
-for x0, (a, b), tone in [(60, (9, 9), "slate"), (270, (10, 8), "slate"), (500, (11, 7), "green")]:
-    box(f, x0, base - b * k, a * k, b * k, tone, rx=0)
-    f.text(x0 + a * k / 2, base - b * k / 2 + 6, f"{a} × {b} = {a * b}", 15, INK, bold=True)
-    f.text(x0 + a * k / 2, base + 22, f"t = {a - 9}", 13, T["blue"][0])
-f.text(500 + 11 * k / 2, base - 7 * k - 12, "面积 77：长 11、宽 7", 13, T["green"][0], bold=True)
-ask(f, base + 48, "81 − t² = 77，t = 2：长 11 米，宽 7 米。检验：(11 + 7) × 2 = 36。", tag="解")
+f = Fig("05-L4-例2", W, 0, "36 米栏杆围花坛，面积 77", "长 + 宽 = 36 ÷ 2 = 18；把 77 写成两个整数相乘，看哪一组的和是 18")
+pair_table(f, 110, [(1, 77), (7, 11)], 1)
+k = 13
+bx, base = 400, 220
+box(f, bx, base - 7 * k, 11 * k, 7 * k, "green", rx=0)
+f.text(bx + 11 * k / 2, base - 7 * k / 2 + 6, "长 11 米，宽 7 米", 14, INK, bold=True)
+f.text(bx + 11 * k / 2, base + 20, "按比例画", 11, MUTED)
+ask(f, 262, "7 × 11 = 77，7 + 11 = 18：长 11 米，宽 7 米。检验：(11 + 7) × 2 = 36。", tag="解")
 f.save()
 
-f = Fig("05-L4-例3", W, 0, "和是 14，积能是 50 吗？", "两数写成 7+t 和 7−t，积 = 49 − t²（纵轴从 25 开始）")
+f = Fig("05-L4-例3", W, 0, "和是 14，积能是 50 吗？", "两个正整数的和是 14：两数越接近，积越大（纵轴从 25 开始）")
 base, k = 300, 8
 y50 = base - (50 - 25) * k
 line(f, 70, y50, 760, y50, T["red"][0], 1.5, "6 4")
 f.text(760, y50 - 8, "积 50：比最大值 49 还大", 12, T["red"][0], "end")
 tones = ["green"] + ["slate"] * 4
 bars(f, 130, base, [49, 48, 45, 40, 33], ["7×7", "8×6", "9×5", "10×4", "11×3"], k, 80, 40, tones, 25)
-ask(f, base + 40, "和为 14 时积最大是 49：50 一定不存在，不用一个个试。", tag="结论")
+ask(f, base + 40, "1 × 13 到 7 × 7 的积是 13、24、33、40、45、48、49：最大 49，积 50 的整数一定不存在。", tag="结论")
 f.save()
 
 # ---- L5 ----
