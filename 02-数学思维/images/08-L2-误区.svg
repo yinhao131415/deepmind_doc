@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 304" width="800" height="304" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>三种算法，只有一种对</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="303" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">三种算法，只有一种对</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">原有 120 升，每分钟流入 8 升、流出 5 升，容量 300 升</text>
+<rect x="32.0" y="96.0" width="237.3" height="120.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="150.7" y="129.9" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">错解一</text>
+<text x="150.7" y="151.3" font-size="14" fill="#1F2937" text-anchor="middle">120 + 8t = 300</text>
+<text x="150.7" y="172.3" font-size="14" fill="#1F2937" text-anchor="middle">t = 22.5 分钟</text>
+<text x="150.7" y="193.3" font-size="14" fill="#1F2937" text-anchor="middle">忘了同时在流出</text>
+<rect x="281.3" y="96.0" width="237.3" height="120.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="400.0" y="140.4" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">错解二</text>
+<text x="400.0" y="161.8" font-size="14" fill="#1F2937" text-anchor="middle">300 ÷ 3 = 100 分钟</text>
+<text x="400.0" y="182.8" font-size="14" fill="#1F2937" text-anchor="middle">忘了原来已有 120 升</text>
+<rect x="530.7" y="96.0" width="237.3" height="120.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="649.3" y="129.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">正解</text>
+<text x="649.3" y="151.3" font-size="14" fill="#1F2937" text-anchor="middle">每分钟净增 3 升</text>
+<text x="649.3" y="172.3" font-size="14" fill="#1F2937" text-anchor="middle">120 + 3t = 300</text>
+<text x="649.3" y="193.3" font-size="14" fill="#1F2937" text-anchor="middle">t = 60 分钟</text>
+<rect x="32.0" y="236.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="247.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="262.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">检验</text>
+<text x="98.0" y="263.0" font-size="14" fill="#1F2937" text-anchor="start">检验：t = 60 时流入 480、流出 300，120 + 480 − 300 = 300。</text>
+</svg>

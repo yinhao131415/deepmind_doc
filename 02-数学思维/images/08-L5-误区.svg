@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" width="800" height="336" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>只用平均人数算，会漏掉最坏情况</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="335" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">只用平均人数算，会漏掉最坏情况</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">费用 = 200 + 8n；纵轴从 400 开始</text>
+<line x1="60.0" y1="140.0" x2="560.0" y2="140.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="60.0" y="132.0" font-size="12" fill="#C2412D" text-anchor="start" font-weight="600">预算 650 元</text>
+<rect x="110.0" y="218.0" width="90.0" height="72.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="155.0" y="210.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">520</text>
+<text x="155.0" y="308.0" font-size="12" fill="#6B7280" text-anchor="middle">40 人</text>
+<rect x="260.0" y="170.0" width="90.0" height="120.0" rx="3" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="305.0" y="162.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">600</text>
+<text x="305.0" y="308.0" font-size="12" fill="#6B7280" text-anchor="middle">50 人（平均）</text>
+<rect x="410.0" y="122.0" width="90.0" height="168.0" rx="3" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="455.0" y="114.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">680</text>
+<text x="455.0" y="308.0" font-size="12" fill="#6B7280" text-anchor="middle">60 人</text>
+<line x1="96.0" y1="290.0" x2="514.0" y2="290.0" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="570.0" y="120.0" width="200.0" height="70.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="670.0" y="150.3" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">错：只算平均</text>
+<text x="670.0" y="170.2" font-size="13" fill="#1F2937" text-anchor="middle">600 元，说“够了”</text>
+<rect x="570.0" y="202.0" width="200.0" height="70.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="670.0" y="232.3" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">如果来 60 人</text>
+<text x="670.0" y="252.2" font-size="13" fill="#1F2937" text-anchor="middle">680 元，超 30 元</text>
+</svg>

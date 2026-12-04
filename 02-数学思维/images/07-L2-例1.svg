@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>网上投票：投票的是谁？</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="349" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">网上投票：投票的是谁？</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">游戏网站上的投票：你每天玩游戏超过 1 小时吗？</text>
+<circle cx="230.0" cy="210.0" r="120" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="230.0" y="115.0" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">全体学生</text>
+<circle cx="300.0" cy="250.0" r="52" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="300.0" y="245.0" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">常上游戏</text>
+<text x="300.0" y="262.0" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">网站的人</text>
+<line x1="354.0" y1="250.0" x2="440.0" y2="250.0" stroke="#B26F12" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="375.0" y="223.0" width="46.0" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="398.0" y="236.3" font-size="12" fill="#B26F12" text-anchor="middle">来投票</text>
+<rect x="450.0" y="118.0" width="318.0" height="80.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="609.0" y="152.9" font-size="15" fill="#B26F12" text-anchor="middle" font-weight="600">投票结果</text>
+<text x="609.0" y="174.3" font-size="14" fill="#1F2937" text-anchor="middle">80% 选“是”</text>
+<rect x="450.0" y="214.0" width="318.0" height="92.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="609.0" y="245.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">问题</text>
+<text x="609.0" y="265.4" font-size="13" fill="#1F2937" text-anchor="middle">投票的人本来就爱玩游戏</text>
+<text x="609.0" y="284.9" font-size="13" fill="#1F2937" text-anchor="middle">不能代表全体学生：结论偏高</text>
+</svg>

@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>预算上限和最坏情境</title><rect x="1" y="1" width="798" height="298" rx="16" fill="white" stroke="#E5E7EB"/><text x="32" y="40" font-size="21" font-weight="700" fill="#1F2937">预算上限和最坏情境</text><line x1="85" y1="235" x2="720" y2="235" stroke="#64748B" stroke-width="2" /><rect x="131.25" y="124.11764705882354" width="70" height="110.88235294117646" rx="1" fill="#EEF3FC" stroke="#2F5FC4"/><text x="166.25" y="114.11764705882354" font-size="14" fill="#1F2937" text-anchor="middle">520</text><text x="166.25" y="258" font-size="13" fill="#1F2937" text-anchor="middle">40人</text><rect x="283.75" y="107.05882352941177" width="70" height="127.94117647058823" rx="1" fill="#EAF6EF" stroke="#23845A"/><text x="318.75" y="97.05882352941177" font-size="14" fill="#1F2937" text-anchor="middle">600</text><text x="318.75" y="258" font-size="13" fill="#1F2937" text-anchor="middle">50人</text><rect x="436.25" y="96.8235294117647" width="70" height="138.1764705882353" rx="1" fill="#EEF3FC" stroke="#2F5FC4"/><text x="471.25" y="86.8235294117647" font-size="14" fill="#1F2937" text-anchor="middle">648</text><text x="471.25" y="258" font-size="13" fill="#1F2937" text-anchor="middle">56人</text><rect x="588.75" y="90" width="70" height="145" rx="1" fill="#EAF6EF" stroke="#23845A"/><text x="623.75" y="80" font-size="14" fill="#1F2937" text-anchor="middle">680</text><text x="623.75" y="258" font-size="13" fill="#1F2937" text-anchor="middle">60人</text><line x1="85" y1="96.39705882352942" x2="720" y2="96.39705882352942" stroke="#C2412D" stroke-width="2" stroke-dasharray="5 4"/><text x="730" y="92.39705882352942" font-size="13" fill="#C2412D" text-anchor="middle">650</text><text x="400" y="285" font-size="15" fill="#1F2937" text-anchor="middle">人数60时超预算30元</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 374" width="800" height="374" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>人数从 40 到 60：预算什么时候不够</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="373" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">人数从 40 到 60：预算什么时候不够</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">费用 = 200 + 8n（纵轴从 500 开始）</text>
+<line x1="80.0" y1="104.0" x2="80.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">40</text>
+<line x1="187.5" y1="104.0" x2="187.5" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="187.5" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">45</text>
+<line x1="295.0" y1="104.0" x2="295.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="295.0" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">50</text>
+<line x1="402.5" y1="104.0" x2="402.5" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="402.5" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">55</text>
+<line x1="510.0" y1="104.0" x2="510.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="510.0" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">60</text>
+<line x1="80.0" y1="314.0" x2="510.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="end">500</text>
+<line x1="80.0" y1="261.5" x2="510.0" y2="261.5" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="265.5" font-size="11" fill="#6B7280" text-anchor="end">550</text>
+<line x1="80.0" y1="209.0" x2="510.0" y2="209.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="213.0" font-size="11" fill="#6B7280" text-anchor="end">600</text>
+<line x1="80.0" y1="156.5" x2="510.0" y2="156.5" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="160.5" font-size="11" fill="#6B7280" text-anchor="end">650</text>
+<line x1="80.0" y1="104.0" x2="510.0" y2="104.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="108.0" font-size="11" fill="#6B7280" text-anchor="end">700</text>
+<line x1="80.0" y1="314.0" x2="524.0" y2="314.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="314.0" x2="80.0" y2="90.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="524.0" y="350.0" font-size="12" fill="#6B7280" text-anchor="end">人数 n</text>
+<text x="88.0" y="98.0" font-size="12" fill="#6B7280" text-anchor="start">费用（元）</text>
+<line x1="80.0" y1="156.5" x2="510.0" y2="156.5" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="86.0" y="148.5" font-size="12" fill="#C2412D" text-anchor="start" font-weight="600">预算 650 元</text>
+<polyline points="80.0,293.0 510.0,125.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="80.0" cy="293.0" r="5" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="424.0" cy="158.6" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="510.0" cy="125.0" r="6" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="379.2" y="168.5" width="89.7" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="424.0" y="181.8" font-size="12" fill="#23845A" text-anchor="middle">56 人：648 元</text>
+<rect x="435.2" y="100.0" width="89.7" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="480.0" y="113.3" font-size="12" fill="#C2412D" text-anchor="middle">60 人：680 元</text>
+<rect x="570.0" y="104.0" width="200.0" height="70.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="124.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">临界值</text>
+<text x="670.0" y="144.4" font-size="13" fill="#1F2937" text-anchor="middle">200 + 8n = 650</text>
+<text x="670.0" y="163.9" font-size="13" fill="#1F2937" text-anchor="middle">n = 56.25</text>
+<rect x="570.0" y="186.0" width="200.0" height="70.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="670.0" y="216.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">人数是整数</text>
+<text x="670.0" y="236.2" font-size="13" fill="#1F2937" text-anchor="middle">最多 56 人</text>
+<rect x="570.0" y="268.0" width="200.0" height="70.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="670.0" y="288.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">超出时</text>
+<text x="670.0" y="308.4" font-size="13" fill="#1F2937" text-anchor="middle">限人数、加预算</text>
+<text x="670.0" y="327.9" font-size="13" fill="#1F2937" text-anchor="middle">或降材料费</text>
+</svg>

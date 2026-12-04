@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>水箱模型具有容量边界</title><rect x="1" y="1" width="798" height="298" rx="16" fill="white" stroke="#E5E7EB"/><text x="32" y="40" font-size="21" font-weight="700" fill="#1F2937">水箱模型具有容量边界</text><line x1="80" y1="240" x2="720" y2="240" stroke="#64748B" stroke-width="2" /><line x1="80" y1="240" x2="80" y2="65" stroke="#64748B" stroke-width="2" /><line x1="80" y1="180" x2="620" y2="90" stroke="#2F5FC4" stroke-width="3" /><line x1="620" y1="90" x2="710" y2="90" stroke="#23845A" stroke-width="3" /><line x1="80" y1="90" x2="710" y2="90" stroke="#C2412D" stroke-width="1" stroke-dasharray="5 4"/><text x="50" y="185" font-size="17" fill="#1F2937" text-anchor="middle">120</text><text x="50" y="95" font-size="17" fill="#1F2937" text-anchor="middle">300</text><text x="620" y="260" font-size="17" fill="#1F2937" text-anchor="middle">60分钟</text><text x="400" y="75" font-size="17" fill="#1F2937" text-anchor="middle">容量上限300升</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 374" width="800" height="374" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>水箱：每分钟净增 3 升</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="373" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">水箱：每分钟净增 3 升</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">V = 120 + 3t；装满后多余的水从溢流口流走</text>
+<line x1="80.0" y1="104.0" x2="80.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="187.5" y1="104.0" x2="187.5" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="187.5" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">20</text>
+<line x1="295.0" y1="104.0" x2="295.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="295.0" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">40</text>
+<line x1="402.5" y1="104.0" x2="402.5" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="402.5" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">60</text>
+<line x1="510.0" y1="104.0" x2="510.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="510.0" y="332.0" font-size="11" fill="#6B7280" text-anchor="middle">80</text>
+<line x1="80.0" y1="314.0" x2="510.0" y2="314.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="80.0" y1="279.0" x2="510.0" y2="279.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="283.0" font-size="11" fill="#6B7280" text-anchor="end">60</text>
+<line x1="80.0" y1="244.0" x2="510.0" y2="244.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="248.0" font-size="11" fill="#6B7280" text-anchor="end">120</text>
+<line x1="80.0" y1="209.0" x2="510.0" y2="209.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="213.0" font-size="11" fill="#6B7280" text-anchor="end">180</text>
+<line x1="80.0" y1="174.0" x2="510.0" y2="174.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="178.0" font-size="11" fill="#6B7280" text-anchor="end">240</text>
+<line x1="80.0" y1="139.0" x2="510.0" y2="139.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="143.0" font-size="11" fill="#6B7280" text-anchor="end">300</text>
+<line x1="80.0" y1="104.0" x2="510.0" y2="104.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="108.0" font-size="11" fill="#6B7280" text-anchor="end">360</text>
+<line x1="80.0" y1="314.0" x2="524.0" y2="314.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="314.0" x2="80.0" y2="90.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="524.0" y="350.0" font-size="12" fill="#6B7280" text-anchor="end">时间 t（分）</text>
+<text x="88.0" y="98.0" font-size="12" fill="#6B7280" text-anchor="start">水量 V（升）</text>
+<line x1="80.0" y1="139.0" x2="510.0" y2="139.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="86.0" y="131.0" font-size="12" fill="#C2412D" text-anchor="start" font-weight="600">容量 300 升</text>
+<polyline points="80.0,244.0 402.5,139.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="402.5,139.0 510.0,139.0" fill="none" stroke="#23845A" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="80.0" cy="244.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="86.0" y="262.0" font-size="11" fill="#2F5FC4" text-anchor="start">120</text>
+<circle cx="187.5" cy="209.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="193.5" y="227.0" font-size="11" fill="#2F5FC4" text-anchor="start">180</text>
+<circle cx="295.0" cy="174.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="301.0" y="192.0" font-size="11" fill="#2F5FC4" text-anchor="start">240</text>
+<circle cx="402.5" cy="139.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="408.5" y="157.0" font-size="11" fill="#2F5FC4" text-anchor="start">300</text>
+<circle cx="402.5" cy="139.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<rect x="570.0" y="104.0" width="200.0" height="70.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="134.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">0 到 60 分钟</text>
+<text x="670.0" y="154.2" font-size="13" fill="#1F2937" text-anchor="middle">V = 120 + 3t</text>
+<rect x="570.0" y="186.0" width="200.0" height="70.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="670.0" y="216.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">60 分钟装满</text>
+<text x="670.0" y="236.2" font-size="13" fill="#1F2937" text-anchor="middle">120 + 3t = 300，t = 60</text>
+<rect x="570.0" y="268.0" width="200.0" height="70.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="670.0" y="288.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">60 分钟以后</text>
+<text x="670.0" y="308.4" font-size="13" fill="#1F2937" text-anchor="middle">V 一直是 300</text>
+<text x="670.0" y="327.9" font-size="13" fill="#1F2937" text-anchor="middle">溢流每分钟 3 升</text>
+</svg>

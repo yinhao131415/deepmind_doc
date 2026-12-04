@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>尝汤：先搅匀再尝</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="349" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">尝汤：先搅匀再尝</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">颜色越深表示越咸；随机抽样就像把汤搅匀</text>
+<rect x="70" y="120" width="180" height="36" fill="#FFF8EC"/>
+<rect x="70" y="156" width="180" height="36" fill="#F6E2BC"/>
+<rect x="70" y="192" width="180" height="36" fill="#EBC587"/>
+<rect x="70" y="228" width="180" height="36" fill="#D9A24F"/>
+<path d="M70,110 V264 Q70,276 82,276 H238 Q250,276 250,264 V110" fill="none" stroke="#1F2937" stroke-width="2"/>
+<ellipse cx="220" cy="128" rx="18" ry="8" fill="#FFFFFF" stroke="#C2412D" stroke-width="2"/>
+<line x1="235.0" y1="124.0" x2="275.0" y2="96.0" stroke="#C2412D" stroke-width="2.5"/>
+<text x="160.0" y="300.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">没搅匀</text>
+<text x="160.0" y="322.0" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">只尝最上面：偏淡</text>
+<rect x="330" y="120" width="180" height="36" fill="#F1D29E"/>
+<rect x="330" y="156" width="180" height="36" fill="#F1D29E"/>
+<rect x="330" y="192" width="180" height="36" fill="#F1D29E"/>
+<rect x="330" y="228" width="180" height="36" fill="#F1D29E"/>
+<path d="M330,110 V264 Q330,276 342,276 H498 Q510,276 510,264 V110" fill="none" stroke="#1F2937" stroke-width="2"/>
+<ellipse cx="480" cy="128" rx="18" ry="8" fill="#FFFFFF" stroke="#23845A" stroke-width="2"/>
+<line x1="495.0" y1="124.0" x2="535.0" y2="96.0" stroke="#23845A" stroke-width="2.5"/>
+<text x="420.0" y="300.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">搅匀了</text>
+<text x="420.0" y="322.0" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">每一勺都像整锅</text>
+<rect x="580.0" y="140.0" width="188.0" height="110.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="674.0" y="170.8" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">对应</text>
+<text x="674.0" y="190.7" font-size="13" fill="#1F2937" text-anchor="middle">随机抽样 = 搅匀</text>
+<text x="674.0" y="210.2" font-size="13" fill="#1F2937" text-anchor="middle">每个人被选中的</text>
+<text x="674.0" y="229.7" font-size="13" fill="#1F2937" text-anchor="middle">机会差不多</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>转盘：红 3 份，蓝 5 份</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="349" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">转盘：红 3 份，蓝 5 份</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">转盘平均分成 8 份，指针停在每一份的机会相同</text>
+<path d="M200,220 L157.9,118.4 A110,110 0 0 1 242.1,118.4 Z" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<path d="M200,220 L242.1,118.4 A110,110 0 0 1 301.6,177.9 Z" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<path d="M200,220 L301.6,177.9 A110,110 0 0 1 301.6,262.1 Z" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<path d="M200,220 L301.6,262.1 A110,110 0 0 1 242.1,321.6 Z" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<path d="M200,220 L242.1,321.6 A110,110 0 0 1 157.9,321.6 Z" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<path d="M200,220 L157.9,321.6 A110,110 0 0 1 98.4,262.1 Z" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<path d="M200,220 L98.4,262.1 A110,110 0 0 1 98.4,177.9 Z" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<path d="M200,220 L98.4,177.9 A110,110 0 0 1 157.9,118.4 Z" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<polygon points="200,106 191,88 209,88" fill="#1F2937"/>
+<circle cx="200.0" cy="220.0" r="5" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<rect x="380.0" y="110.0" width="388.0" height="84.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="574.0" y="146.9" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">转到红色</text>
+<text x="574.0" y="168.3" font-size="14" fill="#1F2937" text-anchor="middle">3 份 ÷ 8 份 = 3/8</text>
+<rect x="380.0" y="206.0" width="388.0" height="84.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="574.0" y="242.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">转到蓝色</text>
+<text x="574.0" y="264.3" font-size="14" fill="#1F2937" text-anchor="middle">5 份 ÷ 8 份 = 5/8</text>
+<text x="574.0" y="316.0" font-size="13" fill="#1F2937" text-anchor="middle">“红色甲赢，蓝色乙赢”不公平；红蓝各 4 份才公平</text>
+</svg>

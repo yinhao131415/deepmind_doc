@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>抛两枚硬币：树状图</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="319" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">抛两枚硬币：树状图</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">先看第一枚，再看第二枚；末端的 4 种结果同样可能</text>
+<text x="70.0" y="236.0" font-size="12" fill="#6B7280" text-anchor="middle">开始</text>
+<circle cx="70.0" cy="210.0" r="6" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<line x1="76.0" y1="210.0" x2="196.0" y2="150.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="214.0" cy="150.0" r="18" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="214.0" y="155.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">正</text>
+<line x1="232.0" y1="150.0" x2="346.0" y2="120.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="364.0" cy="120.0" r="18" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="364.0" y="125.0" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">正</text>
+<rect x="400.0" y="102.0" width="90.0" height="36.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="445.0" y="125.0" font-size="14" fill="#1F2937" text-anchor="middle">正正</text>
+<line x1="232.0" y1="150.0" x2="346.0" y2="180.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="364.0" cy="180.0" r="18" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="364.0" y="185.0" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">反</text>
+<rect x="400.0" y="162.0" width="90.0" height="36.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="445.0" y="185.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">正反</text>
+<line x1="76.0" y1="210.0" x2="196.0" y2="270.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="214.0" cy="270.0" r="18" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="214.0" y="275.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">反</text>
+<line x1="232.0" y1="270.0" x2="346.0" y2="240.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="364.0" cy="240.0" r="18" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="364.0" y="245.0" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">正</text>
+<rect x="400.0" y="222.0" width="90.0" height="36.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="445.0" y="245.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">反正</text>
+<line x1="232.0" y1="270.0" x2="346.0" y2="300.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="364.0" cy="300.0" r="18" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="364.0" y="305.0" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">反</text>
+<rect x="400.0" y="282.0" width="90.0" height="36.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="445.0" y="305.0" font-size="14" fill="#1F2937" text-anchor="middle">反反</text>
+<text x="214.0" y="96.0" font-size="12" fill="#6B7280" text-anchor="middle">第一枚</text>
+<text x="364.0" y="96.0" font-size="12" fill="#6B7280" text-anchor="middle">第二枚</text>
+<rect x="530.0" y="120.0" width="238.0" height="150.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="649.0" y="170.8" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">一正一反</text>
+<text x="649.0" y="190.7" font-size="13" fill="#1F2937" text-anchor="middle">正反、反正：2 种</text>
+<text x="649.0" y="210.2" font-size="13" fill="#1F2937" text-anchor="middle">全部 4 种</text>
+<text x="649.0" y="229.7" font-size="13" fill="#1F2937" text-anchor="middle">可能性 2/4 = 1/2</text>
+</svg>

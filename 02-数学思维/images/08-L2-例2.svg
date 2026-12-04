@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 346" width="800" height="346" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>攒钱买书</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="345" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">攒钱买书</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">已有 30 元，每周得 20 元、花 12 元；想买 70 元的书</text>
+<line x1="50.0" y1="118.0" x2="520.0" y2="118.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50.0" y="110.0" font-size="12" fill="#C2412D" text-anchor="start" font-weight="600">书价 70 元</text>
+<rect x="70.0" y="222.0" width="52.0" height="78.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="96.0" y="214.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">30</text>
+<text x="96.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">第 0 周</text>
+<rect x="147.0" y="201.2" width="52.0" height="98.8" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="173.0" y="193.2" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">38</text>
+<text x="173.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">第 1 周</text>
+<rect x="224.0" y="180.4" width="52.0" height="119.6" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="250.0" y="172.4" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">46</text>
+<text x="250.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">第 2 周</text>
+<rect x="301.0" y="159.6" width="52.0" height="140.4" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="327.0" y="151.6" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">54</text>
+<text x="327.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">第 3 周</text>
+<rect x="378.0" y="138.8" width="52.0" height="161.2" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="404.0" y="130.8" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">62</text>
+<text x="404.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">第 4 周</text>
+<rect x="455.0" y="118.0" width="52.0" height="182.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="481.0" y="110.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">70</text>
+<text x="481.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">第 5 周</text>
+<line x1="56.0" y1="300.0" x2="521.0" y2="300.0" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="570.0" y="104.0" width="200.0" height="64.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="131.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">每周净存</text>
+<text x="670.0" y="151.2" font-size="13" fill="#1F2937" text-anchor="middle">20 − 12 = 8 元</text>
+<rect x="570.0" y="180.0" width="200.0" height="64.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="670.0" y="207.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">关系</text>
+<text x="670.0" y="227.2" font-size="13" fill="#1F2937" text-anchor="middle">钱数 = 30 + 8w</text>
+<rect x="570.0" y="256.0" width="200.0" height="64.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="670.0" y="283.3" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">够买书</text>
+<text x="670.0" y="303.2" font-size="13" fill="#1F2937" text-anchor="middle">30 + 8w = 70，w = 5</text>
+</svg>

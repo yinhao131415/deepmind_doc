@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>包饺子：目标、变量、常量、约束</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="349" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">包饺子：目标、变量、常量、约束</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每人吃 15 个，来 n 个人，一共要包 y 个</text>
+<rect x="32.0" y="96.0" width="175.0" height="70.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="119.5" y="125.9" font-size="15" fill="#6B4FBF" text-anchor="middle" font-weight="600">目标</text>
+<text x="119.5" y="147.3" font-size="14" fill="#1F2937" text-anchor="middle">一共包多少个</text>
+<rect x="219.0" y="96.0" width="175.0" height="70.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="306.5" y="125.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">变量</text>
+<text x="306.5" y="147.3" font-size="14" fill="#1F2937" text-anchor="middle">人数 n、个数 y</text>
+<rect x="406.0" y="96.0" width="175.0" height="70.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="493.5" y="125.9" font-size="15" fill="#B26F12" text-anchor="middle" font-weight="600">常量</text>
+<text x="493.5" y="147.3" font-size="14" fill="#1F2937" text-anchor="middle">每人 15 个</text>
+<rect x="593.0" y="96.0" width="175.0" height="70.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="680.5" y="125.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">约束</text>
+<text x="680.5" y="147.3" font-size="14" fill="#1F2937" text-anchor="middle">n 是正整数</text>
+<rect x="120.0" y="192.0" width="120.0" height="36.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="180.0" y="215.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">人数 n</text>
+<rect x="240.0" y="192.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="284.0" y="215.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="328.0" y="192.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="372.0" y="215.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="416.0" y="192.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="460.0" y="215.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="504.0" y="192.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="548.0" y="215.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">5</text>
+<rect x="592.0" y="192.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="636.0" y="215.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">6</text>
+<rect x="120.0" y="228.0" width="120.0" height="36.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="180.0" y="251.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">个数 y</text>
+<rect x="240.0" y="228.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="284.0" y="251.0" font-size="14" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="328.0" y="228.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="372.0" y="251.0" font-size="14" fill="#1F2937" text-anchor="middle">45</text>
+<rect x="416.0" y="228.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="460.0" y="251.0" font-size="14" fill="#1F2937" text-anchor="middle">60</text>
+<rect x="504.0" y="228.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="548.0" y="251.0" font-size="14" fill="#1F2937" text-anchor="middle">75</text>
+<rect x="592.0" y="228.0" width="88.0" height="36.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="636.0" y="251.0" font-size="14" fill="#1F2937" text-anchor="middle">90</text>
+<rect x="32.0" y="282.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="293.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="308.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">关系</text>
+<text x="98.0" y="309.0" font-size="14" fill="#1F2937" text-anchor="start">关系：y = 15n。每多来 1 个人，多包 15 个。</text>
+</svg>

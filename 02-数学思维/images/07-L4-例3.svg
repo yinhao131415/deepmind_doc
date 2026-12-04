@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 324" width="800" height="324" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>往返的平均速度</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="323" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">往返的平均速度</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每格是 1 小时；去程、回程各 120 千米</text>
+<rect x="60.0" y="120.0" width="90.0" height="60.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="105.0" y="146.0" font-size="12" fill="#1F2937" text-anchor="middle">第 1 时</text>
+<text x="105.0" y="166.0" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">60 千米</text>
+<rect x="156.0" y="120.0" width="90.0" height="60.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="201.0" y="146.0" font-size="12" fill="#1F2937" text-anchor="middle">第 2 时</text>
+<text x="201.0" y="166.0" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">60 千米</text>
+<rect x="252.0" y="120.0" width="90.0" height="60.0" rx="6" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="297.0" y="146.0" font-size="12" fill="#1F2937" text-anchor="middle">第 3 时</text>
+<text x="297.0" y="166.0" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">40 千米</text>
+<rect x="348.0" y="120.0" width="90.0" height="60.0" rx="6" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="393.0" y="146.0" font-size="12" fill="#1F2937" text-anchor="middle">第 4 时</text>
+<text x="393.0" y="166.0" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">40 千米</text>
+<rect x="444.0" y="120.0" width="90.0" height="60.0" rx="6" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="489.0" y="146.0" font-size="12" fill="#1F2937" text-anchor="middle">第 5 时</text>
+<text x="489.0" y="166.0" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">40 千米</text>
+<path d="M60,196 v8 H246 v-8" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="153.0" y="224.0" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">去程 2 时 × 60 = 120 千米</text>
+<path d="M252,196 v8 H534 v-8" fill="none" stroke="#B26F12" stroke-width="1.5"/>
+<text x="393.0" y="224.0" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">回程 3 时 × 40 = 120 千米</text>
+<rect x="570.0" y="104.0" width="198.0" height="130.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="669.0" y="144.8" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">全程平均</text>
+<text x="669.0" y="164.7" font-size="13" fill="#1F2937" text-anchor="middle">240 ÷ 5 = 48</text>
+<text x="669.0" y="184.2" font-size="13" fill="#1F2937" text-anchor="middle">千米/时</text>
+<text x="669.0" y="203.7" font-size="13" fill="#1F2937" text-anchor="middle">不是 (60 + 40) ÷ 2</text>
+<rect x="32.0" y="256.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="267.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="282.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">为什么</text>
+<text x="110.0" y="283.0" font-size="14" fill="#1F2937" text-anchor="start">回程慢，用的时间多，在 5 个小时里占了 3 个小时。</text>
+</svg>

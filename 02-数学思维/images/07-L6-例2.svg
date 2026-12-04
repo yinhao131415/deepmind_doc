@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>背单词：只差一个条件</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="339" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">背单词：只差一个条件</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两组各 20 人，原来水平相近；一周后测同一张单词表</text>
+<rect x="190.0" y="100.0" width="106.0" height="34.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="243.0" y="122.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">A 组</text>
+<rect x="300.0" y="100.0" width="106.0" height="34.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="353.0" y="122.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">B 组</text>
+<rect x="40.0" y="138.0" width="146.0" height="34.0" rx="4" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="113.0" y="160.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">人数</text>
+<rect x="190.0" y="138.0" width="106.0" height="34.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="243.0" y="160.0" font-size="13" fill="#1F2937" text-anchor="middle">20 人</text>
+<rect x="300.0" y="138.0" width="106.0" height="34.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="353.0" y="160.0" font-size="13" fill="#1F2937" text-anchor="middle">20 人</text>
+<rect x="40.0" y="176.0" width="146.0" height="34.0" rx="4" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="113.0" y="198.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">单词表</text>
+<rect x="190.0" y="176.0" width="106.0" height="34.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="243.0" y="198.0" font-size="13" fill="#1F2937" text-anchor="middle">同一张</text>
+<rect x="300.0" y="176.0" width="106.0" height="34.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="353.0" y="198.0" font-size="13" fill="#1F2937" text-anchor="middle">同一张</text>
+<rect x="40.0" y="214.0" width="146.0" height="34.0" rx="4" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="113.0" y="236.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">测试</text>
+<rect x="190.0" y="214.0" width="106.0" height="34.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="243.0" y="236.0" font-size="13" fill="#1F2937" text-anchor="middle">同一份</text>
+<rect x="300.0" y="214.0" width="106.0" height="34.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="353.0" y="236.0" font-size="13" fill="#1F2937" text-anchor="middle">同一份</text>
+<rect x="40.0" y="252.0" width="146.0" height="34.0" rx="4" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="113.0" y="274.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">每天复习 5 分钟</text>
+<rect x="190.0" y="252.0" width="106.0" height="34.0" rx="4" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="243.0" y="274.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">复习</text>
+<rect x="300.0" y="252.0" width="106.0" height="34.0" rx="4" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="353.0" y="274.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">不复习</text>
+<text x="300.0" y="312.0" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">↑ 只有这一行不同</text>
+<line x1="500.0" y1="290.0" x2="700.0" y2="290.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="492.0" y="294.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="500.0" y1="245.0" x2="700.0" y2="245.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="492.0" y="249.0" font-size="11" fill="#6B7280" text-anchor="end">5</text>
+<line x1="500.0" y1="200.0" x2="700.0" y2="200.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="492.0" y="204.0" font-size="11" fill="#6B7280" text-anchor="end">10</text>
+<line x1="500.0" y1="155.0" x2="700.0" y2="155.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="492.0" y="159.0" font-size="11" fill="#6B7280" text-anchor="end">15</text>
+<line x1="500.0" y1="110.0" x2="700.0" y2="110.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="492.0" y="114.0" font-size="11" fill="#6B7280" text-anchor="end">20</text>
+<line x1="500.0" y1="290.0" x2="714.0" y2="290.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="500.0" y1="290.0" x2="500.0" y2="96.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="714.0" y="326.0" font-size="12" fill="#6B7280" text-anchor="end"></text>
+<text x="508.0" y="104.0" font-size="12" fill="#6B7280" text-anchor="start">平均记住（个）</text>
+<rect x="520.0" y="128.0" width="60.0" height="162.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="550.0" y="120.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">18</text>
+<text x="550.0" y="310.0" font-size="12" fill="#6B7280" text-anchor="middle">A 组</text>
+<rect x="620.0" y="182.0" width="60.0" height="108.0" rx="3" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="650.0" y="174.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">12</text>
+<text x="650.0" y="310.0" font-size="12" fill="#6B7280" text-anchor="middle">B 组</text>
+</svg>

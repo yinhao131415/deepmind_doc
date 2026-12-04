@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>中位数要先排序</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">中位数要先排序</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">同样五个数：按记录顺序取中间，和排好序再取中间</text>
+<text x="40.0" y="98.0" font-size="13" fill="#C2412D" text-anchor="start" font-weight="600">错：按记录顺序</text>
+<rect x="40.0" y="110.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="72.0" y="140.0" font-size="16" fill="#1F2937" text-anchor="middle">25</text>
+<rect x="116.0" y="110.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="148.0" y="140.0" font-size="16" fill="#1F2937" text-anchor="middle">22</text>
+<rect x="192.0" y="110.0" width="64.0" height="48.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="224.0" y="140.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">90</text>
+<rect x="268.0" y="110.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="300.0" y="140.0" font-size="16" fill="#1F2937" text-anchor="middle">20</text>
+<rect x="344.0" y="110.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="376.0" y="140.0" font-size="16" fill="#1F2937" text-anchor="middle">23</text>
+<text x="440.0" y="140.0" font-size="14" fill="#C2412D" text-anchor="start" font-weight="600">取到 90：不是中间大小的数</text>
+<text x="40.0" y="198.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">对：从小到大排好</text>
+<rect x="40.0" y="210.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="72.0" y="240.0" font-size="16" fill="#1F2937" text-anchor="middle">20</text>
+<rect x="116.0" y="210.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="148.0" y="240.0" font-size="16" fill="#1F2937" text-anchor="middle">22</text>
+<rect x="192.0" y="210.0" width="64.0" height="48.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="224.0" y="240.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">23</text>
+<rect x="268.0" y="210.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="300.0" y="240.0" font-size="16" fill="#1F2937" text-anchor="middle">25</text>
+<rect x="344.0" y="210.0" width="64.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="376.0" y="240.0" font-size="16" fill="#1F2937" text-anchor="middle">90</text>
+<text x="440.0" y="240.0" font-size="14" fill="#23845A" text-anchor="start" font-weight="600">中位数 23</text>
+</svg>

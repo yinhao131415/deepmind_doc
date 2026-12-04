@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>5 名同学每周的零花钱</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="309" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">5 名同学每周的零花钱</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">单位：元；▲ 标出平均数和中位数的位置</text>
+<line x1="60.0" y1="200.0" x2="540.0" y2="200.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="70.0" y1="195.0" x2="70.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="70.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="127.5" y1="195.0" x2="127.5" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="127.5" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">25</text>
+<line x1="185.0" y1="195.0" x2="185.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="185.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">50</text>
+<line x1="242.5" y1="195.0" x2="242.5" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="242.5" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">75</text>
+<line x1="300.0" y1="195.0" x2="300.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="300.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">100</text>
+<line x1="357.5" y1="195.0" x2="357.5" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="357.5" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">125</text>
+<line x1="415.0" y1="195.0" x2="415.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="415.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">150</text>
+<line x1="472.5" y1="195.0" x2="472.5" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="472.5" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">175</text>
+<line x1="530.0" y1="195.0" x2="530.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="530.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">200</text>
+<circle cx="93.0" cy="191.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="97.6" cy="176.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="104.5" cy="161.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="104.5" cy="146.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="530.0" cy="191.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="97.6" y="132.0" font-size="11" fill="#1F2937" text-anchor="middle">10、12、15、15</text>
+<text x="530.0" y="178.0" font-size="11" fill="#1F2937" text-anchor="middle">200</text>
+<polygon points="185.92,226 178.92,240 192.92,240" fill="#C2412D"/>
+<text x="197.9" y="238.0" font-size="12" fill="#C2412D" text-anchor="start" font-weight="600">平均数 50.4</text>
+<polygon points="104.5,256 97.5,270 111.5,270" fill="#23845A"/>
+<text x="116.5" y="268.0" font-size="12" fill="#23845A" text-anchor="start" font-weight="600">中位数 15</text>
+<rect x="560.0" y="100.0" width="208.0" height="84.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="664.0" y="127.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">平均数 50.4 元</text>
+<text x="664.0" y="147.4" font-size="13" fill="#1F2937" text-anchor="middle">被 200 拉高了</text>
+<text x="664.0" y="166.9" font-size="13" fill="#1F2937" text-anchor="middle">4 个人都不到它</text>
+<rect x="560.0" y="208.0" width="208.0" height="84.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="664.0" y="245.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">中位数 15 元</text>
+<text x="664.0" y="265.2" font-size="13" fill="#1F2937" text-anchor="middle">更像大多数人</text>
+</svg>

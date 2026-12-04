@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344" width="800" height="344" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>骑车上学：最坏情况也来得及</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="343" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">骑车上学：最坏情况也来得及</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">家到学校 3000 米，速度每分钟 200 到 250 米；7:40 出发，8:00 前到</text>
+<line x1="120.0" y1="230.0" x2="708.0" y2="230.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="120.0" y1="225.0" x2="120.0" y2="235.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="120.0" y="252.0" font-size="12" fill="#6B7280" text-anchor="middle">7:40</text>
+<line x1="260.0" y1="225.0" x2="260.0" y2="235.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="260.0" y="252.0" font-size="12" fill="#6B7280" text-anchor="middle">7:45</text>
+<line x1="400.0" y1="225.0" x2="400.0" y2="235.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="400.0" y="252.0" font-size="12" fill="#6B7280" text-anchor="middle">7:50</text>
+<line x1="540.0" y1="225.0" x2="540.0" y2="235.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="540.0" y="252.0" font-size="12" fill="#6B7280" text-anchor="middle">7:55</text>
+<line x1="680.0" y1="225.0" x2="680.0" y2="235.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="680.0" y="252.0" font-size="12" fill="#6B7280" text-anchor="middle">8:00</text>
+<rect x="120.0" y="116.0" width="336.0" height="30.0" rx="4" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="130.0" y="136.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">最快：3000 ÷ 250 = 12 分钟</text>
+<text x="464.0" y="136.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">7:52 到</text>
+<rect x="120.0" y="168.0" width="420.0" height="30.0" rx="4" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="130.0" y="188.0" font-size="13" fill="#B26F12" text-anchor="start" font-weight="600">最慢：3000 ÷ 200 = 15 分钟</text>
+<text x="548.0" y="188.0" font-size="13" fill="#B26F12" text-anchor="start" font-weight="600">7:55 到</text>
+<line x1="680.0" y1="100.0" x2="680.0" y2="236.0" stroke="#C2412D" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="680.0" y="94.0" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">8:00</text>
+<rect x="32.0" y="276.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="287.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="302.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">结论</text>
+<text x="98.0" y="303.0" font-size="14" fill="#1F2937" text-anchor="start">连最慢的情况都在 8:00 前到：这个出发时间是稳妥的。</text>
+</svg>

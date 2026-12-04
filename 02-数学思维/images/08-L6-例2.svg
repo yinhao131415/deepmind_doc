@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 346" width="800" height="346" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>走路上学：误差总是偏同一边</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="345" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">走路上学：误差总是偏同一边</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">按“1200 米、每分钟 80 米”预测 15 分钟；5 天实测（纵轴从 10 开始）</text>
+<line x1="40.0" y1="190.0" x2="530.0" y2="190.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40.0" y="184.0" font-size="12" fill="#C2412D" text-anchor="start" font-weight="600">旧模型 15 分钟</text>
+<line x1="40.0" y1="146.0" x2="530.0" y2="146.0" stroke="#23845A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40.0" y="140.0" font-size="12" fill="#23845A" text-anchor="start" font-weight="600">新模型 17 分钟</text>
+<rect x="170.0" y="146.0" width="50.0" height="154.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="195.0" y="138.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">17</text>
+<text x="195.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">周一</text>
+<rect x="244.0" y="124.0" width="50.0" height="176.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="269.0" y="116.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">18</text>
+<text x="269.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">周二</text>
+<rect x="318.0" y="168.0" width="50.0" height="132.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="343.0" y="160.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">16</text>
+<text x="343.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">周三</text>
+<rect x="392.0" y="146.0" width="50.0" height="154.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="417.0" y="138.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">17</text>
+<text x="417.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">周四</text>
+<rect x="466.0" y="146.0" width="50.0" height="154.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="491.0" y="138.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">17</text>
+<text x="491.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">周五</text>
+<line x1="156.0" y1="300.0" x2="530.0" y2="300.0" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="570.0" y="110.0" width="200.0" height="86.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="670.0" y="138.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">旧模型误差</text>
+<text x="670.0" y="158.4" font-size="13" fill="#1F2937" text-anchor="middle">−2、−3、−1、−2、−2</text>
+<text x="670.0" y="177.9" font-size="13" fill="#1F2937" text-anchor="middle">平均绝对误差 2 分钟</text>
+<rect x="570.0" y="208.0" width="200.0" height="86.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="670.0" y="236.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">加上红绿灯 2 分钟</text>
+<text x="670.0" y="256.4" font-size="13" fill="#1F2937" text-anchor="middle">0、−1、+1、0、0</text>
+<text x="670.0" y="275.9" font-size="13" fill="#1F2937" text-anchor="middle">平均绝对误差 0.4 分钟</text>
+</svg>

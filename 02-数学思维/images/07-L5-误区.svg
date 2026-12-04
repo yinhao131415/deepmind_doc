@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 356" width="800" height="356" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>(3,5) 和 (5,3) 是两种结果</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="355" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">(3,5) 和 (5,3) 是两种结果</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">把两枚骰子涂成红、蓝两色，就能看出谁出了几</text>
+<rect x="40.0" y="93.0" width="136.0" height="22" rx="11.0" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="108.0" y="108.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">错：只数“哪两个数”</text>
+<text x="40.0" y="140.0" font-size="13" fill="#1F2937" text-anchor="start">和为 7：1 和 6、2 和 5、3 和 4</text>
+<text x="40.0" y="166.0" font-size="13" fill="#1F2937" text-anchor="start">和为 8：2 和 6、3 和 5、4 和 4</text>
+<text x="40.0" y="196.0" font-size="13" fill="#C2412D" text-anchor="start" font-weight="600">各 3 种，“一样容易” ✗</text>
+<rect x="330.0" y="93.0" width="124.0" height="22" rx="11.0" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="392.0" y="108.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">对：分清红骰和蓝骰</text>
+<text x="330.0" y="142.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">和为 7</text>
+<rect x="400.0" y="120.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="417.0" y="143.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="440.0" y="120.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="457.0" y="143.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">6</text>
+<rect x="524.0" y="120.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="541.0" y="143.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="564.0" y="120.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="581.0" y="143.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">5</text>
+<rect x="648.0" y="120.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="665.0" y="143.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="688.0" y="120.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="705.0" y="143.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="400.0" y="162.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="417.0" y="185.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="440.0" y="162.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="457.0" y="185.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="524.0" y="162.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="541.0" y="185.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">5</text>
+<rect x="564.0" y="162.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="581.0" y="185.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="648.0" y="162.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="665.0" y="185.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">6</text>
+<rect x="688.0" y="162.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="705.0" y="185.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<text x="330.0" y="242.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">和为 8</text>
+<rect x="400.0" y="220.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="417.0" y="243.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="440.0" y="220.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="457.0" y="243.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">6</text>
+<rect x="524.0" y="220.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="541.0" y="243.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="564.0" y="220.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="581.0" y="243.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">5</text>
+<rect x="648.0" y="220.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="665.0" y="243.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="688.0" y="220.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="705.0" y="243.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="400.0" y="262.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="417.0" y="285.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">5</text>
+<rect x="440.0" y="262.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="457.0" y="285.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="524.0" y="262.0" width="34.0" height="34.0" rx="6" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="541.0" y="285.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">6</text>
+<rect x="564.0" y="262.0" width="34.0" height="34.0" rx="6" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="581.0" y="285.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<text x="330.0" y="330.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">6 种对 5 种：(4,4) 只有一种</text>
+</svg>

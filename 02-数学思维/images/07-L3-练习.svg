@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>跳绳成绩：平均数被 30 拉低了</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="309" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">跳绳成绩：平均数被 30 拉低了</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">7 名同学一分钟跳绳（次）；▲ 标出平均数和中位数</text>
+<line x1="60.0" y1="200.0" x2="540.0" y2="200.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="70.0" y1="195.0" x2="70.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="70.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">20</text>
+<line x1="114.0" y1="195.0" x2="114.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="114.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">30</text>
+<line x1="158.0" y1="195.0" x2="158.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="158.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">40</text>
+<line x1="202.0" y1="195.0" x2="202.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="202.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">50</text>
+<line x1="246.0" y1="195.0" x2="246.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="246.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">60</text>
+<line x1="290.0" y1="195.0" x2="290.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="290.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">70</text>
+<line x1="334.0" y1="195.0" x2="334.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="334.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">80</text>
+<line x1="378.0" y1="195.0" x2="378.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="378.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">90</text>
+<line x1="422.0" y1="195.0" x2="422.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="422.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">100</text>
+<line x1="466.0" y1="195.0" x2="466.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="466.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">110</text>
+<line x1="510.0" y1="195.0" x2="510.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="510.0" y="220.0" font-size="11" fill="#6B7280" text-anchor="middle">120</text>
+<circle cx="114.0" cy="191.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="413.2" cy="191.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="430.8" cy="191.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="444.0" cy="176.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="466.0" cy="191.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="474.8" cy="176.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="488.0" cy="191.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<polygon points="404.40000000000003,226 397.40000000000003,240 411.40000000000003,240" fill="#C2412D"/>
+<text x="392.4" y="238.0" font-size="12" fill="#C2412D" text-anchor="end" font-weight="600">平均数 96</text>
+<polygon points="444.00000000000006,256 437.00000000000006,270 451.00000000000006,270" fill="#23845A"/>
+<text x="456.0" y="268.0" font-size="12" fill="#23845A" text-anchor="start" font-weight="600">中位数 105</text>
+<rect x="560.0" y="100.0" width="208.0" height="84.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="664.0" y="127.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">7 个数</text>
+<text x="664.0" y="147.4" font-size="13" fill="#1F2937" text-anchor="middle">672 ÷ 7 = 96</text>
+<text x="664.0" y="166.9" font-size="13" fill="#1F2937" text-anchor="middle">第 4 个：105</text>
+<rect x="560.0" y="208.0" width="208.0" height="84.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="664.0" y="235.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">加入 108 后</text>
+<text x="664.0" y="255.4" font-size="13" fill="#1F2937" text-anchor="middle">780 ÷ 8 = 97.5</text>
+<text x="664.0" y="274.9" font-size="13" fill="#1F2937" text-anchor="middle">(105 + 108) ÷ 2 = 106.5</text>
+</svg>

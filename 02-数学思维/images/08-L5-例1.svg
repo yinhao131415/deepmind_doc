@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>春游带水：最坏情况不够</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">春游带水：最坏情况不够</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">30 人，每人喝 1 到 1.5 升；准备了 40 升</text>
+<line x1="70.0" y1="170.0" x2="736.0" y2="170.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="165.0" x2="80.0" y2="175.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="80.0" y="192.0" font-size="12" fill="#6B7280" text-anchor="middle">25</text>
+<line x1="208.0" y1="165.0" x2="208.0" y2="175.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="208.0" y="192.0" font-size="12" fill="#6B7280" text-anchor="middle">30</text>
+<line x1="336.0" y1="165.0" x2="336.0" y2="175.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="336.0" y="192.0" font-size="12" fill="#6B7280" text-anchor="middle">35</text>
+<line x1="464.0" y1="165.0" x2="464.0" y2="175.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="464.0" y="192.0" font-size="12" fill="#6B7280" text-anchor="middle">40</text>
+<line x1="592.0" y1="165.0" x2="592.0" y2="175.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="592.0" y="192.0" font-size="12" fill="#6B7280" text-anchor="middle">45</text>
+<line x1="720.0" y1="165.0" x2="720.0" y2="175.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="720.0" y="192.0" font-size="12" fill="#6B7280" text-anchor="middle">50</text>
+<text x="736.0" y="210.0" font-size="12" fill="#6B7280" text-anchor="end">需要的水（升）</text>
+<rect x="208.0" y="124.0" width="256.0" height="26.0" rx="0" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="464.0" y="124.0" width="128.0" height="26.0" rx="0" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="336.0" y="142.0" font-size="12" fill="#23845A" text-anchor="middle" font-weight="600">40 升够用</text>
+<text x="528.0" y="142.0" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">不够</text>
+<line x1="464.0" y1="100.0" x2="464.0" y2="176.0" stroke="#2F5FC4" stroke-width="2"/>
+<text x="464.0" y="92.0" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">准备 40 升</text>
+<text x="208.0" y="114.0" font-size="12" fill="#6B7280" text-anchor="middle">最好 30</text>
+<text x="592.0" y="114.0" font-size="12" fill="#6B7280" text-anchor="middle">最坏 45</text>
+<rect x="32.0" y="232.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="243.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="258.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">临界</text>
+<text x="98.0" y="259.0" font-size="14" fill="#1F2937" text-anchor="start">临界值：40 ÷ 30 ≈ 1.33 升。每人喝得比这多，水就不够。</text>
+</svg>

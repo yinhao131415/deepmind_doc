@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 348" width="800" height="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>目标变了，要的量也变</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="347" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">目标变了，要的量也变</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">同样是全家包饺子，问的问题不同</text>
+<rect x="125.0" y="92.0" width="170.0" height="24" rx="12.0" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="210.0" y="109.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">目标一：一共包多少个？</text>
+<rect x="32.0" y="126.0" width="356.0" height="110.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="210.0" y="165.4" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">需要的量</text>
+<text x="210.0" y="186.8" font-size="14" fill="#1F2937" text-anchor="middle">人数</text>
+<text x="210.0" y="207.8" font-size="14" fill="#1F2937" text-anchor="middle">每人吃几个（15 个）</text>
+<text x="210.0" y="260.0" font-size="13" fill="#6B7280" text-anchor="middle">包的速度用不上</text>
+<rect x="512.0" y="92.0" width="156.0" height="24" rx="12.0" fill="#6B4FBF" stroke="#6B4FBF" stroke-width="1"/>
+<text x="590.0" y="109.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">目标二：多久能包完？</text>
+<rect x="412.0" y="126.0" width="356.0" height="110.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="590.0" y="154.9" font-size="15" fill="#6B4FBF" text-anchor="middle" font-weight="600">需要的量</text>
+<text x="590.0" y="176.3" font-size="14" fill="#1F2937" text-anchor="middle">一共要包几个</text>
+<text x="590.0" y="197.3" font-size="14" fill="#1F2937" text-anchor="middle">几个人一起包</text>
+<text x="590.0" y="218.3" font-size="14" fill="#1F2937" text-anchor="middle">每人每分钟包几个</text>
+<text x="590.0" y="260.0" font-size="13" fill="#6B7280" text-anchor="middle">只知道每人吃 15 个不够</text>
+<rect x="32.0" y="280.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="291.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="306.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">记住</text>
+<text x="98.0" y="307.0" font-size="14" fill="#1F2937" text-anchor="start">先定目标，再挑变量；和目标无关的信息可以先放一边。</text>
+</svg>

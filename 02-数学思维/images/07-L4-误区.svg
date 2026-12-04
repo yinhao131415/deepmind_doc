@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>跷跷板：平均分靠近人多的一边</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="309" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">跷跷板：平均分靠近人多的一边</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每块代表 10 个人；支点在 79 分时两边平衡</text>
+<line x1="70.0" y1="250.0" x2="530.0" y2="250.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="245.0" x2="80.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="80.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">70</text>
+<line x1="124.0" y1="245.0" x2="124.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="124.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">72</text>
+<line x1="168.0" y1="245.0" x2="168.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="168.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">74</text>
+<line x1="212.0" y1="245.0" x2="212.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="212.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">76</text>
+<line x1="256.0" y1="245.0" x2="256.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="256.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">78</text>
+<line x1="300.0" y1="245.0" x2="300.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="300.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">80</text>
+<line x1="344.0" y1="245.0" x2="344.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="344.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">82</text>
+<line x1="388.0" y1="245.0" x2="388.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="388.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">84</text>
+<line x1="432.0" y1="245.0" x2="432.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="432.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">86</text>
+<line x1="476.0" y1="245.0" x2="476.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="476.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">88</text>
+<line x1="520.0" y1="245.0" x2="520.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="520.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">90</text>
+<line x1="124.0" y1="216.0" x2="476.0" y2="216.0" stroke="#1F2937" stroke-width="3"/>
+<rect x="172.0" y="186.0" width="36.0" height="28.0" rx="3" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="172.0" y="156.0" width="36.0" height="28.0" rx="3" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="172.0" y="126.0" width="36.0" height="28.0" rx="3" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="190.0" y="116.0" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">乙班 30 人</text>
+<rect x="392.0" y="186.0" width="36.0" height="28.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="392.0" y="156.0" width="36.0" height="28.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="410.0" y="146.0" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">甲班 20 人</text>
+<polygon points="278,219 264,246 292,246" fill="#23845A"/>
+<text x="278.0" y="290.0" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">79 ✓</text>
+<line x1="300.0" y1="100.0" x2="300.0" y2="246.0" stroke="#C2412D" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="306.0" y="112.0" font-size="12" fill="#C2412D" text-anchor="start">80 ✗</text>
+<rect x="560.0" y="100.0" width="208.0" height="84.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="664.0" y="127.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">总分 ÷ 总人数</text>
+<text x="664.0" y="147.4" font-size="13" fill="#1F2937" text-anchor="middle">1700 + 2250 = 3950</text>
+<text x="664.0" y="166.9" font-size="13" fill="#1F2937" text-anchor="middle">3950 ÷ 50 = 79</text>
+<rect x="560.0" y="208.0" width="208.0" height="84.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="664.0" y="235.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">(85 + 75) ÷ 2 = 80</text>
+<text x="664.0" y="255.4" font-size="13" fill="#1F2937" text-anchor="middle">把两班当成</text>
+<text x="664.0" y="274.9" font-size="13" fill="#1F2937" text-anchor="middle">一样多人</text>
+</svg>

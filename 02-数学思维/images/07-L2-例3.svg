@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>全校 24 个班，每班抽签选 2 人</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="319" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">全校 24 个班，每班抽签选 2 人</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每个方框是一个班，橙点是抽中的同学</text>
+<text x="78.0" y="134.0" font-size="13" fill="#1F2937" text-anchor="end" font-weight="600">七年级</text>
+<rect x="92.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="116.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">1 班</text>
+<circle cx="107.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="125.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="148.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="172.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">2 班</text>
+<circle cx="163.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="181.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="204.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="228.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">3 班</text>
+<circle cx="219.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="237.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="260.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="284.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">4 班</text>
+<circle cx="275.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="293.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="316.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="340.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">5 班</text>
+<circle cx="331.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="349.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="372.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="396.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">6 班</text>
+<circle cx="387.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="405.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="428.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="452.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">7 班</text>
+<circle cx="443.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="461.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="484.0" y="100.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="508.0" y="118.0" font-size="10" fill="#6B7280" text-anchor="middle">8 班</text>
+<circle cx="499.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="517.0" cy="136.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="78.0" y="200.0" font-size="13" fill="#1F2937" text-anchor="end" font-weight="600">八年级</text>
+<rect x="92.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="116.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">1 班</text>
+<circle cx="107.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="125.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="148.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="172.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">2 班</text>
+<circle cx="163.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="181.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="204.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="228.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">3 班</text>
+<circle cx="219.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="237.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="260.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="284.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">4 班</text>
+<circle cx="275.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="293.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="316.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="340.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">5 班</text>
+<circle cx="331.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="349.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="372.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="396.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">6 班</text>
+<circle cx="387.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="405.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="428.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="452.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">7 班</text>
+<circle cx="443.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="461.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="484.0" y="166.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="508.0" y="184.0" font-size="10" fill="#6B7280" text-anchor="middle">8 班</text>
+<circle cx="499.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="517.0" cy="202.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="78.0" y="266.0" font-size="13" fill="#1F2937" text-anchor="end" font-weight="600">九年级</text>
+<rect x="92.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="116.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">1 班</text>
+<circle cx="107.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="125.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="148.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="172.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">2 班</text>
+<circle cx="163.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="181.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="204.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="228.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">3 班</text>
+<circle cx="219.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="237.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="260.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="284.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">4 班</text>
+<circle cx="275.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="293.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="316.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="340.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">5 班</text>
+<circle cx="331.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="349.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="372.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="396.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">6 班</text>
+<circle cx="387.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="405.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="428.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="452.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">7 班</text>
+<circle cx="443.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="461.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="484.0" y="232.0" width="48.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="508.0" y="250.0" font-size="10" fill="#6B7280" text-anchor="middle">8 班</text>
+<circle cx="499.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="517.0" cy="268.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="560.0" y="112.0" width="208.0" height="150.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="664.0" y="162.8" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">样本</text>
+<text x="664.0" y="182.7" font-size="13" fill="#1F2937" text-anchor="middle">24 × 2 = 48 人</text>
+<text x="664.0" y="202.2" font-size="13" fill="#1F2937" text-anchor="middle">每个年级、每个班</text>
+<text x="664.0" y="221.7" font-size="13" fill="#1F2937" text-anchor="middle">都有人被选到</text>
+</svg>
