@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>有序枚举与停止条件</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">有序枚举与停止条件</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">宽 a 从 1 开始增加，a×a 超过 48 时停止</text>
+<rect x="60.0" y="92.0" width="150.0" height="30.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="135.0" y="112.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">宽 a</text>
+<rect x="210.0" y="92.0" width="150.0" height="30.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="285.0" y="112.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">48 ÷ a</text>
+<rect x="360.0" y="92.0" width="150.0" height="30.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="435.0" y="112.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">长 b</text>
+<rect x="510.0" y="92.0" width="150.0" height="30.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="585.0" y="112.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">周长</text>
+<rect x="60.0" y="122.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="135.0" y="142.0" font-size="13" fill="#1F2937" text-anchor="middle">1</text>
+<rect x="210.0" y="122.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="285.0" y="142.0" font-size="13" fill="#1F2937" text-anchor="middle">48</text>
+<rect x="360.0" y="122.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="435.0" y="142.0" font-size="13" fill="#1F2937" text-anchor="middle">48</text>
+<rect x="510.0" y="122.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="585.0" y="142.0" font-size="13" fill="#1F2937" text-anchor="middle">98</text>
+<rect x="60.0" y="152.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="135.0" y="172.0" font-size="13" fill="#1F2937" text-anchor="middle">2</text>
+<rect x="210.0" y="152.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="285.0" y="172.0" font-size="13" fill="#1F2937" text-anchor="middle">24</text>
+<rect x="360.0" y="152.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="435.0" y="172.0" font-size="13" fill="#1F2937" text-anchor="middle">24</text>
+<rect x="510.0" y="152.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="585.0" y="172.0" font-size="13" fill="#1F2937" text-anchor="middle">52</text>
+<rect x="60.0" y="182.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="135.0" y="202.0" font-size="13" fill="#1F2937" text-anchor="middle">3</text>
+<rect x="210.0" y="182.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="285.0" y="202.0" font-size="13" fill="#1F2937" text-anchor="middle">16</text>
+<rect x="360.0" y="182.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="435.0" y="202.0" font-size="13" fill="#1F2937" text-anchor="middle">16</text>
+<rect x="510.0" y="182.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="585.0" y="202.0" font-size="13" fill="#1F2937" text-anchor="middle">38</text>
+<rect x="60.0" y="212.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="135.0" y="232.0" font-size="13" fill="#1F2937" text-anchor="middle">4</text>
+<rect x="210.0" y="212.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="285.0" y="232.0" font-size="13" fill="#1F2937" text-anchor="middle">12</text>
+<rect x="360.0" y="212.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="435.0" y="232.0" font-size="13" fill="#1F2937" text-anchor="middle">12</text>
+<rect x="510.0" y="212.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="585.0" y="232.0" font-size="13" fill="#1F2937" text-anchor="middle">32</text>
+<rect x="60.0" y="242.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="135.0" y="262.0" font-size="13" fill="#6B7280" text-anchor="middle">5</text>
+<rect x="210.0" y="242.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="285.0" y="262.0" font-size="13" fill="#6B7280" text-anchor="middle">9.6</text>
+<rect x="360.0" y="242.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="435.0" y="262.0" font-size="13" fill="#6B7280" text-anchor="middle">不整除</text>
+<rect x="510.0" y="242.0" width="150.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="585.0" y="262.0" font-size="13" fill="#6B7280" text-anchor="middle">—</text>
+<rect x="60.0" y="272.0" width="150.0" height="30.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="135.0" y="292.0" font-size="13" fill="#1F2937" text-anchor="middle">6</text>
+<rect x="210.0" y="272.0" width="150.0" height="30.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="285.0" y="292.0" font-size="13" fill="#1F2937" text-anchor="middle">8</text>
+<rect x="360.0" y="272.0" width="150.0" height="30.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="435.0" y="292.0" font-size="13" fill="#1F2937" text-anchor="middle">8</text>
+<rect x="510.0" y="272.0" width="150.0" height="30.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="585.0" y="292.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">28</text>
+<rect x="60.0" y="302.0" width="150.0" height="30.0" rx="0" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="135.0" y="322.0" font-size="13" fill="#1F2937" text-anchor="middle">7</text>
+<rect x="210.0" y="302.0" width="150.0" height="30.0" rx="0" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="285.0" y="322.0" font-size="13" fill="#1F2937" text-anchor="middle">7×7=49&gt;48</text>
+<rect x="360.0" y="302.0" width="150.0" height="30.0" rx="0" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="435.0" y="322.0" font-size="13" fill="#1F2937" text-anchor="middle">停止</text>
+<rect x="510.0" y="302.0" width="150.0" height="30.0" rx="0" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="585.0" y="322.0" font-size="13" fill="#1F2937" text-anchor="middle"></text>
+<text x="672.0" y="292.0" font-size="12" fill="#23845A" text-anchor="start" font-weight="600">← 周长最小</text>
+</svg>

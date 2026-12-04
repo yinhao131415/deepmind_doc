@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" width="800" height="336" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>有些操作不能唯一撤销</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="335" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">有些操作不能唯一撤销</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">左边是可能的原数，右边是运算结果</text>
+<rect x="32.0" y="92.0" width="234.7" height="216.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="116.9" y="102.5" width="64.9" height="23" rx="11.5" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="149.3" y="118.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">× 3 + 7</text>
+<circle cx="82.0" cy="200.0" r="16" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="82.0" y="205.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">11</text>
+<line x1="100.0" y1="200.0" x2="194.7" y2="200.0" stroke="#23845A" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="216.7" cy="200.0" r="20" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<text x="216.7" y="205.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">40</text>
+<text x="149.3" y="292.0" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">原数：唯一</text>
+<rect x="282.7" y="92.0" width="234.7" height="216.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="379.0" y="102.5" width="42.0" height="23" rx="11.5" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="400.0" y="118.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">平方</text>
+<circle cx="332.7" cy="180.0" r="16" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="332.7" y="185.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">5</text>
+<line x1="350.7" y1="180.0" x2="445.3" y2="200.0" stroke="#B26F12" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="332.7" cy="220.0" r="16" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="332.7" y="225.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">−5</text>
+<line x1="350.7" y1="220.0" x2="445.3" y2="200.0" stroke="#B26F12" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="467.3" cy="200.0" r="20" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="467.3" y="205.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">25</text>
+<text x="400.0" y="292.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">原数：两个</text>
+<rect x="533.3" y="92.0" width="234.7" height="216.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="618.2" y="102.5" width="64.9" height="23" rx="11.5" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="650.7" y="118.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">× 0 + 3</text>
+<circle cx="583.3" cy="140.0" r="16" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="583.3" y="145.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<line x1="601.3" y1="140.0" x2="696.0" y2="200.0" stroke="#C2412D" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="583.3" cy="180.0" r="16" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="583.3" y="185.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<line x1="601.3" y1="180.0" x2="696.0" y2="200.0" stroke="#C2412D" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="583.3" cy="220.0" r="16" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="583.3" y="225.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">−7</text>
+<line x1="601.3" y1="220.0" x2="696.0" y2="200.0" stroke="#C2412D" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="583.3" cy="260.0" r="16" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="583.3" y="265.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">…</text>
+<line x1="601.3" y1="260.0" x2="696.0" y2="200.0" stroke="#C2412D" stroke-width="1.5" marker-end="url(#ah)"/>
+<circle cx="718.0" cy="200.0" r="20" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="718.0" y="205.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<text x="650.7" y="292.0" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">原数：无法确定</text>
+</svg>
