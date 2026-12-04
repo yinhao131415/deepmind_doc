@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>逆向思维</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="419" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">逆向思维</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">从目标或结论出发往回推，或者把一个过程反过来想</text>
+<text x="32.0" y="104.0" font-size="14" fill="#1F2937" text-anchor="start">例：一个数先乘 3 再减 5，结果是 16，求这个数。</text>
+<rect x="32.0" y="144.5" width="55.0" height="23" rx="11.5" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1"/>
+<text x="59.5" y="160.7" font-size="13" fill="#475569" text-anchor="middle" font-weight="600">顺着想</text>
+<rect x="150.0" y="132.0" width="120.0" height="48.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="210.0" y="163.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">?</text>
+<rect x="380.0" y="132.0" width="120.0" height="48.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="440.0" y="163.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">?</text>
+<rect x="610.0" y="132.0" width="120.0" height="48.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="670.0" y="163.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">16</text>
+<line x1="276.0" y1="156.0" x2="374.0" y2="156.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="306.6" y="145.5" width="36.9" height="21.0" rx="4" fill="#FFFFFF"/>
+<text x="325.0" y="161.0" font-size="14" fill="#1F2937" text-anchor="middle">× 3</text>
+<line x1="506.0" y1="156.0" x2="604.0" y2="156.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="536.6" y="145.5" width="36.9" height="21.0" rx="4" fill="#FFFFFF"/>
+<text x="555.0" y="161.0" font-size="14" fill="#1F2937" text-anchor="middle">− 5</text>
+<rect x="32.0" y="226.5" width="55.0" height="23" rx="11.5" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="59.5" y="242.7" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">倒着想</text>
+<rect x="150.0" y="214.0" width="120.0" height="48.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="210.0" y="245.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">7</text>
+<rect x="380.0" y="214.0" width="120.0" height="48.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="440.0" y="245.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">21</text>
+<rect x="610.0" y="214.0" width="120.0" height="48.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="245.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">16</text>
+<line x1="374.0" y1="238.0" x2="276.0" y2="238.0" stroke="#2F5FC4" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="306.6" y="227.5" width="36.9" height="21.0" rx="4" fill="#FFFFFF"/>
+<text x="325.0" y="243.0" font-size="14" fill="#2F5FC4" text-anchor="middle">÷ 3</text>
+<line x1="604.0" y1="238.0" x2="506.0" y2="238.0" stroke="#2F5FC4" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="539.4" y="227.5" width="31.3" height="21.0" rx="4" fill="#FFFFFF"/>
+<text x="555.0" y="243.0" font-size="14" fill="#2F5FC4" text-anchor="middle">+ 5</text>
+<text x="400.0" y="290.0" font-size="13" fill="#B26F12" text-anchor="middle">每一步换成反操作：× 变 ÷，− 变 +，顺序也倒过来</text>
+<rect x="32.0" y="306.0" width="360.0" height="86.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="46.0" y="315.0" width="88.0" height="22" rx="11.0" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1"/>
+<text x="90.0" y="330.3" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">没有这种思维</text>
+<text x="46.0" y="356.0" font-size="14" fill="#1F2937" text-anchor="start">一个数一个数地试，</text>
+<text x="46.0" y="377.0" font-size="14" fill="#1F2937" text-anchor="start">试到 7 才对上</text>
+<rect x="408.0" y="306.0" width="360.0" height="86.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="422.0" y="315.0" width="76.0" height="22" rx="11.0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="460.0" y="330.3" font-size="12" fill="#23845A" text-anchor="middle" font-weight="600">有这种思维</text>
+<text x="422.0" y="356.0" font-size="14" fill="#1F2937" text-anchor="start">从 16 倒着走：+5 得 21，÷3 得 7。</text>
+<text x="422.0" y="377.0" font-size="14" fill="#1F2937" text-anchor="start">证明题也是：先想“要证它，需要什么”</text>
+</svg>

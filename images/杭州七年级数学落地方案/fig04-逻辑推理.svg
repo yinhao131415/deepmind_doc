@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 436" width="800" height="436" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>逻辑推理</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="435" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">逻辑推理</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">从已知条件出发，每一步都有依据地得到结论</text>
+<line x1="64" y1="250" x2="224.0" y2="250.0" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round"/>
+<text x="238.0" y="255.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">A</text>
+<line x1="64" y1="250" x2="118.7" y2="99.6" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round"/>
+<text x="132.7" y="110.6" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">C</text>
+<line x1="64" y1="250" x2="195.1" y2="158.2" stroke="#2F5FC4" stroke-width="2.5" stroke-linecap="round"/>
+<text x="206.5" y="155.2" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">B</text>
+<text x="50.0" y="256.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">O</text>
+<path d="M108.0,250.0 A44,44 0 0 0 100.0,224.8" fill="none" stroke="#2F5FC4" stroke-width="1.8"/>
+<path d="M106.6,220.2 A52,52 0 0 0 81.8,201.1" fill="none" stroke="#2F5FC4" stroke-width="1.8"/>
+<text x="134.9" y="235.2" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">35°</text>
+<text x="160.0" y="290.0" font-size="13" fill="#6B7280" text-anchor="middle">OB 平分 ∠AOC，∠BOC = 35°，求 ∠AOC</text>
+<rect x="340.0" y="98.0" width="428.0" height="48.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="356.0" y="128.0" font-size="15" fill="#1F2937" text-anchor="start">因为 OB 平分 ∠AOC</text>
+<rect x="678.0" y="111.0" width="76.0" height="22" rx="11.0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1"/>
+<text x="716.0" y="126.3" font-size="12" fill="#475569" text-anchor="middle" font-weight="600">依据：已知</text>
+<line x1="380.0" y1="148.0" x2="380.0" y2="162.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="340.0" y="164.0" width="428.0" height="48.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="356.0" y="194.0" font-size="15" fill="#1F2937" text-anchor="start">所以 ∠AOC = 2∠BOC</text>
+<rect x="618.0" y="177.0" width="136.0" height="22" rx="11.0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="686.0" y="192.3" font-size="12" fill="#B26F12" text-anchor="middle" font-weight="600">依据：角平分线的定义</text>
+<line x1="380.0" y1="214.0" x2="380.0" y2="228.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="340.0" y="230.0" width="428.0" height="48.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="356.0" y="260.0" font-size="15" fill="#1F2937" text-anchor="start" font-weight="600">= 2 × 35° = 70°</text>
+<rect x="678.0" y="243.0" width="76.0" height="22" rx="11.0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="716.0" y="258.3" font-size="12" fill="#23845A" text-anchor="middle" font-weight="600">依据：计算</text>
+<text x="554.0" y="304.0" font-size="13" fill="#B26F12" text-anchor="middle">右边的“依据”就是推理和“答案对”的区别</text>
+<rect x="32.0" y="322.0" width="360.0" height="86.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="46.0" y="331.0" width="88.0" height="22" rx="11.0" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1"/>
+<text x="90.0" y="346.3" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">没有这种思维</text>
+<text x="46.0" y="372.0" font-size="14" fill="#1F2937" text-anchor="start">直接写 70°，</text>
+<text x="46.0" y="393.0" font-size="14" fill="#1F2937" text-anchor="start">或者用量角器量出来</text>
+<rect x="408.0" y="322.0" width="360.0" height="86.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="422.0" y="331.0" width="76.0" height="22" rx="11.0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="460.0" y="346.3" font-size="12" fill="#23845A" text-anchor="middle" font-weight="600">有这种思维</text>
+<text x="422.0" y="372.0" font-size="14" fill="#1F2937" text-anchor="start">每一步都写出依据：</text>
+<text x="422.0" y="393.0" font-size="14" fill="#1F2937" text-anchor="start">已知 → 定义 → 结论</text>
+</svg>
