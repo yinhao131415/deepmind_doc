@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 324" width="800" height="324" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>允许重复时：分三步相乘</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="323" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">允许重复时：分三步相乘</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">仍要求三位偶数，数字可以重复使用</text>
+<rect x="70.0" y="100.0" width="170.0" height="100.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="155.0" y="134.4" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">百位</text>
+<text x="155.0" y="155.8" font-size="14" fill="#1F2937" text-anchor="middle">4 种</text>
+<text x="155.0" y="176.8" font-size="14" fill="#1F2937" text-anchor="middle">1、2、3、4</text>
+<text x="270.0" y="158.0" font-size="24" fill="#1F2937" text-anchor="middle" font-weight="600">×</text>
+<rect x="300.0" y="100.0" width="170.0" height="100.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="385.0" y="134.4" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">十位</text>
+<text x="385.0" y="155.8" font-size="14" fill="#1F2937" text-anchor="middle">5 种</text>
+<text x="385.0" y="176.8" font-size="14" fill="#1F2937" text-anchor="middle">0–4 都可以</text>
+<text x="500.0" y="158.0" font-size="24" fill="#1F2937" text-anchor="middle" font-weight="600">×</text>
+<rect x="530.0" y="100.0" width="170.0" height="100.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="615.0" y="134.4" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">个位</text>
+<text x="615.0" y="155.8" font-size="14" fill="#1F2937" text-anchor="middle">3 种</text>
+<text x="615.0" y="176.8" font-size="14" fill="#1F2937" text-anchor="middle">0、2、4</text>
+<rect x="200.0" y="222.0" width="400.0" height="52.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="254.5" font-size="18" fill="#1F2937" text-anchor="middle">4 × 5 × 3 = 60</text>
+<text x="400.0" y="300.0" font-size="13" fill="#6B7280" text-anchor="middle">每一步的选择数不受前面选法影响，才能直接相乘</text>
+</svg>

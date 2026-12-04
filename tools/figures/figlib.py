@@ -127,3 +127,61 @@ class Fig:
 
 
 W = 800
+
+
+# ---------- 题图常用的小工具 ----------
+def ask(f, y, s, tag="想一想"):
+    """底部的提问栏；同时确定图高。"""
+    f.rect(32, y, W - 64, 44, "amber")
+    pw = f.pill(46, y + 22, tag, "amber", 12, solid=True)
+    f.text(46 + pw + 12, y + 27, s, 14, INK, "start", maxw=W - 64 - pw - 40)
+    f.h = y + 44 + 24
+
+
+def circle(f, cx, cy, r, tone="blue", solid=False, fill=None, sw=1.5, dash=None):
+    fg, bg, bd = T[tone]
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    f.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{fill or (fg if solid else bg)}" '
+          f'stroke="{fg}" stroke-width="{sw}"{d}/>')
+
+
+def box(f, x, y, w, h, tone="slate", rx=4, fill=None, dash=None, sw=1.5):
+    fg, bg, bd = T[tone]
+    f.rect(x, y, w, h, tone, rx=rx, fill=fill, stroke=fg, sw=sw, dash=dash)
+
+
+def line(f, x1, y1, x2, y2, color=LINE, sw=1.5, dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    f.add(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{color}" stroke-width="{sw}"{d}/>')
+
+
+def chain(f, y, boxes, ops, h=56, gap=100, tones=None, size=16):
+    """一行等宽方框，方框之间用带标注的箭头连接。返回各框中心 x。"""
+    n = len(boxes)
+    bw = (W - 64 - (n - 1) * gap) / n
+    cs = []
+    for i, b in enumerate(boxes):
+        x = 32 + i * (bw + gap)
+        tone = tones[i] if tones else "blue"
+        f.card(x, y, bw, h, tone, [b], size=size, pad=8)
+        cs.append(x + bw / 2)
+        if i < n - 1:
+            f.arrow(x + bw + 6, y + h / 2, x + bw + gap - 6, y + h / 2)
+            f.label(x + bw + gap / 2, y + h / 2 - 14, ops[i], 13, INK)
+    return cs
+
+
+def axis_x(f, x0, x1, y, ticks, size=12):
+    """横向数轴，ticks: [(px, 标签)]"""
+    f.arrow(x0, y, x1, y, color=MUTED, sw=1.5)
+    for px, s in ticks:
+        line(f, px, y - 5, px, y + 5, MUTED)
+        f.text(px, y + 20, s, size, MUTED)
+
+
+def frame_axes(f, x0, y0, w, h, xlab, ylab):
+    """坐标轴：原点 (x0, y0+h)。"""
+    f.arrow(x0, y0 + h, x0 + w, y0 + h, color=MUTED, sw=1.5)
+    f.arrow(x0, y0 + h, x0, y0, color=MUTED, sw=1.5)
+    f.text(x0 + w, y0 + h - 10, xlab, 12, MUTED, "end")
+    f.text(x0 + 8, y0 + 4, ylab, 12, MUTED, "start")

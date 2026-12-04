@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 378" width="800" height="378" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>从结果反推原因</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="377" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">从结果反推原因</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">同学考了高分，能确定他用了某种学习方法吗？</text>
+<rect x="560.0" y="140.0" width="208.0" height="64.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="664.0" y="177.8" font-size="16" fill="#1F2937" text-anchor="middle">结果：考了高分</text>
+<rect x="64.0" y="96.0" width="260.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.0" y="121.0" font-size="14" fill="#1F2937" text-anchor="middle">用了某种学习方法？</text>
+<line x1="330.0" y1="116.0" x2="552.0" y2="172.0" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<rect x="64.0" y="146.0" width="260.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.0" y="171.0" font-size="14" fill="#1F2937" text-anchor="middle">复习时间更多？</text>
+<line x1="330.0" y1="166.0" x2="552.0" y2="172.0" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<rect x="64.0" y="196.0" width="260.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.0" y="221.0" font-size="14" fill="#1F2937" text-anchor="middle">原来基础就好？</text>
+<line x1="330.0" y1="216.0" x2="552.0" y2="172.0" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<rect x="64.0" y="246.0" width="260.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.0" y="271.0" font-size="14" fill="#1F2937" text-anchor="middle">这次题目较简单？</text>
+<line x1="330.0" y1="266.0" x2="552.0" y2="172.0" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<rect x="32.0" y="310.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="321.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="336.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="337.0" font-size="14" fill="#1F2937" text-anchor="start">从一个结果能唯一推出原因吗？什么情况下逆推是唯一的？</text>
+</svg>

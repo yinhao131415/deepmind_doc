@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" width="800" height="392" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>10 级楼梯，不能连续两次走 2 级</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="391" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">10 级楼梯，不能连续两次走 2 级</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每次走 1 级或 2 级；下面是一条走法的开头</text>
+<path d="M60,300 L100,300 L100,282 L140,282 L140,264 L180,264 L180,246 L220,246 L220,228 L260,228 L260,210 L300,210 L300,192 L340,192 L340,174 L380,174 L380,156 L420,156 L420,138 L460,138 L460,120 L500,120" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="80.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">0</text>
+<text x="280.0" y="228.0" font-size="12" fill="#6B7280" text-anchor="middle">5</text>
+<text x="480.0" y="138.0" font-size="12" fill="#6B7280" text-anchor="middle">10</text>
+<path d="M80.0,292 Q100.0,248 120.0,274" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M120.0,274 Q160.0,212 200.0,238" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M200.0,238 Q220.0,194 240.0,220" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M240.0,220 Q280.0,158 320.0,184" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M320.0,184 Q360.0,122 400.0,148" fill="none" stroke="#C2412D" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="309.6" y="113.0" width="100.7" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="360.0" y="126.3" font-size="12" fill="#C2412D" text-anchor="middle">连续两次 2 级 ✗</text>
+<rect x="560.0" y="100.0" width="208.0" height="130.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="664.0" y="138.9" font-size="15" fill="#475569" text-anchor="middle" font-weight="600">规则</text>
+<text x="664.0" y="160.3" font-size="14" fill="#1F2937" text-anchor="middle">每次走 1 或 2 级</text>
+<text x="664.0" y="181.3" font-size="14" fill="#1F2937" text-anchor="middle">不能连续两次走 2 级</text>
+<text x="664.0" y="202.3" font-size="14" fill="#1F2937" text-anchor="middle">到第 10 级有几种？</text>
+<rect x="32.0" y="324.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="335.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="350.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="351.0" font-size="14" fill="#1F2937" text-anchor="start">只记“到第 n 级”不够：还需要记住最后一步是什么？</text>
+</svg>

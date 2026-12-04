@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 352" width="800" height="352" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>24 米围栏围长方形</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="351" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">24 米围栏围长方形</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">左：四边都围；右：借一面足够长的墙，只围三边</text>
+<rect x="80.0" y="110.0" width="200.0" height="120.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="180.0" y="102.0" font-size="13" fill="#1F2937" text-anchor="middle">长 a</text>
+<text x="70.0" y="176.0" font-size="13" fill="#1F2937" text-anchor="end">宽 b</text>
+<text x="180.0" y="260.0" font-size="13" fill="#1F2937" text-anchor="middle">2a + 2b = 24，面积 ab 最大是多少？</text>
+<line x1="440.0" y1="110.0" x2="720.0" y2="110.0" stroke="#1F2937" stroke-width="6"/>
+<text x="580.0" y="100.0" font-size="13" fill="#6B7280" text-anchor="middle">墙</text>
+<path d="M470,110 L470,210 L690,210 L690,110" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="462.0" y="166.0" font-size="13" fill="#1F2937" text-anchor="end">x</text>
+<text x="580.0" y="232.0" font-size="13" fill="#1F2937" text-anchor="middle">平行于墙的边</text>
+<text x="580.0" y="260.0" font-size="13" fill="#1F2937" text-anchor="middle">三边共 24 米，面积最大是多少？</text>
+<rect x="32.0" y="284.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="295.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="310.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="311.0" font-size="14" fill="#1F2937" text-anchor="start">不用二次函数：边长的“增加”和“减少”在面积里怎样相互抵消？</text>
+</svg>

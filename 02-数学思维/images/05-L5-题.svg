@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 338" width="800" height="338" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>取棋子游戏：桌上有 21 枚</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="337" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">取棋子游戏：桌上有 21 枚</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两人轮流取 1–3 枚，取到最后一枚的人获胜；你先手</text>
+<circle cx="90.0" cy="118.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="142.0" cy="118.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="194.0" cy="118.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="246.0" cy="118.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="298.0" cy="118.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="350.0" cy="118.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="402.0" cy="118.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="90.0" cy="170.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="142.0" cy="170.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="194.0" cy="170.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="246.0" cy="170.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="298.0" cy="170.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="350.0" cy="170.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="402.0" cy="170.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="90.0" cy="222.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="142.0" cy="222.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="194.0" cy="222.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="246.0" cy="222.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="298.0" cy="222.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="350.0" cy="222.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<circle cx="402.0" cy="222.0" r="18" fill="#FBF3E4" stroke="#B26F12" stroke-width="2"/>
+<rect x="500.0" y="100.0" width="268.0" height="130.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="634.0" y="138.9" font-size="15" fill="#475569" text-anchor="middle" font-weight="600">规则</text>
+<text x="634.0" y="160.3" font-size="14" fill="#1F2937" text-anchor="middle">每次只能取 1、2 或 3 枚</text>
+<text x="634.0" y="181.3" font-size="14" fill="#1F2937" text-anchor="middle">不能不取</text>
+<text x="634.0" y="202.3" font-size="14" fill="#1F2937" text-anchor="middle">取走最后一枚者胜</text>
+<rect x="32.0" y="270.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="281.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="296.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="297.0" font-size="14" fill="#1F2937" text-anchor="start">从结尾想：剩几枚时轮到谁行动，谁就一定输？</text>
+</svg>

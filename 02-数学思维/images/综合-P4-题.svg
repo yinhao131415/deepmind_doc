@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344" width="800" height="344" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>项目四：围栏与空间</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="343" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">项目四：围栏与空间</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">24 米围栏；比较四边围和借墙三边围；再考虑墙只有 10 米</text>
+<rect x="70.0" y="116.0" width="200.0" height="120.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="170.0" y="108.0" font-size="13" fill="#1F2937" text-anchor="middle">四边共 24 米</text>
+<line x1="380.0" y1="116.0" x2="740.0" y2="116.0" stroke="#1F2937" stroke-width="6"/>
+<text x="560.0" y="104.0" font-size="12" fill="#6B7280" text-anchor="middle">墙（先当作足够长，再改为只有 10 米）</text>
+<path d="M430,116 L430,226 L690,226 L690,116" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="560.0" y="250.0" font-size="13" fill="#1F2937" text-anchor="middle">平行于墙的边 y</text>
+<text x="422.0" y="176.0" font-size="12" fill="#1F2937" text-anchor="end">垂直边</text>
+<rect x="32.0" y="276.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="287.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="302.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="303.0" font-size="14" fill="#1F2937" text-anchor="start">两种围法的最大面积各是多少？墙长限制会改变最优解吗？</text>
+</svg>

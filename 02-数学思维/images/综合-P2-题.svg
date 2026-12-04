@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>项目二：棋盘覆盖</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="379" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">项目二：棋盘覆盖</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">去掉同色两格时能否覆盖？去掉异色两格时又如何？</text>
+<rect x="60.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="108.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="228.0" y="92.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="60.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="108.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="228.0" y="116.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="60.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="86.0" y="142.0" width="20.0" height="20.0" rx="2" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="96.0" y="158.0" font-size="16" fill="#C2412D" text-anchor="middle" font-weight="600">×</text>
+<rect x="108.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="228.0" y="140.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="60.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="108.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="228.0" y="164.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="60.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="108.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="228.0" y="188.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="60.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="108.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="206.0" y="214.0" width="20.0" height="20.0" rx="2" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="216.0" y="230.0" font-size="16" fill="#C2412D" text-anchor="middle" font-weight="600">×</text>
+<rect x="228.0" y="212.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="60.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="108.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="228.0" y="236.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="60.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="84.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="108.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="132.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="156.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="180.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="204.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="228.0" y="260.0" width="24.0" height="24.0" rx="0" fill="#475569" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="156.0" y="306.0" font-size="12" fill="#6B7280" text-anchor="middle">任意两个同色格被去掉</text>
+<rect x="340.0" y="96.0" width="428.0" height="80.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="554.0" y="120.4" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">任务 1</text>
+<text x="554.0" y="141.8" font-size="14" fill="#1F2937" text-anchor="middle">证明：去掉任意两个同色格后，</text>
+<text x="554.0" y="162.8" font-size="14" fill="#1F2937" text-anchor="middle">一定不能用骨牌完整覆盖</text>
+<rect x="340.0" y="190.0" width="428.0" height="80.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="554.0" y="214.4" font-size="15" fill="#B26F12" text-anchor="middle" font-weight="600">任务 2</text>
+<text x="554.0" y="235.8" font-size="14" fill="#1F2937" text-anchor="middle">去掉两个异色格：</text>
+<text x="554.0" y="256.8" font-size="14" fill="#1F2937" text-anchor="middle">尝试构造覆盖，或找出额外的约束</text>
+<rect x="32.0" y="312.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="323.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="338.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="339.0" font-size="14" fill="#1F2937" text-anchor="start">“颜色数相等”是必要条件还是充分条件？</text>
+</svg>

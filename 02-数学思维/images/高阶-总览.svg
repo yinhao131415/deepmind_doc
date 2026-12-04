@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 328" width="800" height="328" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>六个高阶专题：什么时候想到它</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="327" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">六个高阶专题：什么时候想到它</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">在 L3–L6 阶段选学（D3/D4）；先做陌生任务，再看提示</text>
+<rect x="32.0" y="92.0" width="234.7" height="96.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="149.3" y="125.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">不变量与染色</text>
+<text x="149.3" y="145.4" font-size="13" fill="#1F2937" text-anchor="middle">反复操作，问能否到达</text>
+<text x="149.3" y="164.9" font-size="13" fill="#1F2937" text-anchor="middle">某个状态</text>
+<rect x="282.7" y="92.0" width="234.7" height="96.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="125.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">递推与递归</text>
+<text x="400.0" y="145.4" font-size="13" fill="#1F2937" text-anchor="middle">规模为 n 的问题能拆成</text>
+<text x="400.0" y="164.9" font-size="13" fill="#1F2937" text-anchor="middle">更小的同类问题</text>
+<rect x="533.3" y="92.0" width="234.7" height="96.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="650.7" y="125.5" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">算法与搜索</text>
+<text x="650.7" y="145.4" font-size="13" fill="#1F2937" text-anchor="middle">可能性很多，需要系统地</text>
+<text x="650.7" y="164.9" font-size="13" fill="#1F2937" text-anchor="middle">缩小范围</text>
+<rect x="32.0" y="204.0" width="234.7" height="96.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="149.3" y="237.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">组合与分类计数</text>
+<text x="149.3" y="257.4" font-size="13" fill="#1F2937" text-anchor="middle">数“有多少种”，先定</text>
+<text x="149.3" y="276.9" font-size="13" fill="#1F2937" text-anchor="middle">顺序与重复</text>
+<rect x="282.7" y="204.0" width="234.7" height="96.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="400.0" y="237.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">极端情况与边界</text>
+<text x="400.0" y="257.4" font-size="13" fill="#1F2937" text-anchor="middle">结论要说明在什么范围</text>
+<text x="400.0" y="276.9" font-size="13" fill="#1F2937" text-anchor="middle">成立</text>
+<rect x="533.3" y="204.0" width="234.7" height="96.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="650.7" y="237.5" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">最优化与约束</text>
+<text x="650.7" y="257.4" font-size="13" fill="#1F2937" text-anchor="middle">求最大或最小，先可行</text>
+<text x="650.7" y="276.9" font-size="13" fill="#1F2937" text-anchor="middle">再比较</text>
+</svg>

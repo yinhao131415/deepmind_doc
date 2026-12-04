@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 354" width="800" height="354" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>午间饮水点排队</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="353" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">午间饮水点排队</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">先确定观测什么，再建立简单模型并用新数据检验</text>
+<rect x="40.0" y="120.0" width="70.0" height="110.0" rx="10" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="75.0" y="180.0" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">饮水点</text>
+<circle cx="140.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="174.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="208.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="242.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="276.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="310.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="344.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="378.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<circle cx="412.0" cy="175.0" r="12" fill="#CBD5E1" stroke="#475569" stroke-width="0"/>
+<line x1="450.0" y1="206.0" x2="128.0" y2="206.0" stroke="#6B7280" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+<text x="290.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">队伍向饮水点移动</text>
+<rect x="500.0" y="100.0" width="268.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="634.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">前面有几人？</text>
+<rect x="500.0" y="156.0" width="268.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="634.0" y="183.0" font-size="14" fill="#1F2937" text-anchor="middle">每分钟能服务几人？</text>
+<rect x="500.0" y="212.0" width="268.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="634.0" y="239.0" font-size="14" fill="#1F2937" text-anchor="middle">实际等了多久？</text>
+<rect x="32.0" y="286.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="297.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="312.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="313.0" font-size="14" fill="#1F2937" text-anchor="start">你的模型能预测几分钟？用哪些新数据检验它？</text>
+</svg>

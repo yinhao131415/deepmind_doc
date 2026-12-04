@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>借墙三边围：面积随平行边 y 的变化</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">借墙三边围：面积随平行边 y 的变化</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">面积 S = y(24 − y)/2；墙长 10 米时 y 只能取 0 &lt; y ≤ 10</text>
+<line x1="90.0" y1="300.0" x2="727.0" y2="300.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="90.0" y1="300.0" x2="90.0" y2="86.8" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="90.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<text x="194.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="middle">4</text>
+<text x="298.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="middle">8</text>
+<text x="402.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="middle">12</text>
+<text x="506.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="middle">16</text>
+<text x="610.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="middle">20</text>
+<text x="714.0" y="318.0" font-size="11" fill="#6B7280" text-anchor="middle">24</text>
+<text x="82.0" y="210.4" font-size="11" fill="#6B7280" text-anchor="end">36</text>
+<text x="82.0" y="116.8" font-size="11" fill="#6B7280" text-anchor="end">72</text>
+<text x="727.0" y="338.0" font-size="12" fill="#6B7280" text-anchor="end">y（米）</text>
+<text x="96.0" y="90.8" font-size="12" fill="#6B7280" text-anchor="start">S（平方米）</text>
+<rect x="90" y="92.0" width="260" height="208.0" fill="#EAF6EF" opacity="0.6"/>
+<text x="220.0" y="144.0" font-size="12" fill="#23845A" text-anchor="middle">墙长限制内</text>
+<polyline points="90.0,300.0 96.5,292.3 103.0,284.7 109.5,277.3 116.0,270.1 122.5,263.0 129.0,256.1 135.5,249.4 142.0,242.8 148.5,236.4 155.0,230.1 161.5,224.0 168.0,218.1 174.5,212.3 181.0,206.7 187.5,201.3 194.0,196.0 200.5,190.9 207.0,185.9 213.5,181.1 220.0,176.5 226.5,172.0 233.0,167.7 239.5,163.6 246.0,159.6 252.5,155.8 259.0,152.1 265.5,148.6 272.0,145.3 278.5,142.1 285.0,139.1 291.5,136.3 298.0,133.6 304.5,131.1 311.0,128.7 317.5,126.5 324.0,124.5 330.5,122.6 337.0,120.9 343.5,119.4 350.0,118.0 356.5,116.8 363.0,115.7 369.5,114.8 376.0,114.1 382.5,113.5 389.0,113.1 395.5,112.9 402.0,112.8 408.5,112.9 415.0,113.1 421.5,113.5 428.0,114.1 434.5,114.8 441.0,115.7 447.5,116.8 454.0,118.0 460.5,119.4 467.0,120.9 473.5,122.6 480.0,124.5 486.5,126.5 493.0,128.7 499.5,131.1 506.0,133.6 512.5,136.3 519.0,139.1 525.5,142.1 532.0,145.3 538.5,148.6 545.0,152.1 551.5,155.8 558.0,159.6 564.5,163.6 571.0,167.7 577.5,172.0 584.0,176.5 590.5,181.1 597.0,185.9 603.5,190.9 610.0,196.0 616.5,201.3 623.0,206.7 629.5,212.3 636.0,218.1 642.5,224.0 649.0,230.1 655.5,236.4 662.0,242.8 668.5,249.4 675.0,256.1 681.5,263.0 688.0,270.1 694.5,277.3 701.0,284.7 707.5,292.3 714.0,300.0" fill="none" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="90.0" y1="206.4" x2="714.0" y2="206.4" stroke="#475569" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="714.0" y="200.4" font-size="12" fill="#475569" text-anchor="end">四边围最大 36</text>
+<circle cx="402.0" cy="112.8" r="5" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+<rect x="407.9" y="91.8" width="88.2" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="452.0" y="105.1" font-size="12" fill="#6B7280" text-anchor="middle">无墙长限制 72</text>
+<circle cx="350.0" cy="118.0" r="6" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="305.7" y="131.0" width="80.6" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="346.0" y="144.3" font-size="12" fill="#C2412D" text-anchor="middle">y = 10 时 70</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两个班合在一起的平均分</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">两个班合在一起的平均分</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">方块宽度表示人数</text>
+<rect x="60.0" y="110.0" width="240.0" height="90.0" rx="6" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="312.0" y="110.0" width="360.0" height="90.0" rx="6" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="180.0" y="150.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">甲班 20 人</text>
+<text x="180.0" y="176.0" font-size="14" fill="#1F2937" text-anchor="middle">平均 85 分</text>
+<text x="492.0" y="150.0" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">乙班 30 人</text>
+<text x="492.0" y="176.0" font-size="14" fill="#1F2937" text-anchor="middle">平均 75 分</text>
+<rect x="60.0" y="224.0" width="612.0" height="48.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="366.0" y="253.4" font-size="15" fill="#1F2937" text-anchor="middle">(85 + 75) ÷ 2 = 80，这样算对吗？</text>
+<rect x="32.0" y="292.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="303.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="318.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="319.0" font-size="14" fill="#1F2937" text-anchor="start">两个班人数不同，合并后谁对平均分的影响更大？</text>
+</svg>

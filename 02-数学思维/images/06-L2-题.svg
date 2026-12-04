@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 338" width="800" height="338" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>出租车计价</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="337" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">出租车计价</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">前 3 公里共 10 元，超过部分每公里 2 元（按连续计价）</text>
+<line x1="70.0" y1="210.0" x2="718.4" y2="210.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="205.0" x2="80.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="80.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="156.0" y1="205.0" x2="156.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="156.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="232.0" y1="205.0" x2="232.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="232.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="308.0" y1="205.0" x2="308.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="308.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">3</text>
+<line x1="384.0" y1="205.0" x2="384.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="384.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="460.0" y1="205.0" x2="460.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="460.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">5</text>
+<line x1="536.0" y1="205.0" x2="536.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="536.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">6</text>
+<line x1="612.0" y1="205.0" x2="612.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="612.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">7</text>
+<line x1="688.0" y1="205.0" x2="688.0" y2="215.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="688.0" y="230.0" font-size="12" fill="#6B7280" text-anchor="middle">8</text>
+<text x="718.4" y="250.0" font-size="12" fill="#6B7280" text-anchor="end">公里</text>
+<rect x="80" y="186" width="228" height="14" rx="3" fill="#F0D9AE" stroke="#B26F12"/>
+<rect x="308" y="186" width="380" height="14" rx="3" fill="#C9D8F5" stroke="#2F5FC4"/>
+<text x="194.0" y="174.0" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">起步价 10 元</text>
+<text x="498.0" y="174.0" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">每公里 2 元</text>
+<rect x="189.0" y="97.0" width="86.1" height="22" rx="11.0" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="232.0" y="112.3" font-size="12" fill="#6B4FBF" text-anchor="middle" font-weight="600">2 公里：? 元</text>
+<line x1="232.0" y1="120.0" x2="232.0" y2="184.0" stroke="#6B4FBF" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="265.0" y="129.0" width="86.1" height="22" rx="11.0" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="308.0" y="144.3" font-size="12" fill="#6B4FBF" text-anchor="middle" font-weight="600">3 公里：? 元</text>
+<line x1="308.0" y1="152.0" x2="308.0" y2="184.0" stroke="#6B4FBF" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="569.0" y="97.0" width="86.1" height="22" rx="11.0" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="612.0" y="112.3" font-size="12" fill="#6B4FBF" text-anchor="middle" font-weight="600">7 公里：? 元</text>
+<line x1="612.0" y1="120.0" x2="612.0" y2="184.0" stroke="#6B4FBF" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="32.0" y="270.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="281.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="296.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="297.0" font-size="14" fill="#1F2937" text-anchor="start">先找分界点：3 公里属于哪一段？两段的式子分别是什么？</text>
+</svg>

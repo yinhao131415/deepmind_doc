@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>不同的目标，选不同的指标</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="319" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">不同的目标，选不同的指标</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两组均值相同，但中位数和超时次数不同</text>
+<rect x="32.0" y="92.0" width="96.0" height="44.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="80.0" y="119.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600"></text>
+<rect x="128.0" y="92.0" width="160.0" height="44.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="208.0" y="119.0" font-size="14" fill="#1F2937" text-anchor="middle">均值</text>
+<rect x="288.0" y="92.0" width="160.0" height="44.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="368.0" y="119.0" font-size="14" fill="#1F2937" text-anchor="middle">中位数</text>
+<rect x="448.0" y="92.0" width="160.0" height="44.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="528.0" y="119.0" font-size="14" fill="#1F2937" text-anchor="middle">超过 7 分钟</text>
+<rect x="608.0" y="92.0" width="160.0" height="44.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="688.0" y="119.0" font-size="14" fill="#1F2937" text-anchor="middle">适合的目标</text>
+<rect x="32.0" y="136.0" width="96.0" height="44.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="80.0" y="163.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">饮水点 A</text>
+<rect x="128.0" y="136.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="208.0" y="163.0" font-size="14" fill="#1F2937" text-anchor="middle">5</text>
+<rect x="288.0" y="136.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="368.0" y="163.0" font-size="14" fill="#1F2937" text-anchor="middle">3</text>
+<rect x="448.0" y="136.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="528.0" y="163.0" font-size="14" fill="#1F2937" text-anchor="middle">1 次</text>
+<rect x="608.0" y="136.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="688.0" y="163.0" font-size="14" fill="#1F2937" text-anchor="middle">典型等待更短</text>
+<rect x="32.0" y="180.0" width="96.0" height="44.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="80.0" y="207.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">饮水点 B</text>
+<rect x="128.0" y="180.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="208.0" y="207.0" font-size="14" fill="#1F2937" text-anchor="middle">5</text>
+<rect x="288.0" y="180.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="368.0" y="207.0" font-size="14" fill="#1F2937" text-anchor="middle">5</text>
+<rect x="448.0" y="180.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="528.0" y="207.0" font-size="14" fill="#1F2937" text-anchor="middle">0 次</text>
+<rect x="608.0" y="180.0" width="160.0" height="44.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="688.0" y="207.0" font-size="14" fill="#1F2937" text-anchor="middle">超时风险更低</text>
+<rect x="32.0" y="240.0" width="736.0" height="56.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="400.0" y="273.0" font-size="14" fill="#1F2937" text-anchor="middle">5 次观察是小样本：增加不同时段的随机观察，并记录队伍长度</text>
+</svg>

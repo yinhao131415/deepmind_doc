@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 358" width="800" height="358" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>项目一：校园活动运力</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="357" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">项目一：校园活动运力</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两种车，三个约束；先找出所有可行方案，再证明最省</text>
+<rect x="50.0" y="100.0" width="100.0" height="64.0" rx="14" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="64.0" y="112.0" width="16.0" height="16.0" rx="3" fill="#2F5FC4" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="86.0" y="112.0" width="16.0" height="16.0" rx="3" fill="#2F5FC4" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="108.0" y="112.0" width="16.0" height="16.0" rx="3" fill="#2F5FC4" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="64.0" y="134.0" width="16.0" height="16.0" rx="3" fill="#2F5FC4" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="86.0" y="134.0" width="16.0" height="16.0" rx="3" fill="#2F5FC4" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="108.0" y="134.0" width="16.0" height="16.0" rx="3" fill="#2F5FC4" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="50.0" y="186.0" width="144.0" height="64.0" rx="14" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="64.0" y="198.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="86.0" y="198.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="108.0" y="198.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="130.0" y="198.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="152.0" y="198.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="64.0" y="220.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="86.0" y="220.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="108.0" y="220.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="130.0" y="220.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="152.0" y="220.0" width="16.0" height="16.0" rx="3" fill="#23845A" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="212.0" y="138.0" font-size="15" fill="#2F5FC4" text-anchor="start" font-weight="600">小车 6 座，180 元</text>
+<text x="212.0" y="224.0" font-size="15" fill="#23845A" text-anchor="start" font-weight="600">大车 10 座，260 元</text>
+<rect x="452.0" y="96.0" width="316.0" height="38.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="610.0" y="120.0" font-size="14" fill="#1F2937" text-anchor="middle">58 名学生</text>
+<rect x="452.0" y="142.0" width="316.0" height="38.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="610.0" y="166.0" font-size="14" fill="#1F2937" text-anchor="middle">至少留 2 个空位</text>
+<rect x="452.0" y="188.0" width="316.0" height="38.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="610.0" y="212.0" font-size="14" fill="#1F2937" text-anchor="middle">预算 1600 元</text>
+<rect x="452.0" y="234.0" width="316.0" height="38.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="610.0" y="258.0" font-size="14" fill="#1F2937" text-anchor="middle">变式：大车最多 4 辆</text>
+<rect x="32.0" y="290.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="301.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="316.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="317.0" font-size="14" fill="#1F2937" text-anchor="start">一共需要多少座？按大车数量分类，能不能列全？</text>
+</svg>

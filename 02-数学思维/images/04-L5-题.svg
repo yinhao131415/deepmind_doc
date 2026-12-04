@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 402" width="800" height="402" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>求 1 + 2 + … + 100：三种分解方式</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="401" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">求 1 + 2 + … + 100：三种分解方式</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">比较三种方法需要的操作次数</text>
+<rect x="32.0" y="96.0" width="234.7" height="220.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="117.3" y="107.0" width="64.0" height="22" rx="11.0" fill="#475569" stroke="#475569" stroke-width="1"/>
+<text x="149.3" y="122.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">逐项累加</text>
+<rect x="282.7" y="96.0" width="234.7" height="220.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="368.0" y="107.0" width="64.0" height="22" rx="11.0" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="400.0" y="122.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">首尾配对</text>
+<rect x="533.3" y="96.0" width="234.7" height="220.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="612.7" y="107.0" width="76.0" height="22" rx="11.0" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="650.7" y="122.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">三角形拼接</text>
+<text x="149.3" y="160.0" font-size="15" fill="#1F2937" text-anchor="middle">1 + 2 = 3</text>
+<text x="149.3" y="188.0" font-size="15" fill="#1F2937" text-anchor="middle">3 + 3 = 6</text>
+<text x="149.3" y="216.0" font-size="15" fill="#1F2937" text-anchor="middle">6 + 4 = 10</text>
+<text x="149.3" y="244.0" font-size="15" fill="#1F2937" text-anchor="middle">……</text>
+<text x="149.3" y="296.0" font-size="13" fill="#6B7280" text-anchor="middle">一共要加几次？</text>
+<text x="360.0" y="158.0" font-size="15" fill="#1F2937" text-anchor="middle">1</text>
+<text x="440.0" y="158.0" font-size="15" fill="#1F2937" text-anchor="middle">100</text>
+<line x1="374.0" y1="153.0" x2="422.0" y2="153.0" stroke="#2F5FC4" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="360.0" y="188.0" font-size="15" fill="#1F2937" text-anchor="middle">2</text>
+<text x="440.0" y="188.0" font-size="15" fill="#1F2937" text-anchor="middle">99</text>
+<line x1="374.0" y1="183.0" x2="422.0" y2="183.0" stroke="#2F5FC4" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="360.0" y="218.0" font-size="15" fill="#1F2937" text-anchor="middle">3</text>
+<text x="440.0" y="218.0" font-size="15" fill="#1F2937" text-anchor="middle">98</text>
+<line x1="374.0" y1="213.0" x2="422.0" y2="213.0" stroke="#2F5FC4" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="400.0" y="250.0" font-size="15" fill="#1F2937" text-anchor="middle">……</text>
+<text x="400.0" y="296.0" font-size="13" fill="#6B7280" text-anchor="middle">能配成几对？每对和是多少？</text>
+<circle cx="593.3" cy="250.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="615.7" cy="250.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="615.7" cy="227.6" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="638.1" cy="250.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="638.1" cy="227.6" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="638.1" cy="205.2" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="660.5" cy="250.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="660.5" cy="227.6" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="660.5" cy="205.2" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="660.5" cy="182.8" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="682.9" cy="250.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="682.9" cy="227.6" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="682.9" cy="205.2" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="682.9" cy="182.8" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="682.9" cy="160.4" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<text x="650.7" y="296.0" font-size="13" fill="#6B7280" text-anchor="middle">两个这样的阶梯能拼成什么？</text>
+<rect x="32.0" y="334.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="345.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="360.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="361.0" font-size="14" fill="#1F2937" text-anchor="start">哪种方法最省事？能推广到 1 + 2 + … + n 吗？</text>
+</svg>

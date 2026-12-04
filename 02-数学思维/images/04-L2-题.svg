@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 382" width="800" height="382" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>一张 12×8 的纸，三种剪拼方式</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="381" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">一张 12×8 的纸，三种剪拼方式</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每格代表 1 个单位；原来的面积是 96</text>
+<rect x="32.0" y="96.0" width="234.7" height="200.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="99.3" y="107.0" width="100.0" height="22" rx="11.0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="149.3" y="122.3" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">剪开后平移拼好</text>
+<rect x="48.0" y="150.0" width="72.0" height="48.0" rx="4" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="84.0" y="218.0" font-size="12" fill="#6B7280" text-anchor="middle">12×8</text>
+<line x1="126.0" y1="174.0" x2="152.0" y2="174.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="84.0" y1="150.0" x2="84.0" y2="198.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="160.0" y="150.0" width="36.0" height="48.0" rx="4" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="204.0" y="150.0" width="36.0" height="48.0" rx="4" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="149.3" y="268.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">面积还是 96 吗？</text>
+<rect x="282.7" y="96.0" width="234.7" height="200.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="350.0" y="107.0" width="100.0" height="22" rx="11.0" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1"/>
+<text x="400.0" y="122.3" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">拼的时候有重叠</text>
+<rect x="298.7" y="150.0" width="72.0" height="48.0" rx="4" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="334.7" y="218.0" font-size="12" fill="#6B7280" text-anchor="middle">12×8</text>
+<line x1="376.7" y1="174.0" x2="402.7" y2="174.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="410.7" y="150.0" width="36.0" height="48.0" rx="4" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="432.7" y="150.0" width="36.0" height="48.0" rx="4" fill="#EEF3FCaa" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="432.7" y="150.0" width="14.0" height="48.0" rx="4" fill="#F3C9C0" stroke="#C2412D" stroke-width="1.5"/>
+<text x="400.0" y="268.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">面积还是 96 吗？</text>
+<rect x="533.3" y="96.0" width="234.7" height="200.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="606.7" y="107.0" width="88.0" height="22" rx="11.0" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="650.7" y="122.3" font-size="12" fill="#6B4FBF" text-anchor="middle" font-weight="600">把纸拉宽变形</text>
+<rect x="549.3" y="150.0" width="72.0" height="48.0" rx="4" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="585.3" y="218.0" font-size="12" fill="#6B7280" text-anchor="middle">12×8</text>
+<line x1="627.3" y1="174.0" x2="653.3" y2="174.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="661.3" y="150.0" width="84.0" height="48.0" rx="4" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5"/>
+<rect x="661.3" y="150.0" width="72.0" height="48.0" rx="4" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="650.7" y="268.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">面积还是 96 吗？</text>
+<rect x="32.0" y="314.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="325.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="340.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="341.0" font-size="14" fill="#1F2937" text-anchor="start">剪拼前后面积一定不变，需要满足哪些条件？</text>
+</svg>

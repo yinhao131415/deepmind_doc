@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 358" width="800" height="358" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>项目三：两个饮水点的等待时间</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="357" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">项目三：两个饮水点的等待时间</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">各观察 5 次，单位：分钟；红线为 7 分钟（来得及回教室）</text>
+<line x1="130.0" y1="250.0" x2="720.0" y2="250.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="140.0" y1="245.0" x2="140.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="140.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="180.0" y1="245.0" x2="180.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="180.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="220.0" y1="245.0" x2="220.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="220.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="260.0" y1="245.0" x2="260.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="260.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">3</text>
+<line x1="300.0" y1="245.0" x2="300.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="300.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="340.0" y1="245.0" x2="340.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="340.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">5</text>
+<line x1="380.0" y1="245.0" x2="380.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="380.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">6</text>
+<line x1="420.0" y1="245.0" x2="420.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="420.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">7</text>
+<line x1="460.0" y1="245.0" x2="460.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="460.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">8</text>
+<line x1="500.0" y1="245.0" x2="500.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="500.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">9</text>
+<line x1="540.0" y1="245.0" x2="540.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="540.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">10</text>
+<line x1="580.0" y1="245.0" x2="580.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="580.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">11</text>
+<line x1="620.0" y1="245.0" x2="620.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="620.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">12</text>
+<line x1="660.0" y1="245.0" x2="660.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="660.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">13</text>
+<line x1="700.0" y1="245.0" x2="700.0" y2="255.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="700.0" y="270.0" font-size="11" fill="#6B7280" text-anchor="middle">14</text>
+<circle cx="220.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="260.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="260.0" cy="122.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="300.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="660.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="300.0" cy="210.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="300.0" cy="192.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="340.0" cy="210.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="340.0" cy="192.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="380.0" cy="210.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<text x="120.0" y="145.0" font-size="13" fill="#2F5FC4" text-anchor="end" font-weight="600">饮水点 A</text>
+<text x="120.0" y="215.0" font-size="13" fill="#23845A" text-anchor="end" font-weight="600">饮水点 B</text>
+<line x1="420.0" y1="96.0" x2="420.0" y2="244.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="32.0" y="290.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="301.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="316.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="317.0" font-size="14" fill="#1F2937" text-anchor="start">要在 7 分钟内回教室，选哪个？只关心典型等待时间呢？</text>
+</svg>

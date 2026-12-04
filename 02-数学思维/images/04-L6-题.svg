@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 378" width="800" height="378" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>校园活动预算拆分</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="377" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">校园活动预算拆分</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">30 人参加；把总预算拆成互不重叠、合起来完整的三类</text>
+<rect x="280.0" y="96.0" width="240.0" height="52.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="400.0" y="127.8" font-size="16" fill="#1F2937" text-anchor="middle">活动总预算 = ?</text>
+<path d="M400,148 C400,170 147,164 147,186" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="32.0" y="190.0" width="229.3" height="76.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="146.7" y="222.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">固定成本</text>
+<text x="146.7" y="244.3" font-size="14" fill="#1F2937" text-anchor="middle">场地 120 元</text>
+<text x="146.7" y="290.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">= ? 元</text>
+<path d="M400,148 C400,170 400,164 400,186" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="285.3" y="190.0" width="229.3" height="76.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="222.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">每人成本</text>
+<text x="400.0" y="244.3" font-size="14" fill="#1F2937" text-anchor="middle">材料 8 元/人 × 30 人</text>
+<text x="400.0" y="290.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">= ? 元</text>
+<path d="M400,148 C400,170 653,164 653,186" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="538.7" y="190.0" width="229.3" height="76.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="653.3" y="222.9" font-size="15" fill="#B26F12" text-anchor="middle" font-weight="600">备用金</text>
+<text x="653.3" y="244.3" font-size="14" fill="#1F2937" text-anchor="middle">前两项之和的 10%</text>
+<text x="653.3" y="290.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">= ? 元</text>
+<rect x="32.0" y="310.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="321.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="336.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="337.0" font-size="14" fill="#1F2937" text-anchor="start">人数从 30 变成 45 时，哪一类会变？备用金为什么要最后算？</text>
+</svg>

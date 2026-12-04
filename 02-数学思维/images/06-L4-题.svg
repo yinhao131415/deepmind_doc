@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" width="800" height="372" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>追及问题：甲先走，乙后追</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="371" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">追及问题：甲先走，乙后追</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两人从家出发，沿同一条路同向而行</text>
+<rect x="32.0" y="104.0" width="100.0" height="120.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="82.0" y="169.8" font-size="16" fill="#1F2937" text-anchor="middle">家</text>
+<line x1="140.0" y1="132.0" x2="560.0" y2="132.0" stroke="#2F5FC4" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="140.0" y1="196.0" x2="700.0" y2="196.0" stroke="#23845A" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="238.2" y="122.2" width="183.7" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="330.0" y="136.7" font-size="13" fill="#2F5FC4" text-anchor="middle">甲：80 米/分，第 0 分钟出发</text>
+<rect x="324.3" y="186.2" width="191.5" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="420.0" y="200.7" font-size="13" fill="#23845A" text-anchor="middle">乙：120 米/分，第 5 分钟出发</text>
+<line x1="140.0" y1="262.0" x2="720.0" y2="262.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="140.0" y1="257.0" x2="140.0" y2="267.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="140.0" y="282.0" font-size="12" fill="#6B7280" text-anchor="middle">t = 0</text>
+<line x1="240.0" y1="257.0" x2="240.0" y2="267.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="240.0" y="282.0" font-size="12" fill="#6B7280" text-anchor="middle">t = 5</text>
+<text x="720.0" y="290.0" font-size="12" fill="#6B7280" text-anchor="end">时间 t（分钟）</text>
+<rect x="32.0" y="304.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="315.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="330.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="331.0" font-size="14" fill="#1F2937" text-anchor="start">用同一个 t 写出两人离家的距离；“追上”在式子里是什么意思？</text>
+</svg>

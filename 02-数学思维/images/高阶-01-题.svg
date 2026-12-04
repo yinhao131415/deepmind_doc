@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>翻转符号：能否全部变成正号？</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="379" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">翻转符号：能否全部变成正号？</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">黑板上有 7 个正号、5 个负号；每次任选两个，同时翻转</text>
+<circle cx="120.0" cy="120.0" r="13" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="120.0" y="126.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="154.0" cy="120.0" r="13" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="154.0" y="126.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="188.0" cy="120.0" r="13" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="188.0" y="126.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="222.0" cy="120.0" r="13" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="222.0" y="126.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="256.0" cy="120.0" r="13" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="256.0" y="126.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="290.0" cy="120.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="290.0" y="126.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="324.0" cy="120.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="324.0" y="126.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="358.0" cy="120.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="358.0" y="126.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="392.0" cy="120.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="392.0" y="126.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="426.0" cy="120.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="426.0" y="126.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="460.0" cy="120.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="460.0" y="126.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="494.0" cy="120.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="494.0" y="126.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<text x="307.0" y="164.0" font-size="14" fill="#1F2937" text-anchor="middle">起点：7 个 +，5 个 −</text>
+<line x1="320.0" y1="190.0" x2="320.0" y2="222.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="335.0" y="197.0" width="130.0" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="400.0" y="210.3" font-size="12" fill="#1F2937" text-anchor="middle">每次任选两个符号翻转</text>
+<circle cx="120.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="120.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="154.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="154.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="188.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="188.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="222.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="222.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="256.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="256.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="290.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="290.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="324.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="324.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="358.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="358.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="392.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="392.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="426.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="426.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="460.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="460.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="494.0" cy="250.0" r="13" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="494.0" y="256.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<text x="307.0" y="294.0" font-size="14" fill="#1F2937" text-anchor="middle">目标：12 个 +</text>
+<rect x="560.0" y="110.0" width="208.0" height="160.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="664.0" y="163.9" font-size="15" fill="#475569" text-anchor="middle" font-weight="600">规则</text>
+<text x="664.0" y="185.3" font-size="14" fill="#1F2937" text-anchor="middle">+ 变 −，− 变 +</text>
+<text x="664.0" y="206.3" font-size="14" fill="#1F2937" text-anchor="middle">两个可以同号</text>
+<text x="664.0" y="227.3" font-size="14" fill="#1F2937" text-anchor="middle">也可以异号</text>
+<rect x="32.0" y="312.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="323.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="338.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="339.0" font-size="14" fill="#1F2937" text-anchor="start">翻转一次后，负号的个数可能怎样变化？什么没有变？</text>
+</svg>

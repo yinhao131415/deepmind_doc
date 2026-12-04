@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>极端情况与边界</title><rect x="1" y="1" width="798" height="298" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/><text x="32" y="42" font-size="20" font-weight="700" fill="#1F2937">极端情况与边界</text><rect x="45" y="75" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="107" y="110" text-anchor="middle" font-size="15" fill="#1F2937">1 + 20 = 21</text><rect x="190" y="75" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="252" y="110" text-anchor="middle" font-size="15" fill="#1F2937">2 + 19 = 21</text><rect x="335" y="75" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="397" y="110" text-anchor="middle" font-size="15" fill="#1F2937">3 + 18 = 21</text><rect x="480" y="75" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="542" y="110" text-anchor="middle" font-size="15" fill="#1F2937">4 + 17 = 21</text><rect x="625" y="75" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="687" y="110" text-anchor="middle" font-size="15" fill="#1F2937">5 + 16 = 21</text><rect x="45" y="157" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="107" y="192" text-anchor="middle" font-size="15" fill="#1F2937">6 + 15 = 21</text><rect x="190" y="157" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="252" y="192" text-anchor="middle" font-size="15" fill="#1F2937">7 + 14 = 21</text><rect x="335" y="157" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="397" y="192" text-anchor="middle" font-size="15" fill="#1F2937">8 + 13 = 21</text><rect x="480" y="157" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="542" y="192" text-anchor="middle" font-size="15" fill="#1F2937">9 + 12 = 21</text><rect x="625" y="157" width="125" height="57" rx="8" fill="#EEF3FC" stroke="#94A3B8"/><text x="687" y="192" text-anchor="middle" font-size="15" fill="#1F2937">10 + 11 = 21</text><text x="400" y="270" text-anchor="middle" font-size="16" fill="#1F2937">10个盒子，选11个数，必有一对同时出现</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 374" width="800" height="374" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>极端情况与边界：结论在什么范围成立</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="373" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">极端情况与边界：结论在什么范围成立</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">检查下面六种情况，再写出结论的适用范围</text>
+<rect x="300.0" y="150.0" width="200.0" height="70.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="400.0" y="190.8" font-size="16" fill="#1F2937" text-anchor="middle">结论成立的范围</text>
+<rect x="121.0" y="100.0" width="58.0" height="24" rx="12.0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="150.0" y="117.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">最小值</text>
+<line x1="212.5" y1="130.2" x2="305.0" y2="157.3" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+<rect x="371.0" y="100.0" width="58.0" height="24" rx="12.0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="400.0" y="117.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">最大值</text>
+<line x1="400.0" y1="130.2" x2="400.0" y2="157.3" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+<rect x="628.0" y="100.0" width="44.0" height="24" rx="12.0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="650.0" y="117.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">零值</text>
+<line x1="587.5" y1="130.2" x2="495.0" y2="157.3" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+<rect x="128.0" y="246.0" width="44.0" height="24" rx="12.0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="150.0" y="263.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">相等</text>
+<line x1="212.5" y1="239.8" x2="305.0" y2="212.7" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+<rect x="378.0" y="246.0" width="44.0" height="24" rx="12.0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="400.0" y="263.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">退化</text>
+<line x1="400.0" y1="239.8" x2="400.0" y2="212.7" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+<rect x="628.0" y="246.0" width="44.0" height="24" rx="12.0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="650.0" y="263.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">取整</text>
+<line x1="587.5" y1="239.8" x2="495.0" y2="212.7" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+<rect x="32.0" y="290.0" width="736.0" height="56.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="400.0" y="313.3" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">抽屉原理：“一定”与“紧”</text>
+<text x="400.0" y="333.2" font-size="13" fill="#1F2937" text-anchor="middle">n 个盒子放 n+1 个物品，必有一个盒子至少 2 个；只放 n 个则不能保证</text>
+</svg>

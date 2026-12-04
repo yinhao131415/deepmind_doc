@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>负号为偶数时可以全部变正</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="389" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">负号为偶数时可以全部变正</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">初始 6 个负号：每次选两个负号翻转</text>
+<circle cx="90.0" cy="108.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="90.0" y="114.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="120.0" cy="108.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="120.0" y="114.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="150.0" cy="108.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="150.0" y="114.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="180.0" cy="108.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="180.0" y="114.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="210.0" cy="108.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="210.0" y="114.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="240.0" cy="108.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="240.0" y="114.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="270.0" cy="108.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="270.0" y="114.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="300.0" cy="108.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="300.0" y="114.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="330.0" cy="108.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="330.0" y="114.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="360.0" cy="108.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="360.0" y="114.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="390.0" cy="108.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="390.0" y="114.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="420.0" cy="108.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="420.0" y="114.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<text x="470.0" y="113.0" font-size="14" fill="#C2412D" text-anchor="start" font-weight="600">负号 6 个</text>
+<line x1="600.0" y1="116.0" x2="600.0" y2="152.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="90.0" cy="160.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="90.0" y="166.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="120.0" cy="160.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="120.0" y="166.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="150.0" cy="160.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="150.0" y="166.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="180.0" cy="160.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="180.0" y="166.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="210.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="210.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="240.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="240.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="270.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="270.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="300.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="300.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="330.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="330.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="360.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="360.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="390.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="390.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="420.0" cy="160.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="420.0" y="166.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<text x="470.0" y="165.0" font-size="14" fill="#C2412D" text-anchor="start" font-weight="600">负号 4 个</text>
+<line x1="600.0" y1="168.0" x2="600.0" y2="204.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="90.0" cy="212.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="90.0" y="218.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="120.0" cy="212.0" r="11" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="120.0" y="218.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">−</text>
+<circle cx="150.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="150.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="180.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="180.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="210.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="210.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="240.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="240.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="270.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="270.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="300.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="300.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="330.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="330.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="360.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="360.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="390.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="390.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="420.0" cy="212.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="420.0" y="218.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<text x="470.0" y="217.0" font-size="14" fill="#C2412D" text-anchor="start" font-weight="600">负号 2 个</text>
+<line x1="600.0" y1="220.0" x2="600.0" y2="256.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="90.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="90.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="120.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="120.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="150.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="150.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="180.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="180.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="210.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="210.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="240.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="240.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="270.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="270.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="300.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="300.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="330.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="330.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="360.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="360.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="390.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="390.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<circle cx="420.0" cy="264.0" r="11" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="420.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">+</text>
+<text x="470.0" y="269.0" font-size="14" fill="#23845A" text-anchor="start" font-weight="600">负号 0 个</text>
+<rect x="629.1" y="151.0" width="61.8" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="660.0" y="164.3" font-size="12" fill="#1F2937" text-anchor="middle">翻两个 −</text>
+<rect x="32.0" y="316.0" width="736.0" height="50.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="346.0" font-size="14" fill="#1F2937" text-anchor="middle">在这个规则下：负号个数为偶数 ⇔ 能变成全正</text>
+</svg>

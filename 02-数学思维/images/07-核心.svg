@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>两个均值相同的分布</title><rect x="1" y="1" width="798" height="298" rx="16" fill="white" stroke="#E5E7EB"/><text x="32" y="42" font-size="20" font-weight="700" fill="#1F2937">两个均值相同的分布</text><line x1="100" y1="125" x2="700" y2="125" stroke="#94A3B8" stroke-width="2"/><line x1="100" y1="220" x2="700" y2="220" stroke="#94A3B8" stroke-width="2"/><circle cx="100" cy="112" r="7" fill="#2F5FC4"/><text x="100" y="145" font-size="12" text-anchor="middle" fill="#1F2937">60</text><circle cx="250" cy="112" r="7" fill="#2F5FC4"/><text x="250" y="145" font-size="12" text-anchor="middle" fill="#1F2937">70</text><circle cx="400" cy="112" r="7" fill="#2F5FC4"/><text x="400" y="145" font-size="12" text-anchor="middle" fill="#1F2937">80</text><circle cx="550" cy="112" r="7" fill="#2F5FC4"/><text x="550" y="145" font-size="12" text-anchor="middle" fill="#1F2937">90</text><circle cx="700" cy="112" r="7" fill="#2F5FC4"/><text x="700" y="145" font-size="12" text-anchor="middle" fill="#1F2937">100</text><circle cx="370" cy="207" r="6" fill="#23845A"/><circle cx="385" cy="207" r="6" fill="#23845A"/><circle cx="400" cy="207" r="6" fill="#23845A"/><circle cx="415" cy="207" r="6" fill="#23845A"/><circle cx="430" cy="207" r="6" fill="#23845A"/><text x="400" y="245" font-size="16" text-anchor="middle" fill="#1F2937">78–82：集中在80附近</text><text x="400" y="75" font-size="16" text-anchor="middle" fill="#1F2937">60–100：分散</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>数据与概率：从数据到有边界的结论</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="339" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">数据与概率：从数据到有边界的结论</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每一步都要问：这些数据能说明什么，不能说明什么</text>
+<rect x="32.0" y="96.0" width="157.0" height="96.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="110.5" y="129.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">提出问题</text>
+<text x="110.5" y="149.4" font-size="13" fill="#1F2937" text-anchor="middle">要回答什么？</text>
+<text x="110.5" y="168.9" font-size="13" fill="#1F2937" text-anchor="middle">总体是谁？</text>
+<line x1="193.0" y1="144.0" x2="221.0" y2="144.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="225.0" y="96.0" width="157.0" height="96.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="303.5" y="129.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">收集数据</text>
+<text x="303.5" y="149.4" font-size="13" fill="#1F2937" text-anchor="middle">样本能代表</text>
+<text x="303.5" y="168.9" font-size="13" fill="#1F2937" text-anchor="middle">总体吗？</text>
+<line x1="386.0" y1="144.0" x2="414.0" y2="144.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="418.0" y="96.0" width="157.0" height="96.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="496.5" y="129.5" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">描述分布</text>
+<text x="496.5" y="149.4" font-size="13" fill="#1F2937" text-anchor="middle">中心、波动、</text>
+<text x="496.5" y="168.9" font-size="13" fill="#1F2937" text-anchor="middle">异常值</text>
+<line x1="579.0" y1="144.0" x2="607.0" y2="144.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="611.0" y="96.0" width="157.0" height="96.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="689.5" y="129.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">得出结论</text>
+<text x="689.5" y="149.4" font-size="13" fill="#1F2937" text-anchor="middle">说明范围和</text>
+<text x="689.5" y="168.9" font-size="13" fill="#1F2937" text-anchor="middle">不确定性</text>
+<text x="32.0" y="226.0" font-size="13" fill="#C2412D" text-anchor="start" font-weight="600">常见陷阱</text>
+<rect x="32.0" y="238.0" width="234.7" height="74.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="149.3" y="270.7" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">样本偏差</text>
+<text x="149.3" y="289.1" font-size="12" fill="#1F2937" text-anchor="middle">只问一部分人，结论偏向一方</text>
+<rect x="282.7" y="238.0" width="234.7" height="74.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="400.0" y="270.7" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">随机波动</text>
+<text x="400.0" y="289.1" font-size="12" fill="#1F2937" text-anchor="middle">小样本的差别可能只是偶然</text>
+<rect x="533.3" y="238.0" width="234.7" height="74.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="650.7" y="270.7" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">相关≠因果</text>
+<text x="650.7" y="289.1" font-size="12" fill="#1F2937" text-anchor="middle">一起变化，不一定是谁导致谁</text>
+</svg>

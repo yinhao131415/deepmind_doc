@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 388" width="800" height="388" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>水箱的进水与出水</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="387" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">水箱的进水与出水</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">容量 300 升，现有 120 升；流速保持不变</text>
+<rect x="300.0" y="100.0" width="200.0" height="200.0" rx="6" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+<rect x="301.5" y="220.0" width="197" height="78.5" rx="4" fill="#C9D8F5"/>
+<line x1="290.0" y1="106.0" x2="510.0" y2="106.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="516.0" y="111.0" font-size="13" fill="#C2412D" text-anchor="start">容量 300 升</text>
+<text x="400.0" y="265.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">现有 120 升</text>
+<line x1="160.0" y1="130.0" x2="296.0" y2="130.0" stroke="#23845A" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="150.0" y="135.0" font-size="14" fill="#23845A" text-anchor="end" font-weight="600">流入 8 升/分</text>
+<line x1="504.0" y1="270.0" x2="640.0" y2="270.0" stroke="#B26F12" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="650.0" y="275.0" font-size="14" fill="#B26F12" text-anchor="start" font-weight="600">流出 5 升/分</text>
+<rect x="32.0" y="320.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="331.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="346.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="347.0" font-size="14" fill="#1F2937" text-anchor="start">多少分钟后装满？装满以后水量还会按原来的式子变化吗？</text>
+</svg>

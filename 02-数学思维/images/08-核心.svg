@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>水箱存量与净流量</title><rect x="1" y="1" width="798" height="298" rx="16" fill="white" stroke="#E5E7EB"/><text x="32" y="42" font-size="20" font-weight="700" fill="#1F2937">水箱存量与净流量</text><rect x="305" y="90" width="190" height="130" fill="#EEF3FC" stroke="#94A3B8"/><rect x="305" y="150" width="190" height="70" fill="#91b9de" stroke="#94A3B8"/><line x1="120" y1="120" x2="305" y2="120" stroke="#23845A" stroke-width="4"/><line x1="495" y1="180" x2="680" y2="180" stroke="#B26F12" stroke-width="4"/><text x="200" y="105" font-size="16" text-anchor="middle" fill="#1F2937">流入8升/分</text><text x="600" y="165" font-size="16" text-anchor="middle" fill="#1F2937">流出5升/分</text><text x="400" y="185" font-size="16" text-anchor="middle" fill="#1F2937">初始120升</text><text x="400" y="260" font-size="16" text-anchor="middle" fill="#1F2937">净增加3升/分；容量300升</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 322" width="800" height="322" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>数学建模：在现实与数学之间往返</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="321" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">数学建模：在现实与数学之间往返</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">模型是为了决策而做的简化；检验不合格就回到假设修改</text>
+<rect x="32.0" y="100.0" width="124.8" height="96.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="94.4" y="143.3" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">现实问题</text>
+<text x="94.4" y="163.2" font-size="13" fill="#1F2937" text-anchor="middle">目标是什么？</text>
+<line x1="160.8" y1="148.0" x2="180.8" y2="148.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="184.8" y="100.0" width="124.8" height="96.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="247.2" y="133.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">假设与变量</text>
+<text x="247.2" y="153.4" font-size="13" fill="#1F2937" text-anchor="middle">忽略什么？</text>
+<text x="247.2" y="172.9" font-size="13" fill="#1F2937" text-anchor="middle">单位、约束</text>
+<line x1="313.6" y1="148.0" x2="333.6" y2="148.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="337.6" y="100.0" width="124.8" height="96.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="400.0" y="133.5" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">数学关系</text>
+<text x="400.0" y="153.4" font-size="13" fill="#1F2937" text-anchor="middle">式子、表格、</text>
+<text x="400.0" y="172.9" font-size="13" fill="#1F2937" text-anchor="middle">图像</text>
+<line x1="466.4" y1="148.0" x2="486.4" y2="148.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="490.4" y="100.0" width="124.8" height="96.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="552.8" y="143.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">求解</text>
+<text x="552.8" y="163.2" font-size="13" fill="#1F2937" text-anchor="middle">算出结果</text>
+<line x1="619.2" y1="148.0" x2="639.2" y2="148.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="643.2" y="100.0" width="124.8" height="96.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="705.6" y="133.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">检验</text>
+<text x="705.6" y="153.4" font-size="13" fill="#1F2937" text-anchor="middle">符合实际吗？</text>
+<text x="705.6" y="172.9" font-size="13" fill="#1F2937" text-anchor="middle">误差多大？</text>
+<path d="M706,196 L706,226 L247,226 L247,202" fill="none" stroke="#B26F12" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="375.4" y="217.0" width="202.0" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="476.4" y="230.3" font-size="12" fill="#B26F12" text-anchor="middle">不符合：修改假设或关系，再来一轮</text>
+<rect x="32.0" y="254.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="265.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="280.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">记住</text>
+<text x="98.0" y="281.0" font-size="14" fill="#1F2937" text-anchor="start">模型给出的是在假设成立时的结果；说明假设和适用范围。</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 342" width="800" height="342" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>一次学习的完整闭环</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="341" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">一次学习的完整闭环</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">不只看做对没有，还要记录提示次数和解释证据</text>
+<rect x="32.0" y="96.0" width="128.0" height="92.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="96.0" y="137.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">独立尝试</text>
+<text x="96.0" y="157.2" font-size="13" fill="#1F2937" text-anchor="middle">先不看答案</text>
+<line x1="164.0" y1="142.0" x2="180.0" y2="142.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="184.0" y="96.0" width="128.0" height="92.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="248.0" y="127.5" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">记录</text>
+<text x="248.0" y="147.4" font-size="13" fill="#1F2937" text-anchor="middle">提示次数</text>
+<text x="248.0" y="166.9" font-size="13" fill="#1F2937" text-anchor="middle">卡在哪一步</text>
+<line x1="316.0" y1="142.0" x2="332.0" y2="142.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="336.0" y="96.0" width="128.0" height="92.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="400.0" y="127.5" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">解释</text>
+<text x="400.0" y="147.4" font-size="13" fill="#1F2937" text-anchor="middle">用自己的话</text>
+<text x="400.0" y="166.9" font-size="13" fill="#1F2937" text-anchor="middle">说依据、举反例</text>
+<line x1="468.0" y1="142.0" x2="484.0" y2="142.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="488.0" y="96.0" width="128.0" height="92.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="552.0" y="137.3" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">一周后复测</text>
+<text x="552.0" y="157.2" font-size="13" fill="#1F2937" text-anchor="middle">换一个新任务</text>
+<line x1="620.0" y1="142.0" x2="636.0" y2="142.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="640.0" y="96.0" width="128.0" height="92.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="704.0" y="127.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">迁移</text>
+<text x="704.0" y="147.4" font-size="13" fill="#1F2937" text-anchor="middle">改一个条件</text>
+<text x="704.0" y="166.9" font-size="13" fill="#1F2937" text-anchor="middle">再独立完成</text>
+<path d="M704,188 L704,214 L96,214 L96,194" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="335.0" y="205.0" width="130.0" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="400.0" y="218.3" font-size="12" fill="#23845A" text-anchor="middle">进入下一个阶段或补强</text>
+<rect x="32.0" y="262.0" width="175.0" height="52.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<circle cx="58.0" cy="288" r="13" fill="#C2412D"/>
+<text x="58.0" y="292.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">0</text>
+<text x="133.5" y="293.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">未掌握</text>
+<rect x="219.0" y="262.0" width="175.0" height="52.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<circle cx="245.0" cy="288" r="13" fill="#B26F12"/>
+<text x="245.0" y="292.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">1</text>
+<text x="320.5" y="293.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">提示后完成</text>
+<rect x="406.0" y="262.0" width="175.0" height="52.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<circle cx="432.0" cy="288" r="13" fill="#2F5FC4"/>
+<text x="432.0" y="292.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">2</text>
+<text x="507.5" y="293.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">独立完成</text>
+<rect x="593.0" y="262.0" width="175.0" height="52.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<circle cx="619.0" cy="288" r="13" fill="#23845A"/>
+<text x="619.0" y="292.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<text x="694.5" y="293.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">能够迁移</text>
+<text x="32.0" y="252.0" font-size="13" fill="#6B7280" text-anchor="start" font-weight="600">掌握等级</text>
+</svg>

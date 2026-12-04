@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 312" width="800" height="312" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>推广：1 到 2n 中任选 n+1 个</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="311" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">推广：1 到 2n 中任选 n+1 个</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">把 2n 个数配成 n 个“盒子”，每个盒子内两数之和都是 2n+1</text>
+<rect x="40.0" y="108.0" width="128.0" height="70.0" rx="10" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="104.0" y="150.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">1 与 2n</text>
+<rect x="188.0" y="108.0" width="128.0" height="70.0" rx="10" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="252.0" y="150.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">2 与 2n−1</text>
+<rect x="336.0" y="108.0" width="128.0" height="70.0" rx="10" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="400.0" y="150.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">3 与 2n−2</text>
+<rect x="484.0" y="108.0" width="128.0" height="70.0" rx="10" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="548.0" y="150.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">……</text>
+<rect x="632.0" y="108.0" width="128.0" height="70.0" rx="10" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="696.0" y="150.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">n 与 n+1</text>
+<text x="400.0" y="204.0" font-size="13" fill="#6B7280" text-anchor="middle">n 个盒子</text>
+<rect x="32.0" y="224.0" width="360.0" height="64.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="212.0" y="260.7" font-size="13" fill="#1F2937" text-anchor="middle">选 n+1 个 → 必有一个盒子里的两个数都被选</text>
+<rect x="408.0" y="224.0" width="360.0" height="64.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="588.0" y="251.3" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">为什么 n 个不够</text>
+<text x="588.0" y="271.2" font-size="13" fill="#1F2937" text-anchor="middle">只选前 n 个数 1, 2, …, n → 没有一对</text>
+</svg>

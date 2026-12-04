@@ -1,1 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>三种收费方案的最低成本</title><rect x="1" y="1" width="798" height="298" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/><text x="32" y="42" font-size="20" font-weight="700" fill="#1F2937">三种收费方案的最低成本</text><line x1="75" y1="240" x2="680" y2="240" stroke="#94A3B8" stroke-width="2"/><line x1="75" y1="240" x2="75" y2="60" stroke="#94A3B8" stroke-width="2"/><line x1="75" y1="198" x2="575" y2="128" stroke="#2F5FC4" stroke-width="2"/><line x1="75" y1="226" x2="575" y2="86" stroke="#B26F12" stroke-width="2"/><line x1="75" y1="170" x2="575" y2="135" stroke="#23845A" stroke-width="2"/><polyline points="75,226 275,170 475,142 575,135" fill="none" stroke="#1F2937" stroke-width="4"/><text x="75" y="260" text-anchor="middle" font-size="13" fill="#1F2937">0</text><text x="275" y="260" text-anchor="middle" font-size="13" fill="#1F2937">10</text><text x="475" y="260" text-anchor="middle" font-size="13" fill="#1F2937">20</text><text x="575" y="260" text-anchor="middle" font-size="13" fill="#1F2937">25</text><text x="50" y="245" text-anchor="middle" font-size="12" fill="#1F2937">0</text><text x="50" y="175" text-anchor="middle" font-size="12" fill="#1F2937">50</text><text x="50" y="105" text-anchor="middle" font-size="12" fill="#1F2937">100</text><text x="630" y="280" text-anchor="middle" font-size="16" fill="#1F2937">用量 x</text><text x="105" y="65" text-anchor="middle" font-size="16" fill="#1F2937">费用</text><text x="680" y="85" text-anchor="middle" font-size="13" fill="#1F2937">B 橙</text><text x="680" y="112" text-anchor="middle" font-size="13" fill="#1F2937">A 蓝</text><text x="680" y="139" text-anchor="middle" font-size="13" fill="#1F2937">C 绿</text><text x="400" y="290" text-anchor="middle" font-size="12" fill="#1F2937">黑线：最低费用</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>变化与函数：输入、规则、输出</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="379" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">变化与函数：输入、规则、输出</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">同一种对应关系可以用表格、式子、图像表示；重点看变化方式</text>
+<rect x="32.0" y="96.0" width="172.0" height="56.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="118.0" y="129.8" font-size="16" fill="#1F2937" text-anchor="middle">输入 x</text>
+<line x1="210.0" y1="124.0" x2="308.0" y2="124.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="254.0" y="100.2" width="10.0" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="259.0" y="114.7" font-size="13" fill="#1F2937" text-anchor="middle"></text>
+<rect x="314.0" y="96.0" width="172.0" height="56.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="400.0" y="129.8" font-size="16" fill="#1F2937" text-anchor="middle">对应规则</text>
+<line x1="492.0" y1="124.0" x2="590.0" y2="124.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="536.0" y="100.2" width="10.0" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="541.0" y="114.7" font-size="13" fill="#1F2937" text-anchor="middle"></text>
+<rect x="596.0" y="96.0" width="172.0" height="56.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="682.0" y="129.8" font-size="16" fill="#1F2937" text-anchor="middle">输出 y</text>
+<rect x="32.0" y="172.0" width="234.7" height="130.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="46.0" y="181.0" width="40.0" height="22" rx="11.0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="66.0" y="196.3" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">表格</text>
+<rect x="282.7" y="172.0" width="234.7" height="130.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="296.7" y="181.0" width="40.0" height="22" rx="11.0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="316.7" y="196.3" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">式子</text>
+<rect x="533.3" y="172.0" width="234.7" height="130.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="547.3" y="181.0" width="40.0" height="22" rx="11.0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="567.3" y="196.3" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">图像</text>
+<rect x="52.0" y="216.0" width="40.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="72.0" y="238.0" font-size="13" fill="#1F2937" text-anchor="middle">x</text>
+<rect x="92.0" y="216.0" width="40.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="112.0" y="238.0" font-size="13" fill="#1F2937" text-anchor="middle">0</text>
+<rect x="132.0" y="216.0" width="40.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="152.0" y="238.0" font-size="13" fill="#1F2937" text-anchor="middle">1</text>
+<rect x="172.0" y="216.0" width="40.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="192.0" y="238.0" font-size="13" fill="#1F2937" text-anchor="middle">2</text>
+<rect x="212.0" y="216.0" width="40.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="232.0" y="238.0" font-size="13" fill="#1F2937" text-anchor="middle">3</text>
+<rect x="52.0" y="250.0" width="40.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="72.0" y="272.0" font-size="13" fill="#1F2937" text-anchor="middle">y</text>
+<rect x="92.0" y="250.0" width="40.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="112.0" y="272.0" font-size="13" fill="#1F2937" text-anchor="middle">b</text>
+<rect x="132.0" y="250.0" width="40.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="152.0" y="272.0" font-size="13" fill="#1F2937" text-anchor="middle">…</text>
+<rect x="172.0" y="250.0" width="40.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="192.0" y="272.0" font-size="13" fill="#1F2937" text-anchor="middle">…</text>
+<rect x="212.0" y="250.0" width="40.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="232.0" y="272.0" font-size="13" fill="#1F2937" text-anchor="middle">…</text>
+<text x="400.0" y="250.0" font-size="22" fill="#1F2937" text-anchor="middle" font-weight="600">y = kx + b</text>
+<text x="400.0" y="280.0" font-size="12" fill="#6B7280" text-anchor="middle">k：变化速度  b：起点</text>
+<line x1="573.3" y1="288.0" x2="743.3" y2="288.0" stroke="#6B7280" stroke-width="1.2" marker-end="url(#ah)"/>
+<line x1="573.3" y1="288.0" x2="573.3" y2="206.0" stroke="#6B7280" stroke-width="1.2" marker-end="url(#ah)"/>
+<polyline points="573.3333333333333,274 643.3333333333333,264 723.3333333333333,214" fill="none" stroke="#2F5FC4" stroke-width="2"/>
+<circle cx="643.3" cy="264.0" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="649.3" y="282.0" font-size="11" fill="#C2412D" text-anchor="start">临界点</text>
+<rect x="32.0" y="327.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="52.0" y="342.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">关注</text>
+<rect x="92.0" y="326.5" width="68.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="126.0" y="342.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">变化速度</text>
+<rect x="170.0" y="326.5" width="68.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="204.0" y="342.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">分段边界</text>
+<rect x="248.0" y="326.5" width="55.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="275.5" y="342.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">临界点</text>
+<rect x="313.0" y="326.5" width="68.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="347.0" y="342.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">取值范围</text>
+<rect x="391.0" y="326.5" width="94.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="438.0" y="342.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">模型适用范围</text>
+</svg>

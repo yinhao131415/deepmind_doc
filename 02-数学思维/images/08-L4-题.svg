@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 414" width="800" height="414" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>6 小时的水池补水计划</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="413" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">6 小时的水池补水计划</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">初始 200 升，容量 240 升；每小时用掉 30 升；可在每小时开始补 40 升</text>
+<rect x="32.0" y="100.0" width="96.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="80.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">小时</text>
+<rect x="128.0" y="100.0" width="106.7" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="181.3" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">第1小时</text>
+<rect x="234.7" y="100.0" width="106.7" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="288.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">第2小时</text>
+<rect x="341.3" y="100.0" width="106.7" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="394.7" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">第3小时</text>
+<rect x="448.0" y="100.0" width="106.7" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="501.3" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">第4小时</text>
+<rect x="554.7" y="100.0" width="106.7" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="608.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">第5小时</text>
+<rect x="661.3" y="100.0" width="106.7" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="714.7" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">第6小时</text>
+<rect x="32.0" y="142.0" width="96.0" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="80.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">补水?</text>
+<rect x="128.0" y="142.0" width="106.7" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="181.3" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">□</text>
+<rect x="234.7" y="142.0" width="106.7" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="288.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">□</text>
+<rect x="341.3" y="142.0" width="106.7" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="394.7" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">□</text>
+<rect x="448.0" y="142.0" width="106.7" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="501.3" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">□</text>
+<rect x="554.7" y="142.0" width="106.7" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="608.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">□</text>
+<rect x="661.3" y="142.0" width="106.7" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="714.7" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">□</text>
+<rect x="32.0" y="184.0" width="96.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="80.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">消耗</text>
+<rect x="128.0" y="184.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="181.3" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">−30</text>
+<rect x="234.7" y="184.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="288.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">−30</text>
+<rect x="341.3" y="184.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="394.7" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">−30</text>
+<rect x="448.0" y="184.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="501.3" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">−30</text>
+<rect x="554.7" y="184.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="608.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">−30</text>
+<rect x="661.3" y="184.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="714.7" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">−30</text>
+<rect x="32.0" y="226.0" width="96.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="80.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">结束时</text>
+<rect x="128.0" y="226.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="181.3" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="234.7" y="226.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="288.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="341.3" y="226.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="394.7" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="448.0" y="226.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="501.3" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="554.7" y="226.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="608.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="661.3" y="226.0" width="106.7" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="714.7" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="32.0" y="280.0" width="352.0" height="48.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="208.0" y="309.0" font-size="14" fill="#1F2937" text-anchor="middle">任何时刻都不能超过 240 升</text>
+<rect x="400.0" y="280.0" width="368.0" height="48.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="584.0" y="309.0" font-size="14" fill="#1F2937" text-anchor="middle">6 小时后至少剩 100 升</text>
+<rect x="32.0" y="346.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="357.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="372.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="373.0" font-size="14" fill="#1F2937" text-anchor="start">最少补几次？在哪几个小时补，才能每一步都不越界？</text>
+</svg>
