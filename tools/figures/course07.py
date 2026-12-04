@@ -100,21 +100,21 @@ def grid6(f, x0, y0, c, fn, title):
 
 
 # ================= L1 例子 =================
-f = Fig("07-L1-例2", W, 0, "两座城市一周的最高气温", "每个点是一天；两城平均都是 22°C（虚线）")
-X = lambda v: 110 + (v - 12) * 21
-for yy, name, vals, tone in [(190, "甲城", [20, 21, 22, 22, 22, 23, 24], "blue"),
-                             (300, "乙城", [14, 18, 22, 22, 22, 26, 30], "amber")]:
-    axis_x(f, 100, 520, yy, [(X(v), str(v)) for v in range(12, 33, 2)], 11)
+f = Fig("07-L1-例2", W, 0, "两座城市冬季一周的最低气温", "每个点是一天；两城平均都是 −1°C（虚线）")
+X = lambda v: 110 + (v + 10) * 21
+for yy, name, vals, tone in [(190, "甲城", [-3, -2, -1, -1, -1, 0, 1], "blue"),
+                             (300, "乙城", [-9, -5, -1, -1, -1, 3, 7], "amber")]:
+    axis_x(f, 100, 520, yy, [(X(v), str(v).replace("-", "−")) for v in range(-10, 9, 2)], 11)
     f.text(70, yy - 10, name, 14, T[tone][0], bold=True)
     dotrow(f, X, yy, vals, tone, r=7, step=17)
 for a, b in [(92, 196), (220, 306), (330, 340)]:
-    line(f, X(22), a, X(22), b, T["red"][0], 1.2, "5 4")
-side_cards(f, [("blue", "甲城", ["24 − 20 = 4°C", "每天差不多"]),
-               ("amber", "乙城", ["30 − 14 = 16°C", "冷热变化大"])], y0=110, h=84, gap=24)
+    line(f, X(-1), a, X(-1), b, T["red"][0], 1.2, "5 4")
+side_cards(f, [("blue", "甲城极差", ["1 − (−3) = 4°C", "每天差不多"]),
+               ("amber", "乙城极差", ["7 − (−9) = 16°C", "冷热变化大"])], y0=110, h=84, gap=24)
 f.h = 360
 f.save()
 
-f = Fig("07-L1-例3", W, 0, "两台机器装的米袋：比标准多了还是少了", "每袋标准 5 千克；柱子表示比 5 千克多（向上）或少（向下）多少")
+f = Fig("07-L1-例3", W, 0, "两台机器装的米袋：比标准多了还是少了", "每袋标准 5 千克，多记作正、少记作负；柱子向上为正，向下为负（千克）")
 base = 205
 k = 140  # 每千克的像素
 for gi, (name, devs, tone) in enumerate([("A 机器", [-0.1, 0, 0, 0, 0.1], "blue"),
@@ -129,15 +129,15 @@ for gi, (name, devs, tone) in enumerate([("A 机器", [-0.1, 0, 0, 0, 0.1], "blu
             box(f, x, base - h if d > 0 else base, 30, h, tone, rx=2)
         else:
             line(f, x, base, x + 30, base, T[tone][0], 3)
-        lab = f"{5 + d:.1f}"
+        lab = "0" if d == 0 else f"{d:+.1f}".replace("-", "−")
         f.text(x + 15, base - h - 8 if d >= 0 else base + h + 18, lab, 11, INK)
-f.text(48, base + 4, "5.0", 11, MUTED, "end")
-side_cards(f, [("blue", "A：极差 0.2 千克", ["5.1 − 4.9", "更稳定"]),
-               ("amber", "B：极差 0.8 千克", ["5.4 − 4.6", "忽多忽少"])], y0=100, h=84, gap=24)
+f.text(48, base + 4, "0", 11, MUTED, "end")
+side_cards(f, [("blue", "A：极差 0.2 千克", ["0.1 − (−0.1) = 0.2", "更稳定"]),
+               ("amber", "B：极差 0.8 千克", ["0.4 − (−0.4) = 0.8", "忽多忽少"])], y0=100, h=84, gap=24)
 f.h = 330
 f.save()
 
-f = Fig("07-L1-例4", W, 0, "平均水深 1 米的河", "河底 6 个测量点的水深（米）；按比例画")
+f = Fig("07-L1-例4", W, 0, "平均水深 1 米的河", "水面记作 0，向下为负；河底 6 个测量点的位置（米），按比例画")
 top = 110
 s = 80
 xs = [80 + i * 76 for i in range(6)]
@@ -145,16 +145,16 @@ depths = [0.4, 0.8, 1.2, 2.0, 1.0, 0.6]
 pts = [(40, top)] + [(x, top + d * s) for x, d in zip(xs, depths)] + [(520, top)]
 f.add('<polygon points="' + " ".join(f"{a:.1f},{b:.1f}" for a, b in pts) + f'" fill="{T["blue"][1]}" stroke="{T["blue"][0]}" stroke-width="1.5"/>')
 line(f, 30, top, 530, top, T["blue"][0], 2)
-f.text(530, top + 18, "水面", 12, T["blue"][0], "end", bold=True)
+f.text(530, top + 18, "水面 0", 12, T["blue"][0], "end", bold=True)
 for x, d in zip(xs, depths):
     line(f, x, top, x, top + d * s, T["blue"][0], 1, "3 3")
-    f.text(x, top - 8, f"{d}", 12, T["red"][0] if d == 2.0 else INK, bold=d == 2.0)
+    f.text(x, top - 8, f"−{d}", 12, T["red"][0] if d == 2.0 else INK, bold=d == 2.0)
 line(f, 30, top + 1.0 * s, 530, top + 1.0 * s, T["green"][0], 1.5, "6 4")
-f.label(110, top + 1.0 * s, "平均 1.0 米", 12, T["green"][0])
+f.label(110, top + 1.0 * s, "平均 −1.0 米", 12, T["green"][0])
 line(f, 30, top + 1.6 * s, 530, top + 1.6 * s, T["amber"][0], 1.5, "6 4")
-f.label(470, top + 1.6 * s, "身高 1.6 米", 12, T["amber"][0])
-side_cards(f, [("green", "平均水深", ["6.0 ÷ 6 = 1.0 米"]),
-               ("red", "最深处 2.0 米", ["比身高还深 0.4 米", "平均数藏住了最大值"])], y0=100, h=84, gap=24)
+f.label(450, top + 1.6 * s, "−1.6 米（身高 1.6 米）", 12, T["amber"][0])
+side_cards(f, [("green", "平均位置", ["(−6.0) ÷ 6 = −1.0 米", "平均水深 1.0 米"]),
+               ("red", "最深处 −2.0 米", ["−1.6 − (−2.0) = 0.4", "比身高还深 0.4 米"])], y0=100, h=84, gap=24)
 f.h = 330
 f.save()
 
@@ -264,19 +264,25 @@ side_cards(f, [("red", "平均数 50.4 元", ["被 200 拉高了", "4 个人都�
 f.h = 310
 f.save()
 
-f = Fig("07-L3-例2", W, 0, "有人缺考时的平均数和中位数", "6 名同学的成绩；0 分是缺考，不是真实成绩")
-P = Plot(f, 80, 100, 380, 180, 6, 100, [], [0, 20, 40, 60, 80, 100], "", "分数")
-for i, v in enumerate([0, 78, 80, 82, 85, 87]):
-    x = P.X(i + 0.5) - 22
-    if v == 0:
-        f.rect(x, P.Y(0) - 3, 44, 3, "red", rx=0)
-        f.text(x + 22, P.Y(0) - 10, "缺考 0", 11, T["red"][0], bold=True)
+f = Fig("07-L3-例2", W, 0, "7 位评委打分：去掉一个最高分和一个最低分", "一位评委打了 6.0 分，和其他人差得很远；以 9.4 分为基准记录每个分数")
+scores = [9.3, 9.5, 9.4, 6.0, 9.4, 9.6, 9.2]
+f.text(40, 112, "分数", 12, MUTED, "start")
+f.text(40, 172, "与 9.4 比", 12, MUTED, "start")
+for i, v in enumerate(scores):
+    x = 120 + i * 92
+    cut = v in (6.0, 9.6)
+    tone = "red" if v == 6.0 else ("amber" if v == 9.6 else "blue")
+    f.rect(x, 92, 76, 34, tone, rx=6, fill="#FFFFFF" if cut else None)
+    f.text(x + 38, 115, f"{v:.1f}", 15, INK, bold=True)
+    if cut:
+        line(f, x + 4, 122, x + 72, 96, T[tone][0], 2)
+        f.text(x + 38, 172, "最低，去掉" if v == 6.0 else "最高，去掉", 12, T[tone][0], bold=True)
     else:
-        box(f, x, P.Y(v), 44, P.Y(0) - P.Y(v), "blue", rx=2)
-        f.text(x + 22, P.Y(v) - 6, str(v), 11, INK)
-f.card(500, 100, 268, 84, "red", ["平均 412 ÷ 6 ≈ 68.7", "中位数 (80 + 82) ÷ 2 = 81"], head="算上 0 分", size=13)
-f.card(500, 196, 268, 84, "green", ["平均 412 ÷ 5 = 82.4", "中位数 82"], head="去掉缺考", size=13)
-f.h = 330
+        d = round(v - 9.4, 1)
+        f.text(x + 38, 172, "0" if d == 0 else f"{d:+.1f}".replace("-", "−"), 14, INK, bold=True)
+f.card(40, 206, 350, 84, "red", ["62.4 ÷ 7 ≈ 8.91", "被 6.0 拉低了"], head="7 个分数全算", size=13)
+f.card(410, 206, 358, 84, "green", ["(−0.1) + 0.1 + 0 + 0 + (−0.2) = −0.2", "9.4 + (−0.2) ÷ 5 = 9.36"], head="去掉最高、最低后", size=13)
+f.h = 316
 f.save()
 
 f = Fig("07-L3-误区", W, 0, "中位数要先排序", "同样五个数：按记录顺序取中间，和排好序再取中间")
@@ -533,7 +539,7 @@ for i, s in enumerate(seq):
     f.text(x + 20, 146, s, 15, T[tone][0], bold=True)
 f.text(60, 196, "正面 7 次，反面 3 次", 14, INK, "start", bold=True)
 f.card(60, 216, 330, 74, "amber", ["比 5 次多 2 次，很可能只是偶然"], head="只抛 10 次", size=13)
-f.card(410, 216, 358, 74, "green", ["正面的比例会更接近一半"], head="多抛几百次", size=13)
+f.card(410, 216, 358, 74, "green", ["253 ÷ 500 = 0.506 ≈ 0.51，接近一半"], head="抛 500 次，正面 253 次", size=13)
 f.h = 316
 f.save()
 

@@ -29,6 +29,6 @@
 <text x="225.0" y="248.3" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">只抛 10 次</text>
 <text x="225.0" y="268.2" font-size="13" fill="#1F2937" text-anchor="middle">比 5 次多 2 次，很可能只是偶然</text>
 <rect x="410.0" y="216.0" width="358.0" height="74.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
-<text x="589.0" y="248.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">多抛几百次</text>
-<text x="589.0" y="268.2" font-size="13" fill="#1F2937" text-anchor="middle">正面的比例会更接近一半</text>
+<text x="589.0" y="248.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">抛 500 次，正面 253 次</text>
+<text x="589.0" y="268.2" font-size="13" fill="#1F2937" text-anchor="middle">253 ÷ 500 = 0.506 ≈ 0.51，接近一半</text>
 </svg>
