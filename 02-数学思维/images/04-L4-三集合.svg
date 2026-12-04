@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 382" width="800" height="382" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>三个集合的重叠计数（1–100）</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="381" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">三个集合的重叠计数（1–100）</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">圆里的数是各部分的个数；中间 30 的倍数先加 3 次、又减 3 次，要加回 1 次</text>
+<circle cx="198.0" cy="184.0" r="92" fill="#EEF3FC99" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="302.0" cy="184.0" r="92" fill="#EAF6EF99" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="250.0" cy="270.0" r="92" fill="#FBF3E499" stroke="#B26F12" stroke-width="1.5"/>
+<text x="120.0" y="110.0" font-size="13" fill="#2F5FC4" text-anchor="end" font-weight="600">2 的倍数 50</text>
+<text x="380.0" y="110.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">3 的倍数 33</text>
+<text x="350.0" y="356.0" font-size="13" fill="#B26F12" text-anchor="start" font-weight="600">5 的倍数 20</text>
+<text x="150.0" y="170.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">27</text>
+<text x="350.0" y="170.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">14</text>
+<text x="250.0" y="328.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">7</text>
+<text x="250.0" y="140.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">13</text>
+<text x="194.0" y="258.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">7</text>
+<text x="306.0" y="258.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<text x="250.0" y="224.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="470.0" y="108.0" width="298.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="619.0" y="132.7" font-size="13" fill="#1F2937" text-anchor="middle">单个相加：50 + 33 + 20 = 103</text>
+<rect x="470.0" y="158.0" width="298.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="619.0" y="182.7" font-size="13" fill="#1F2937" text-anchor="middle">减两两重叠：16 + 10 + 6 = 32</text>
+<rect x="470.0" y="208.0" width="298.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="619.0" y="232.7" font-size="13" fill="#1F2937" text-anchor="middle">加回三者共同：3</text>
+<rect x="470.0" y="258.0" width="298.0" height="40.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="619.0" y="282.7" font-size="13" fill="#1F2937" text-anchor="middle">103 − 32 + 3 = 74</text>
+<rect x="470.0" y="308.0" width="298.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="619.0" y="332.7" font-size="13" fill="#1F2937" text-anchor="middle">都不能整除：100 − 74 = 26</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 376" width="800" height="376" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>重叠人数的范围：2 ≤ x ≤ 19</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="375" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">重叠人数的范围：2 ≤ x ≤ 19</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两项都参加的人数未知时，看两种极端摆放</text>
+<text x="32.0" y="108.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">重叠最少</text>
+<rect x="130.0" y="120.0" width="276.0" height="26.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="268.0" y="138.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">篮球 23</text>
+<rect x="382.0" y="150.0" width="228.0" height="26.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="496.0" y="168.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">足球 19</text>
+<rect x="382.0" y="120.0" width="24.0" height="56.0" rx="3" fill="none" stroke="#6B4FBF" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="620.0" y="156.0" font-size="13" fill="#1F2937" text-anchor="start">重叠 2，都不参加 0</text>
+<text x="32.0" y="214.0" font-size="14" fill="#23845A" text-anchor="start" font-weight="600">重叠最多</text>
+<rect x="130.0" y="226.0" width="276.0" height="26.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="268.0" y="244.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">篮球 23</text>
+<rect x="130.0" y="256.0" width="228.0" height="26.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="244.0" y="274.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">足球 19</text>
+<rect x="130.0" y="226.0" width="228.0" height="56.0" rx="3" fill="none" stroke="#6B4FBF" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="406.0" y="256.0" width="204.0" height="26.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="508.0" y="274.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">都不参加 17</text>
+<text x="620.0" y="262.0" font-size="13" fill="#1F2937" text-anchor="start">重叠 19</text>
+<line x1="610.0" y1="114.0" x2="610.0" y2="184.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="610.0" y1="220.0" x2="610.0" y2="290.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="32.0" y="304.0" width="736.0" height="48.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="400.0" y="332.7" font-size="13" fill="#1F2937" text-anchor="middle">至少一项 = 42 − x 不能超过 40，所以 x ≥ 2；重叠不能超过人数少的一组，所以 x ≤ 19</text>
+</svg>

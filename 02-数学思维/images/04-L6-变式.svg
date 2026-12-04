@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344" width="800" height="344" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>预算超限时的四种调整方案</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="343" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">预算超限时的四种调整方案</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">45 人参加，上限 500 元；柱高为总费用（纵轴从 300 元开始）</text>
+<line x1="50.0" y1="150.0" x2="760.0" y2="150.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="760.0" y="144.0" font-size="12" fill="#C2412D" text-anchor="end">上限 500</text>
+<rect x="80.0" y="129.0" width="90.0" height="171.0" rx="3" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="125.0" y="121.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">528</text>
+<text x="125.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">原方案</text>
+<rect x="216.0" y="151.3" width="90.0" height="148.7" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="261.0" y="143.3" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">498.3</text>
+<text x="261.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">材料 7.4 元/人</text>
+<rect x="352.0" y="147.0" width="90.0" height="153.0" rx="3" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5"/>
+<text x="397.0" y="139.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">504</text>
+<text x="397.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">备用金 5%</text>
+<rect x="488.0" y="155.4" width="90.0" height="144.6" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="533.0" y="147.4" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">492.8</text>
+<text x="533.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">限 41 人</text>
+<rect x="624.0" y="228.0" width="90.0" height="72.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="669.0" y="220.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">396</text>
+<text x="669.0" y="318.0" font-size="12" fill="#6B7280" text-anchor="middle">免费教室</text>
+<line x1="60.0" y1="300.0" x2="760.0" y2="300.0" stroke="#6B7280" stroke-width="1.5"/>
+</svg>
