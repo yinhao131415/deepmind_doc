@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 354" width="800" height="354" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>连续拼正方形的木棒数</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="353" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">连续拼正方形的木棒数</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">相邻的正方形共用一条边</text>
+<line x1="60.0" y1="104.0" x2="100.0" y2="104.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="60.0" y1="144.0" x2="100.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="60.0" y1="104.0" x2="60.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="100.0" y1="104.0" x2="100.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<text x="80.0" y="168.0" font-size="13" fill="#6B7280" text-anchor="middle">1 个</text>
+<line x1="170.0" y1="104.0" x2="250.0" y2="104.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="170.0" y1="144.0" x2="250.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="170.0" y1="104.0" x2="170.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="210.0" y1="104.0" x2="210.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="250.0" y1="104.0" x2="250.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<text x="210.0" y="168.0" font-size="13" fill="#6B7280" text-anchor="middle">2 个</text>
+<line x1="330.0" y1="104.0" x2="450.0" y2="104.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="330.0" y1="144.0" x2="450.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="330.0" y1="104.0" x2="330.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="370.0" y1="104.0" x2="370.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="410.0" y1="104.0" x2="410.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<line x1="450.0" y1="104.0" x2="450.0" y2="144.0" stroke="#2F5FC4" stroke-width="3"/>
+<text x="390.0" y="168.0" font-size="13" fill="#6B7280" text-anchor="middle">3 个</text>
+<text x="560.0" y="130.0" font-size="18" fill="#6B7280" text-anchor="middle">……</text>
+<rect x="60.0" y="196.0" width="120.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="120.0" y="218.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">正方形个数</text>
+<rect x="180.0" y="196.0" width="96.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="228.0" y="218.0" font-size="13" fill="#1F2937" text-anchor="middle">1</text>
+<rect x="276.0" y="196.0" width="96.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="324.0" y="218.0" font-size="13" fill="#1F2937" text-anchor="middle">2</text>
+<rect x="372.0" y="196.0" width="96.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="420.0" y="218.0" font-size="13" fill="#1F2937" text-anchor="middle">3</text>
+<rect x="468.0" y="196.0" width="96.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="516.0" y="218.0" font-size="13" fill="#1F2937" text-anchor="middle">4</text>
+<rect x="564.0" y="196.0" width="96.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="612.0" y="218.0" font-size="13" fill="#1F2937" text-anchor="middle">…</text>
+<rect x="660.0" y="196.0" width="96.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="708.0" y="218.0" font-size="13" fill="#1F2937" text-anchor="middle">n</text>
+<rect x="60.0" y="230.0" width="120.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="120.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">木棒根数</text>
+<rect x="180.0" y="230.0" width="96.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="228.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle">4</text>
+<rect x="276.0" y="230.0" width="96.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="324.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle">7</text>
+<rect x="372.0" y="230.0" width="96.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="420.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle">10</text>
+<rect x="468.0" y="230.0" width="96.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="516.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="564.0" y="230.0" width="96.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="612.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle">…</text>
+<rect x="660.0" y="230.0" width="96.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="708.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle">?</text>
+<rect x="32.0" y="286.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="297.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="312.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="313.0" font-size="14" fill="#1F2937" text-anchor="start">每多一个正方形，木棒多几根？为什么？</text>
+</svg>

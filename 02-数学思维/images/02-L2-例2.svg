@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>47 − (4 + 7)：每个十拿走 1，剩下 9</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="329" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">47 − (4 + 7)：每个十拿走 1，剩下 9</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">蓝色每条是一个 10，下面一排是个位的 7；红叉是减掉的部分</text>
+<rect x="60.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="100.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="120.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="140.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="160.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="180.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="200.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="220.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="240.0" y="104.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="243.0" y1="107.0" x2="255.0" y2="119.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="255.0" y1="107.0" x2="243.0" y2="119.0" stroke="#C2412D" stroke-width="1.5"/>
+<text x="272.0" y="118.0" font-size="12" fill="#2F5FC4" text-anchor="start" font-weight="600">剩 9</text>
+<rect x="60.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="100.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="120.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="140.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="160.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="180.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="200.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="220.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="240.0" y="132.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="243.0" y1="135.0" x2="255.0" y2="147.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="255.0" y1="135.0" x2="243.0" y2="147.0" stroke="#C2412D" stroke-width="1.5"/>
+<text x="272.0" y="146.0" font-size="12" fill="#2F5FC4" text-anchor="start" font-weight="600">剩 9</text>
+<rect x="60.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="100.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="120.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="140.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="160.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="180.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="200.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="220.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="240.0" y="160.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="243.0" y1="163.0" x2="255.0" y2="175.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="255.0" y1="163.0" x2="243.0" y2="175.0" stroke="#C2412D" stroke-width="1.5"/>
+<text x="272.0" y="174.0" font-size="12" fill="#2F5FC4" text-anchor="start" font-weight="600">剩 9</text>
+<rect x="60.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="100.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="120.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="140.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="160.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="180.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="200.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="220.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="240.0" y="188.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="243.0" y1="191.0" x2="255.0" y2="203.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="255.0" y1="191.0" x2="243.0" y2="203.0" stroke="#C2412D" stroke-width="1.5"/>
+<text x="272.0" y="202.0" font-size="12" fill="#2F5FC4" text-anchor="start" font-weight="600">剩 9</text>
+<rect x="60.0" y="226.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="63.0" y1="229.0" x2="75.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="75.0" y1="229.0" x2="63.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="80.0" y="226.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="83.0" y1="229.0" x2="95.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="95.0" y1="229.0" x2="83.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="100.0" y="226.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="103.0" y1="229.0" x2="115.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="115.0" y1="229.0" x2="103.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="120.0" y="226.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="123.0" y1="229.0" x2="135.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="135.0" y1="229.0" x2="123.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="140.0" y="226.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="143.0" y1="229.0" x2="155.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="155.0" y1="229.0" x2="143.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="160.0" y="226.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="163.0" y1="229.0" x2="175.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="175.0" y1="229.0" x2="163.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="180.0" y="226.0" width="18.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="183.0" y1="229.0" x2="195.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<line x1="195.0" y1="229.0" x2="183.0" y2="241.0" stroke="#C2412D" stroke-width="1.5"/>
+<text x="212.0" y="240.0" font-size="12" fill="#C2412D" text-anchor="start" font-weight="600">个位 7 全部减掉</text>
+<rect x="390.0" y="104.0" width="378.0" height="130.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="579.0" y="142.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">47 − (4 + 7) = 36</text>
+<text x="579.0" y="164.3" font-size="14" fill="#1F2937" text-anchor="middle">减去十位数字 4：每个十各拿走 1</text>
+<text x="579.0" y="185.3" font-size="14" fill="#1F2937" text-anchor="middle">减去个位数字 7：个位全部拿走</text>
+<text x="579.0" y="206.3" font-size="14" fill="#1F2937" text-anchor="middle">剩下 4 个 9：9 × 4 = 36</text>
+<rect x="32.0" y="262.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="273.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="288.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">用字母</text>
+<text x="110.0" y="289.0" font-size="14" fill="#1F2937" text-anchor="start">一般地：(10a + b) − (a + b) = 9a，一定是 9 的倍数。</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>先平分再加差为什么不对</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="329" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">先平分再加差为什么不对</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每 1 本书对应同样的长度；两人合起来必须是 84</text>
+<text x="32.0" y="108.0" font-size="14" fill="#C2412D" text-anchor="start" font-weight="600">错解</text>
+<text x="108.0" y="138.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">甲</text>
+<rect x="120.0" y="118.0" width="189.0" height="30.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="214.5" y="138.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">42</text>
+<rect x="309.0" y="118.0" width="54.0" height="30.0" rx="3" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="336.0" y="138.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">12</text>
+<text x="108.0" y="178.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">乙</text>
+<rect x="120.0" y="158.0" width="189.0" height="30.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="214.5" y="178.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">42</text>
+<text x="375.0" y="138.0" font-size="13" fill="#C2412D" text-anchor="start" font-weight="600">54 + 42 = 96 ≠ 84</text>
+<text x="32.0" y="222.0" font-size="14" fill="#23845A" text-anchor="start" font-weight="600">正解</text>
+<text x="108.0" y="252.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">甲</text>
+<rect x="120.0" y="232.0" width="162.0" height="30.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="201.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">36</text>
+<rect x="282.0" y="232.0" width="54.0" height="30.0" rx="3" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="309.0" y="252.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">12</text>
+<text x="108.0" y="292.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">乙</text>
+<rect x="120.0" y="272.0" width="162.0" height="30.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="201.0" y="292.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">36</text>
+<text x="348.0" y="252.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">48 + 36 = 84</text>
+</svg>

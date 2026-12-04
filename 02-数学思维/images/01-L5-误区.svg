@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 338" width="800" height="338" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>角被数了两次</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="337" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">角被数了两次</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">6 × 6 方阵：四条边各 6 块，但四个角同时在两条边上</text>
+<rect x="80.0" y="96.0" width="32.0" height="32.0" rx="2" fill="#F3C9C0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="114.0" y="96.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="148.0" y="96.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="182.0" y="96.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="216.0" y="96.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="250.0" y="96.0" width="32.0" height="32.0" rx="2" fill="#F3C9C0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="80.0" y="130.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="114.0" y="130.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="148.0" y="130.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="182.0" y="130.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="216.0" y="130.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="250.0" y="130.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="164.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="114.0" y="164.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="148.0" y="164.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="182.0" y="164.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="216.0" y="164.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="250.0" y="164.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="198.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="114.0" y="198.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="148.0" y="198.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="182.0" y="198.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="216.0" y="198.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="250.0" y="198.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="232.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="114.0" y="232.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="148.0" y="232.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="182.0" y="232.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="216.0" y="232.0" width="32.0" height="32.0" rx="2" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="250.0" y="232.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="80.0" y="266.0" width="32.0" height="32.0" rx="2" fill="#F3C9C0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="114.0" y="266.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="148.0" y="266.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="182.0" y="266.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="216.0" y="266.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="250.0" y="266.0" width="32.0" height="32.0" rx="2" fill="#F3C9C0" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="400.0" y="100.0" width="368.0" height="56.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="584.0" y="122.9" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">错</text>
+<text x="584.0" y="144.3" font-size="14" fill="#1F2937" text-anchor="middle">4n = 24：每个角数了两次</text>
+<rect x="400.0" y="168.0" width="368.0" height="56.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="584.0" y="190.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">对</text>
+<text x="584.0" y="212.3" font-size="14" fill="#1F2937" text-anchor="middle">4n − 4 = 20</text>
+<rect x="400.0" y="236.0" width="368.0" height="56.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="584.0" y="258.9" font-size="15" fill="#B26F12" text-anchor="middle" font-weight="600">注意范围</text>
+<text x="584.0" y="280.3" font-size="14" fill="#1F2937" text-anchor="middle">n = 1 时只有 1 块，4n − 4 = 0 不对</text>
+</svg>

@@ -18,48 +18,6 @@ def seg(f, x0, k, a, b, y, h, tone, s=None, dash=None, fill=None):
 
 
 # ---------------- L1 ----------------
-f = Fig("04-L1-误区", W, 0, "两种常见错解与正解对比", "每 1 格代表 1 人；红色虚线是全班 40 人")
-X0, k = 150, 13
-rows = [("全班", 104), ("直接相加", 156), ("按重叠摆放", 222)]
-for nm, y in rows:
-    f.text(X0 - 14, y + 19, nm, 14, INK, "end", bold=True)
-seg(f, X0, k, 0, 40, 104, 28, "slate", "40")
-seg(f, X0, k, 0, 23, 156, 28, "blue", "篮球 23")
-seg(f, X0, k, 23, 42, 156, 28, "green", "足球 19")
-f.text(X0 + 42 * k + 8, 175, "42 ✗", 14, T["red"][0], "start", bold=True)
-seg(f, X0, k, 0, 23, 210, 24, "blue", "篮球 23")
-seg(f, X0, k, 15, 34, 238, 24, "green", "足球 19")
-box(f, X0 + 15 * k, 210, 8 * k, 52, "purple", rx=3, fill="none", dash="4 3", sw=2)
-f.text(X0 + 19 * k, 280, "重叠 8", 13, T["purple"][0], bold=True)
-seg(f, X0, k, 34, 40, 238, 24, "slate", "6", dash="4 3")
-f.text(X0 + 37 * k, 280, "都不参加", 12, MUTED)
-line(f, X0 + 40 * k, 94, X0 + 40 * k, 270, T["red"][0], 1.5, "6 4")
-cw = (W - 64 - 32) / 3
-for i, (hd, s, tone) in enumerate([("错解一", "至少一项 = 23 + 19 = 42", "red"), ("错解二", "都不参加 = 40 − 23 − 19 = −2", "red"),
-                                    ("正解", "23 + 19 − 8 = 34，40 − 34 = 6", "green")]):
-    f.card(32 + i * (cw + 16), 300, cw, 64, tone, [s], head=hd, size=13)
-f.h = 300 + 64 + 24
-f.save()
-
-f = Fig("04-L1-范围", W, 0, "重叠人数的范围：2 ≤ x ≤ 19", "两项都参加的人数未知时，看两种极端摆放")
-X0, k = 130, 12
-f.text(32, 108, "重叠最少", 14, T["blue"][0], "start", bold=True)
-seg(f, X0, k, 0, 23, 120, 26, "blue", "篮球 23")
-seg(f, X0, k, 21, 40, 150, 26, "green", "足球 19")
-box(f, X0 + 21 * k, 120, 2 * k, 56, "purple", rx=3, fill="none", dash="4 3", sw=2)
-f.text(X0 + 40 * k + 10, 156, "重叠 2，都不参加 0", 13, INK, "start")
-f.text(32, 214, "重叠最多", 14, T["green"][0], "start", bold=True)
-seg(f, X0, k, 0, 23, 226, 26, "blue", "篮球 23")
-seg(f, X0, k, 0, 19, 256, 26, "green", "足球 19")
-box(f, X0, 226, 19 * k, 56, "purple", rx=3, fill="none", dash="4 3", sw=2)
-seg(f, X0, k, 23, 40, 256, 26, "slate", "都不参加 17", dash="4 3")
-f.text(X0 + 40 * k + 10, 262, "重叠 19", 13, INK, "start")
-for y in (114, 220):
-    line(f, X0 + 40 * k, y, X0 + 40 * k, y + 70, T["red"][0], 1.5, "6 4")
-f.card(32, 304, W - 64, 48, "slate", ["至少一项 = 42 − x 不能超过 40，所以 x ≥ 2；重叠不能超过人数少的一组，所以 x ≤ 19"], size=13)
-f.h = 304 + 48 + 24
-f.save()
-
 # ---------------- L2 ----------------
 f = Fig("04-L2-割补", W, 0, "平行四边形割补成长方形", "沿高剪下左边的三角形，平移到右边")
 s, X, Y = 22, 60, 120
@@ -222,6 +180,138 @@ for i, v in enumerate(vals):
     f.text(x + 45, base + 18, labels[i], 12, MUTED)
 line(f, 60, base, 760, base, MUTED)
 f.h = base + 44
+f.save()
+
+
+# ---------------- L1 例子 ----------------
+def venn(f, y0, la, lb, a_only, both, b_only, ta="blue", tb="green", gap=None, r=88):
+    """两个圆；gap 不为 None 时两圆分开（没有重叠）。"""
+    cx = 250
+    d = 120 if gap is None else 2 * r + gap
+    ca, cb = cx - d / 2 + 60, cx + d / 2 + 60
+    cy = y0 + r + 24
+    circle(f, ca, cy, r, ta, fill=T[ta][1] if False else "none", sw=2)
+    circle(f, cb, cy, r, tb, fill="none", sw=2)
+    f.text(ca - (30 if gap is None else 0), y0 + 12, la, 14, T[ta][0], bold=True)
+    f.text(cb + (30 if gap is None else 0), y0 + 12, lb, 14, T[tb][0], bold=True)
+    if gap is None:
+        f.text(ca - 45, cy + 7, a_only, 20, INK, bold=True)
+        f.text((ca + cb) / 2, cy + 7, both, 20, T["red"][0], bold=True)
+        f.text(cb + 45, cy + 7, b_only, 20, INK, bold=True)
+    else:
+        f.text(ca, cy + 7, a_only, 20, INK, bold=True)
+        f.text(cb, cy + 7, b_only, 20, INK, bold=True)
+    return cy + r
+
+
+f = Fig("04-L1-例2", W, 0, "上午 30 人，下午 25 人，两次都来 10 人", "重叠部分是两次都来的人：只能算一次")
+yb = venn(f, 88, "上午 30", "下午 25", "20", "10", "15")
+f.card(500, 120, 250, 150, "green", ["30 + 25 − 10 = 45", "检验：20 + 10 + 15 = 45"], head="来过的人", size=14)
+f.h = yb + 28
+f.save()
+
+f = Fig("04-L1-例3", W, 0, "两张购物清单合起来要买几样", "小明 6 样，小红 5 样，有 2 样相同")
+yb = venn(f, 88, "小明 6 样", "小红 5 样", "4", "2", "3", "amber", "purple")
+f.card(500, 120, 250, 150, "green", ["6 + 5 − 2 = 9", "检验：4 + 2 + 3 = 9"], head="合起来", size=14)
+f.h = yb + 28
+f.save()
+
+f = Fig("04-L1-例4", W, 0, "没有重叠时，直接相加", "全班男生 22 人、女生 18 人，没有人同时属于两组")
+yb = venn(f, 88, "男生 22", "女生 18", "22", "", "18", gap=24, r=80)
+f.card(500, 120, 250, 150, "green", ["重叠是 0", "22 + 18 − 0 = 40"], head="全班", size=14)
+f.h = yb + 28
+f.save()
+
+
+# ---------------- L2 更多例子 ----------------
+def poly(f, pts, tone, dash=None, solid=False):
+    d = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + " Z"
+    fg, bg, bd = T[tone]
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    f.add(f'<path d="{d}" fill="{fg if solid else bg}" stroke="{fg}" stroke-width="1.5"{da} stroke-linejoin="round"/>')
+
+
+f = Fig("04-L2-例1", W, 0, "两个同样的三角形拼成平行四边形", "把三角形转半圈，和原来的拼在一起")
+k, x0, base = 40, 90, 290
+P = lambda a, b: (x0 + a * k, base - b * k)
+poly(f, [P(0, 0), P(6, 0), P(2, 4)], "blue")
+poly(f, [P(6, 0), P(8, 4), P(2, 4)], "amber", dash="6 4")
+line(f, *P(2, 4), *P(2, 0), T["red"][0], 1.5, "4 3")
+f.text(P(2, 2)[0] - 8, P(2, 2)[1] + 5, "高 4", 13, T["red"][0], "end", bold=True)
+f.text(P(3, 0)[0], base + 22, "底 6", 13, T["blue"][0], bold=True)
+f.text(P(3.2, 1.2)[0], P(3.2, 1.2)[1] + 5, "原来的", 13, T["blue"][0], bold=True)
+f.text(P(5.4, 2.8)[0], P(5.4, 2.8)[1] + 5, "转过来的", 13, T["amber"][0], bold=True)
+f.card(490, 120, 260, 150, "green", ["平行四边形 6 × 4 = 24", "一个三角形 24 ÷ 2 = 12"], head="面积", size=14)
+f.h = base + 40
+f.save()
+
+f = Fig("04-L2-例2", W, 0, "L 形：补一块，或者切两块", "8 × 6 的长方形缺了右上角 3 × 2")
+k = 22
+
+
+def lshape(xo, yo, mode):
+    Q = lambda a, b: (xo + a * k, yo + (6 - b) * k)
+    if mode == "补":
+        poly(f, [Q(0, 0), Q(8, 0), Q(8, 4), Q(5, 4), Q(5, 6), Q(0, 6)], "blue")
+        box(f, *Q(5, 6), 3 * k, 2 * k, "red", rx=0, dash="5 4", fill="#FFFFFF")
+        f.text(Q(6.5, 5)[0], Q(6.5, 5)[1] + 5, "缺 6", 13, T["red"][0], bold=True)
+        f.text(Q(2.5, 2.5)[0], Q(2.5, 2.5)[1] + 5, "8 × 6 = 48", 14, INK, bold=True)
+    else:
+        box(f, *Q(0, 4), 8 * k, 4 * k, "blue", rx=0)
+        box(f, *Q(0, 6), 5 * k, 2 * k, "amber", rx=0)
+        f.text(Q(4, 2)[0], Q(4, 2)[1] + 5, "8 × 4 = 32", 14, INK, bold=True)
+        f.text(Q(2.5, 5)[0], Q(2.5, 5)[1] + 5, "5 × 2 = 10", 14, INK, bold=True)
+    f.text(Q(4, 0)[0], Q(4, 0)[1] + 20, "8", 13, MUTED)
+    f.text(Q(0, 3)[0] - 10, Q(0, 3)[1] + 5, "6", 13, MUTED, "end")
+
+
+lshape(80, 110, "补")
+lshape(450, 110, "切")
+f.pill(80 + 4 * k, 96, "补成大长方形再减", "blue", 13, anchor="middle", solid=True)
+f.pill(450 + 4 * k, 96, "切成两个长方形", "amber", 13, anchor="middle", solid=True)
+ask(f, 110 + 6 * k + 40, "48 − 6 = 42，32 + 10 = 42：两种分法，面积一样。", tag="结果")
+f.save()
+
+f = Fig("04-L2-例3", W, 0, "七巧板：拆开重新摆，总面积不变", "以小方格为单位，七块的面积是 4、4、2、2、2、1、1")
+k = 40
+TAN = [("4", "blue", [(0, 0), (4, 0), (2, 2)]), ("4", "green", [(0, 0), (2, 2), (0, 4)]),
+       ("2", "amber", [(2, 4), (4, 4), (4, 2)]), ("2", "purple", [(2, 2), (3, 1), (4, 2), (3, 3)]),
+       ("1", "red", [(4, 0), (4, 2), (3, 1)]), ("2", "slate", [(0, 4), (1, 3), (3, 3), (2, 4)]),
+       ("1", "red", [(1, 3), (2, 2), (3, 3)])]
+
+
+def draw_tan(dx, dy, moves=None):
+    for i, (a, tone, pts) in enumerate(TAN):
+        mx, my = moves[i] if moves else (0, 0)
+        q = [(dx + (x + mx) * k, dy + (4 - y - my) * k) for x, y in pts]
+        poly(f, q, tone)
+        cx = sum(p[0] for p in q) / len(q)
+        cy = sum(p[1] for p in q) / len(q)
+        f.text(cx, cy + 5, a, 13, INK, bold=True)
+
+
+draw_tan(70, 128)
+f.text(70 + 2 * k, 128 + 4.6 * k + 26, "拼成 4 × 4 的正方形", 13, MUTED)
+draw_tan(380, 128, [(0, -0.6), (-0.6, 0), (0.6, 0.6), (0.4, 0), (1.2, -0.4), (-0.5, 0.6), (0, 0.3)])
+f.text(380 + 2 * k, 128 + 4.6 * k + 26, "拆开挪动，不重叠", 13, MUTED)
+f.card(620, 130, 150, 120, "green", ["4+4+2+2", "+2+1+1", "= 16"], head="总面积", size=14)
+f.h = 128 + 4.6 * k + 50
+f.save()
+
+f = Fig("04-L2-例4", W, 0, "折纸不是剪拼（反例）", "对折后看起来只剩一半大，其实是两层叠在了一起")
+k = 26
+box(f, 70, 120, 8 * k, 4 * k, "blue", rx=0)
+line(f, 70 + 4 * k, 116, 70 + 4 * k, 124 + 4 * k, T["red"][0], 1.5, "5 4")
+f.text(70 + 4 * k, 120 + 4 * k + 24, "展开：8 × 4 = 32", 13, INK, bold=True)
+f.arrow(70 + 8 * k + 20, 120 + 2 * k, 70 + 8 * k + 90, 120 + 2 * k, color=MUTED)
+f.label(70 + 8 * k + 55, 120 + 2 * k - 14, "对折", 12, INK)
+xf = 70 + 8 * k + 110
+box(f, xf + 8, 112, 4 * k, 4 * k, "blue", rx=0, dash="4 3")
+box(f, xf, 120, 4 * k, 4 * k, "amber", rx=0)
+f.text(xf + 2 * k, 120 + 2 * k + 5, "两层", 14, INK, bold=True)
+f.text(xf + 2 * k, 120 + 4 * k + 24, "看起来 4 × 4 = 16", 13, INK, bold=True)
+f.card(xf + 4 * k + 40, 120, 170, 4 * k, "red", ["纸还是 32", "只是叠起来了"], head="重叠了", size=13)
+ask(f, 120 + 4 * k + 48, "面积守恒要求不重叠、不留缝；折叠让纸重叠，所以不能用。", tag="注意")
 f.save()
 
 print("done")

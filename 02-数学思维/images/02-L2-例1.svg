@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 298" width="800" height="298" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两个奇数相加，多出来的两个 1 凑成一对</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="297" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">两个奇数相加，多出来的两个 1 凑成一对</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两个点一列；奇数总会单出一个（红点）</text>
+<circle cx="60.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="60.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="84.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="84.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="108.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="108.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="132.0" cy="130.0" r="8" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="96.0" y="196.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">7 = 2×3 + 1</text>
+<text x="182.0" y="148.0" font-size="24" fill="#1F2937" text-anchor="middle" font-weight="600">+</text>
+<circle cx="222.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="222.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="246.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="246.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="270.0" cy="130.0" r="8" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="246.0" y="196.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">5 = 2×2 + 1</text>
+<text x="320.0" y="148.0" font-size="24" fill="#1F2937" text-anchor="middle" font-weight="600">=</text>
+<circle cx="360.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="360.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="384.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="384.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="408.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="408.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="432.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="432.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="456.0" cy="130.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="456.0" cy="154.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="480.0" cy="130.0" r="8" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="480.0" cy="154.0" r="8" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="420.0" y="196.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">12 = 2×6</text>
+<rect x="32.0" y="230.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="241.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="256.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">用字母</text>
+<text x="110.0" y="257.0" font-size="14" fill="#1F2937" text-anchor="start">一般地：(2a+1) + (2b+1) = 2a + 2b + 2 = 2(a+b+1)，是偶数。</text>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 366" width="800" height="366" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>6 行 8 列：队伍和地砖是同一个结构</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="365" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">6 行 8 列：队伍和地砖是同一个结构</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">数总数时，只保留“几行”和“每行几个”</text>
+<rect x="32.0" y="92.0" width="360.0" height="190.0" rx="12" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="46.0" y="102.5" width="148.1" height="23" rx="11.5" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="120.0" y="118.7" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">队伍：6 行，每行 8 人</text>
+<circle cx="135.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="157.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="201.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="223.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="245.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="267.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="289.0" cy="140.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="135.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="157.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="201.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="223.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="245.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="267.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="289.0" cy="162.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="135.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="157.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="201.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="223.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="245.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="267.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="289.0" cy="184.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="135.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="157.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="201.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="223.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="245.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="267.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="289.0" cy="206.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="135.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="157.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="201.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="223.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="245.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="267.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="289.0" cy="228.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="135.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="157.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="201.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="223.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="245.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="267.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="289.0" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="408.0" y="92.0" width="360.0" height="190.0" rx="12" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="422.0" y="102.5" width="148.1" height="23" rx="11.5" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="496.0" y="118.7" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">地砖：6 行，每行 8 块</text>
+<rect x="500.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="522.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="544.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="566.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="588.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="610.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="632.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="654.0" y="130.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="500.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="522.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="544.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="566.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="588.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="610.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="632.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="654.0" y="152.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="500.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="522.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="544.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="566.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="588.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="610.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="632.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="654.0" y="174.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="500.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="522.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="544.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="566.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="588.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="610.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="632.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="654.0" y="196.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="500.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="522.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="544.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="566.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="588.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="610.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="632.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="654.0" y="218.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="500.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="522.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="544.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="566.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="588.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="610.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="632.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="654.0" y="240.0" width="20.0" height="20.0" rx="2" fill="#BFE3CF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="32.0" y="298.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="309.0" width="64.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="78.0" y="324.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">相同结构</text>
+<text x="122.0" y="325.0" font-size="14" fill="#1F2937" text-anchor="start">两个都是 6 × 8 = 48：人和地砖不同，行列结构相同。</text>
+</svg>

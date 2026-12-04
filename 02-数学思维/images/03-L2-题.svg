@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 396" width="800" height="396" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>边长为 a + b 的正方形</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="395" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">边长为 a + b 的正方形</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每条边分成 a 和 b 两段；四小块的面积分别是多少？</text>
+<rect x="100.0" y="118.0" width="250.0" height="250.0" rx="0" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+<line x1="250.0" y1="118.0" x2="250.0" y2="368.0" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="100.0" y1="268.0" x2="350.0" y2="268.0" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="175.0" y="201.0" font-size="24" fill="#6B7280" text-anchor="middle" font-weight="600">?</text>
+<text x="300.0" y="201.0" font-size="24" fill="#6B7280" text-anchor="middle" font-weight="600">?</text>
+<text x="175.0" y="326.0" font-size="24" fill="#6B7280" text-anchor="middle" font-weight="600">?</text>
+<text x="300.0" y="326.0" font-size="24" fill="#6B7280" text-anchor="middle" font-weight="600">?</text>
+<text x="175.0" y="108.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">a</text>
+<text x="300.0" y="108.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">b</text>
+<text x="88.0" y="198.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">a</text>
+<text x="88.0" y="323.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">b</text>
+<rect x="440.0" y="140.0" width="328.0" height="64.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="604.0" y="177.4" font-size="15" fill="#1F2937" text-anchor="middle">整个正方形面积 = (a + b)²</text>
+<rect x="440.0" y="222.0" width="328.0" height="64.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="604.0" y="259.4" font-size="15" fill="#1F2937" text-anchor="middle">它等于 a² + b² 吗？</text>
+</svg>

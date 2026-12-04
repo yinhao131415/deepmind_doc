@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>证据从弱到强</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">证据从弱到强</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">生活中的结论要和证据的强度相匹配；数学命题需要证明</text>
+<rect x="32.0" y="236.0" width="175.0" height="64.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="119.5" y="264.0" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">一个案例</text>
+<text x="119.5" y="290.0" font-size="11" fill="#1F2937" text-anchor="middle">只能说“这一次发生了”</text>
+<rect x="219.0" y="200.0" width="175.0" height="100.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="306.5" y="228.0" font-size="15" fill="#B26F12" text-anchor="middle" font-weight="600">多个案例</text>
+<text x="306.5" y="254.0" font-size="11" fill="#1F2937" text-anchor="middle">可能有规律，但原因不确定</text>
+<rect x="406.0" y="164.0" width="175.0" height="136.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="493.5" y="192.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">有对照的比较</text>
+<text x="493.5" y="218.0" font-size="11" fill="#1F2937" text-anchor="middle">其他条件相近，只差一个因素</text>
+<rect x="593.0" y="128.0" width="175.0" height="172.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="680.5" y="156.0" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">数学证明</text>
+<text x="680.5" y="182.0" font-size="11" fill="#1F2937" text-anchor="middle">对所有对象都成立</text>
+<line x1="40.0" y1="316.0" x2="760.0" y2="316.0" stroke="#6B7280" stroke-width="2" marker-end="url(#ah)"/>
+<text x="760.0" y="340.0" font-size="12" fill="#6B7280" text-anchor="end">证据越强，能支持的结论越大</text>
+</svg>

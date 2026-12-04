@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 386" width="800" height="386" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两种预测规则的误差记录</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="385" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">两种预测规则的误差记录</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">假设数据（°C）：周一到周日 12、14、13、15、17、16、18，下周一实际 17；误差 = 预测 − 实际</text>
+<rect x="32.0" y="96.0" width="110.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="87.0" y="117.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600"></text>
+<rect x="142.0" y="96.0" width="104.3" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="194.2" y="117.7" font-size="13" fill="#1F2937" text-anchor="middle">周四</text>
+<rect x="246.3" y="96.0" width="104.3" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="298.5" y="117.7" font-size="13" fill="#1F2937" text-anchor="middle">周五</text>
+<rect x="350.7" y="96.0" width="104.3" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="402.8" y="117.7" font-size="13" fill="#1F2937" text-anchor="middle">周六</text>
+<rect x="455.0" y="96.0" width="104.3" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="507.2" y="117.7" font-size="13" fill="#1F2937" text-anchor="middle">周日</text>
+<rect x="559.3" y="96.0" width="104.3" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="611.5" y="117.7" font-size="13" fill="#1F2937" text-anchor="middle">下周一</text>
+<rect x="663.7" y="96.0" width="104.3" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="715.8" y="117.7" font-size="13" fill="#1F2937" text-anchor="middle">平均绝对误差</text>
+<rect x="32.0" y="130.0" width="110.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="151.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">实际</text>
+<rect x="142.0" y="130.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.2" y="151.7" font-size="13" fill="#1F2937" text-anchor="middle">15</text>
+<rect x="246.3" y="130.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="298.5" y="151.7" font-size="13" fill="#1F2937" text-anchor="middle">17</text>
+<rect x="350.7" y="130.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="402.8" y="151.7" font-size="13" fill="#1F2937" text-anchor="middle">16</text>
+<rect x="455.0" y="130.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="507.2" y="151.7" font-size="13" fill="#1F2937" text-anchor="middle">18</text>
+<rect x="559.3" y="130.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="611.5" y="151.7" font-size="13" fill="#1F2937" text-anchor="middle">17</text>
+<rect x="663.7" y="130.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="715.8" y="151.7" font-size="13" fill="#1F2937" text-anchor="middle"></text>
+<rect x="32.0" y="164.0" width="110.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="185.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">最近一天</text>
+<rect x="142.0" y="164.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.2" y="185.7" font-size="13" fill="#1F2937" text-anchor="middle">13</text>
+<rect x="246.3" y="164.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="298.5" y="185.7" font-size="13" fill="#1F2937" text-anchor="middle">15</text>
+<rect x="350.7" y="164.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="402.8" y="185.7" font-size="13" fill="#1F2937" text-anchor="middle">17</text>
+<rect x="455.0" y="164.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="507.2" y="185.7" font-size="13" fill="#1F2937" text-anchor="middle">16</text>
+<rect x="559.3" y="164.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="611.5" y="185.7" font-size="13" fill="#1F2937" text-anchor="middle">18</text>
+<rect x="663.7" y="164.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="715.8" y="185.7" font-size="13" fill="#1F2937" text-anchor="middle"></text>
+<rect x="32.0" y="198.0" width="110.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="219.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">  误差</text>
+<rect x="142.0" y="198.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="194.2" y="219.7" font-size="13" fill="#1F2937" text-anchor="middle">-2</text>
+<rect x="246.3" y="198.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="298.5" y="219.7" font-size="13" fill="#1F2937" text-anchor="middle">-2</text>
+<rect x="350.7" y="198.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="402.8" y="219.7" font-size="13" fill="#1F2937" text-anchor="middle">+1</text>
+<rect x="455.0" y="198.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="507.2" y="219.7" font-size="13" fill="#1F2937" text-anchor="middle">-2</text>
+<rect x="559.3" y="198.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="611.5" y="219.7" font-size="13" fill="#1F2937" text-anchor="middle">+1</text>
+<rect x="663.7" y="198.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="715.8" y="219.7" font-size="13" fill="#1F2937" text-anchor="middle">1.6</text>
+<rect x="32.0" y="232.0" width="110.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="253.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">三天均值</text>
+<rect x="142.0" y="232.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.2" y="253.7" font-size="13" fill="#1F2937" text-anchor="middle">13</text>
+<rect x="246.3" y="232.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="298.5" y="253.7" font-size="13" fill="#1F2937" text-anchor="middle">14</text>
+<rect x="350.7" y="232.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="402.8" y="253.7" font-size="13" fill="#1F2937" text-anchor="middle">15</text>
+<rect x="455.0" y="232.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="507.2" y="253.7" font-size="13" fill="#1F2937" text-anchor="middle">16</text>
+<rect x="559.3" y="232.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="611.5" y="253.7" font-size="13" fill="#1F2937" text-anchor="middle">17</text>
+<rect x="663.7" y="232.0" width="104.3" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="715.8" y="253.7" font-size="13" fill="#1F2937" text-anchor="middle"></text>
+<rect x="32.0" y="266.0" width="110.0" height="34.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="287.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">  误差</text>
+<rect x="142.0" y="266.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="194.2" y="287.7" font-size="13" fill="#1F2937" text-anchor="middle">-2</text>
+<rect x="246.3" y="266.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="298.5" y="287.7" font-size="13" fill="#1F2937" text-anchor="middle">-3</text>
+<rect x="350.7" y="266.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="402.8" y="287.7" font-size="13" fill="#1F2937" text-anchor="middle">-1</text>
+<rect x="455.0" y="266.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="507.2" y="287.7" font-size="13" fill="#1F2937" text-anchor="middle">-2</text>
+<rect x="559.3" y="266.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="611.5" y="287.7" font-size="13" fill="#1F2937" text-anchor="middle">0</text>
+<rect x="663.7" y="266.0" width="104.3" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="715.8" y="287.7" font-size="13" fill="#1F2937" text-anchor="middle">1.6</text>
+<rect x="32.0" y="318.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="329.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="344.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">结论</text>
+<text x="98.0" y="345.0" font-size="14" fill="#1F2937" text-anchor="start">两种规则这周的平均误差一样：5 天数据太少，还不能说哪种更好。</text>
+</svg>

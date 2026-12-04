@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 324" width="800" height="324" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>下雨会让地面湿，地面湿不一定是下雨</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="323" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">下雨会让地面湿，地面湿不一定是下雨</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">大圈：地面湿的情况；小圈：下雨的情况</text>
+<ellipse cx="260" cy="200" rx="230" ry="100" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<ellipse cx="170" cy="212" rx="100" ry="62" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="363.5" y="130.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">地面湿</text>
+<text x="170.0" y="174.0" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">下雨了</text>
+<rect x="129.5" y="218.5" width="81.0" height="23" rx="11.5" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="170.0" y="234.7" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">雨后的马路</text>
+<rect x="339.5" y="206.5" width="81.0" height="23" rx="11.5" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="380.0" y="222.7" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">洒水车开过</text>
+<rect x="520.0" y="112.0" width="248.0" height="70.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="644.0" y="141.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">正着推：成立</text>
+<text x="644.0" y="163.3" font-size="14" fill="#1F2937" text-anchor="middle">下雨了 → 地面湿</text>
+<rect x="520.0" y="194.0" width="248.0" height="84.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="644.0" y="220.4" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">反过来：不一定</text>
+<text x="644.0" y="241.8" font-size="14" fill="#1F2937" text-anchor="middle">地面湿 → 下雨了？</text>
+<text x="644.0" y="262.8" font-size="14" fill="#1F2937" text-anchor="middle">可能是洒水车开过</text>
+</svg>

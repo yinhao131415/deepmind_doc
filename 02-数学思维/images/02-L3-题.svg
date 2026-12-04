@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两条直线相交成四个角</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="389" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">两条直线相交成四个角</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">相邻的两个角分别是 3x 和 2x；另外两个角未知</text>
+<line x1="390.0" y1="230.0" x2="130.0" y2="230.0" stroke="#1F2937" stroke-width="2"/>
+<line x1="300.2" y1="106.4" x2="219.8" y2="353.6" stroke="#1F2937" stroke-width="2"/>
+<circle cx="260.0" cy="230.0" r="3.5" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<path d="M286.0,230.0 A26,26 0 0,0 268.0,205.3" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="310.2" y="198.6" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">2x</text>
+<path d="M268.0,205.3 A26,26 0 0,0 234.0,230.0" fill="none" stroke="#23845A" stroke-width="1.5"/>
+<text x="223.6" y="184.8" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">3x</text>
+<path d="M234.0,230.0 A26,26 0 0,0 252.0,254.7" fill="none" stroke="#475569" stroke-width="1.5"/>
+<text x="209.8" y="271.4" font-size="15" fill="#475569" text-anchor="middle" font-weight="600">?</text>
+<path d="M252.0,254.7 A26,26 0 0,0 286.0,230.0" fill="none" stroke="#475569" stroke-width="1.5"/>
+<text x="296.4" y="285.2" font-size="15" fill="#475569" text-anchor="middle" font-weight="600">?</text>
+<rect x="470.0" y="130.0" width="298.0" height="150.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="619.0" y="178.9" font-size="15" fill="#475569" text-anchor="middle" font-weight="600">任务</text>
+<text x="619.0" y="200.3" font-size="14" fill="#1F2937" text-anchor="middle">3x 和 2x 相邻</text>
+<text x="619.0" y="221.3" font-size="14" fill="#1F2937" text-anchor="middle">求四个角各是多少度</text>
+<text x="619.0" y="242.3" font-size="14" fill="#1F2937" text-anchor="middle">每一步写出依据</text>
+</svg>

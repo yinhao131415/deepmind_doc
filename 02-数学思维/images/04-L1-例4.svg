@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>没有重叠时，直接相加</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">没有重叠时，直接相加</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">全班男生 22 人、女生 18 人，没有人同时属于两组</text>
+<circle cx="218.0" cy="192.0" r="80" fill="none" stroke="#2F5FC4" stroke-width="2"/>
+<circle cx="402.0" cy="192.0" r="80" fill="none" stroke="#23845A" stroke-width="2"/>
+<text x="218.0" y="100.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">男生 22</text>
+<text x="402.0" y="100.0" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">女生 18</text>
+<text x="218.0" y="199.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">22</text>
+<text x="402.0" y="199.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">18</text>
+<rect x="500.0" y="120.0" width="250.0" height="150.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="625.0" y="179.4" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">全班</text>
+<text x="625.0" y="200.8" font-size="14" fill="#1F2937" text-anchor="middle">重叠是 0</text>
+<text x="625.0" y="221.8" font-size="14" fill="#1F2937" text-anchor="middle">22 + 18 − 0 = 40</text>
+</svg>

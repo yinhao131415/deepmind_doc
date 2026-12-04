@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>三个交点，只有两个是切换点</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="379" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">三个交点，只有两个是切换点</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">粗线是每个用量下的最低费用；B、C 的交点在 A 的上方</text>
+<line x1="80.0" y1="100.0" x2="80.0" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="156.7" y1="100.0" x2="156.7" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="156.7" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">5</text>
+<line x1="233.3" y1="100.0" x2="233.3" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="233.3" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">10</text>
+<line x1="310.0" y1="100.0" x2="310.0" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="310.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">15</text>
+<line x1="386.7" y1="100.0" x2="386.7" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="386.7" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">20</text>
+<line x1="463.3" y1="100.0" x2="463.3" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="463.3" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">25</text>
+<line x1="540.0" y1="100.0" x2="540.0" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="540.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">30</text>
+<line x1="80.0" y1="330.0" x2="540.0" y2="330.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="334.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="80.0" y1="294.6" x2="540.0" y2="294.6" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="298.6" font-size="11" fill="#6B7280" text-anchor="end">20</text>
+<line x1="80.0" y1="259.2" x2="540.0" y2="259.2" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="263.2" font-size="11" fill="#6B7280" text-anchor="end">40</text>
+<line x1="80.0" y1="223.8" x2="540.0" y2="223.8" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="227.8" font-size="11" fill="#6B7280" text-anchor="end">60</text>
+<line x1="80.0" y1="188.5" x2="540.0" y2="188.5" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="192.5" font-size="11" fill="#6B7280" text-anchor="end">80</text>
+<line x1="80.0" y1="153.1" x2="540.0" y2="153.1" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="157.1" font-size="11" fill="#6B7280" text-anchor="end">100</text>
+<line x1="80.0" y1="117.7" x2="540.0" y2="117.7" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="121.7" font-size="11" fill="#6B7280" text-anchor="end">120</text>
+<line x1="80.0" y1="330.0" x2="554.0" y2="330.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="330.0" x2="80.0" y2="86.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="554.0" y="366.0" font-size="12" fill="#6B7280" text-anchor="end">用量 x</text>
+<text x="88.0" y="94.0" font-size="12" fill="#6B7280" text-anchor="start">费用 y</text>
+<polyline points="80.0,276.9 540.0,170.8" fill="none" stroke="#2F5FC4" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="80.0,312.3 540.0,100.0" fill="none" stroke="#B26F12" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="80.0,241.5 540.0,188.5" fill="none" stroke="#23845A" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="80.0,312.3 233.3,241.5 386.7,206.2 540.0,188.5" fill="none" stroke="#475569" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="233.3" cy="241.5" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="386.7" cy="206.2" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="284.4" cy="217.9" r="6" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="284.4" cy="229.7" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="200.3" y="193.0" width="88.2" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="244.4" y="206.3" font-size="12" fill="#C2412D" text-anchor="middle">B=C≈63.3 ✗</text>
+<text x="548.0" y="174.8" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">A</text>
+<text x="548.0" y="104.0" font-size="13" fill="#B26F12" text-anchor="start" font-weight="600">B</text>
+<text x="548.0" y="192.5" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">C</text>
+<rect x="580.0" y="110.0" width="188.0" height="54.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="674.0" y="141.7" font-size="13" fill="#1F2937" text-anchor="middle">x &lt; 10：B 最便宜</text>
+<rect x="580.0" y="176.0" width="188.0" height="54.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="674.0" y="207.7" font-size="13" fill="#1F2937" text-anchor="middle">10 &lt; x &lt; 20：A</text>
+<rect x="580.0" y="242.0" width="188.0" height="54.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="674.0" y="273.7" font-size="13" fill="#1F2937" text-anchor="middle">x &gt; 20：C</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>汽车行驶的路程：s = 60t</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="339" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">汽车行驶的路程：s = 60t</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">速度 60 千米/时不变；时间 t 可以取小数，所以画成一条连续的线</text>
+<rect x="32.0" y="100.0" width="128.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="96.0" y="121.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">时间 t（时）</text>
+<rect x="160.0" y="100.0" width="52.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="186.0" y="121.7" font-size="13" fill="#1F2937" text-anchor="middle">0</text>
+<rect x="212.0" y="100.0" width="52.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="238.0" y="121.7" font-size="13" fill="#1F2937" text-anchor="middle">0.5</text>
+<rect x="264.0" y="100.0" width="52.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="290.0" y="121.7" font-size="13" fill="#1F2937" text-anchor="middle">1</text>
+<rect x="316.0" y="100.0" width="52.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="342.0" y="121.7" font-size="13" fill="#1F2937" text-anchor="middle">1.5</text>
+<rect x="368.0" y="100.0" width="52.0" height="34.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="394.0" y="121.7" font-size="13" fill="#1F2937" text-anchor="middle">2</text>
+<rect x="32.0" y="134.0" width="128.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="96.0" y="155.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">路程 s（千米）</text>
+<rect x="160.0" y="134.0" width="52.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="186.0" y="155.7" font-size="13" fill="#1F2937" text-anchor="middle">0</text>
+<rect x="212.0" y="134.0" width="52.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="238.0" y="155.7" font-size="13" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="264.0" y="134.0" width="52.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="290.0" y="155.7" font-size="13" fill="#1F2937" text-anchor="middle">60</text>
+<rect x="316.0" y="134.0" width="52.0" height="34.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="342.0" y="155.7" font-size="13" fill="#1F2937" text-anchor="middle">90</text>
+<rect x="368.0" y="134.0" width="52.0" height="34.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="394.0" y="155.7" font-size="13" fill="#1F2937" text-anchor="middle">120</text>
+<line x1="470.0" y1="96.0" x2="470.0" y2="276.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="470.0" y="294.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="540.0" y1="96.0" x2="540.0" y2="276.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="540.0" y="294.0" font-size="11" fill="#6B7280" text-anchor="middle">0.5</text>
+<line x1="610.0" y1="96.0" x2="610.0" y2="276.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="610.0" y="294.0" font-size="11" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="680.0" y1="96.0" x2="680.0" y2="276.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="680.0" y="294.0" font-size="11" fill="#6B7280" text-anchor="middle">1.5</text>
+<line x1="750.0" y1="96.0" x2="750.0" y2="276.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="750.0" y="294.0" font-size="11" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="470.0" y1="276.0" x2="750.0" y2="276.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="462.0" y="280.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="470.0" y1="231.0" x2="750.0" y2="231.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="462.0" y="235.0" font-size="11" fill="#6B7280" text-anchor="end">30</text>
+<line x1="470.0" y1="186.0" x2="750.0" y2="186.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="462.0" y="190.0" font-size="11" fill="#6B7280" text-anchor="end">60</text>
+<line x1="470.0" y1="141.0" x2="750.0" y2="141.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="462.0" y="145.0" font-size="11" fill="#6B7280" text-anchor="end">90</text>
+<line x1="470.0" y1="96.0" x2="750.0" y2="96.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="462.0" y="100.0" font-size="11" fill="#6B7280" text-anchor="end">120</text>
+<line x1="470.0" y1="276.0" x2="764.0" y2="276.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="470.0" y1="276.0" x2="470.0" y2="82.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="764.0" y="312.0" font-size="12" fill="#6B7280" text-anchor="end">时间 t（时）</text>
+<text x="478.0" y="90.0" font-size="12" fill="#6B7280" text-anchor="start">路程 s（千米）</text>
+<polyline points="470.0,276.0 750.0,96.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="470.0" cy="276.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="540.0" cy="231.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="610.0" cy="186.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="750.0" cy="96.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="680.0" cy="141.0" r="6" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="563.2" y="112.0" width="101.7" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="614.0" y="125.3" font-size="12" fill="#B26F12" text-anchor="middle">1.5 时：90 千米</text>
+<rect x="32.0" y="190.0" width="380.0" height="60.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="222.0" y="214.9" font-size="13" fill="#1F2937" text-anchor="middle">常量：速度 60</text>
+<text x="222.0" y="234.4" font-size="13" fill="#1F2937" text-anchor="middle">变量：时间 t、路程 s</text>
+</svg>

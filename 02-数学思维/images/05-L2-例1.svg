@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 404" width="800" height="404" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>24 人排成长方形队伍</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="403" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">24 人排成长方形队伍</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">行数从 1 开始试；每个点是一个人</text>
+<text x="32.0" y="115.5" font-size="14" fill="#1F2937" text-anchor="start" font-weight="600">1 行 × 24 人</text>
+<circle cx="166.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="244.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="257.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="270.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="283.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="296.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="309.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="322.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="335.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="348.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="361.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="374.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="387.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="400.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="413.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="426.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="439.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="452.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="465.5" cy="110.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="32.0" y="159.0" font-size="14" fill="#1F2937" text-anchor="start" font-weight="600">2 行 × 12 人</text>
+<circle cx="166.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="244.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="257.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="270.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="283.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="296.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="309.5" cy="147.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="166.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="244.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="257.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="270.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="283.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="296.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="309.5" cy="160.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="32.0" y="215.5" font-size="14" fill="#1F2937" text-anchor="start" font-weight="600">3 行 × 8 人</text>
+<circle cx="166.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="244.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="257.5" cy="197.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="166.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="244.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="257.5" cy="210.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="166.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="244.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="257.5" cy="223.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="32.0" y="285.0" font-size="14" fill="#1F2937" text-anchor="start" font-weight="600">4 行 × 6 人</text>
+<circle cx="166.5" cy="260.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="260.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="260.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="260.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="260.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="260.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="166.5" cy="273.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="273.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="273.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="273.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="273.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="273.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="166.5" cy="286.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="286.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="286.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="286.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="286.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="286.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="166.5" cy="299.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="179.5" cy="299.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="192.5" cy="299.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="205.5" cy="299.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="218.5" cy="299.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="231.5" cy="299.5" r="4.2" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="520.0" y="214.0" width="248.0" height="60.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="644.0" y="238.9" font-size="13" fill="#1F2937" text-anchor="middle">5 不能整除 24</text>
+<text x="644.0" y="258.4" font-size="13" fill="#1F2937" text-anchor="middle">5 × 5 = 25 &gt; 24，停止</text>
+<rect x="520.0" y="140.0" width="248.0" height="50.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="644.0" y="170.4" font-size="15" fill="#1F2937" text-anchor="middle">共 4 种</text>
+<rect x="32.0" y="336.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="347.0" width="64.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="78.0" y="362.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">为什么停</text>
+<text x="122.0" y="363.0" font-size="14" fill="#1F2937" text-anchor="start">再往后试 6、8、12、24，只是把前面的队伍转过来。</text>
+</svg>

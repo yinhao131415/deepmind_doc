@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>长方形点阵的规律</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="289" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">长方形点阵的规律</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">第 1 组 1 行 3 列，第 2 组 2 行 4 列，第 3 组 3 行 5 列……</text>
+<circle cx="60.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="82.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="104.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="82.0" y="194.0" font-size="13" fill="#6B7280" text-anchor="middle">第 1 组</text>
+<circle cx="176.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="198.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="220.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="242.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="176.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="198.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="220.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="242.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="209.0" y="194.0" font-size="13" fill="#6B7280" text-anchor="middle">第 2 组</text>
+<circle cx="314.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="336.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="358.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="380.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="402.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="314.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="336.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="358.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="380.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="402.0" cy="134.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="314.0" cy="156.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="336.0" cy="156.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="358.0" cy="156.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="380.0" cy="156.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="402.0" cy="156.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="358.0" y="194.0" font-size="13" fill="#6B7280" text-anchor="middle">第 3 组</text>
+<rect x="474.0" y="100.0" width="110.0" height="80.0" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="529.0" y="146.0" font-size="14" fill="#6B7280" text-anchor="middle" font-weight="600">第 4 组？</text>
+<rect x="608.0" y="100.0" width="160.0" height="90.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="688.0" y="139.5" font-size="14" fill="#1F2937" text-anchor="middle">第 n 组有几个点？</text>
+<text x="688.0" y="160.5" font-size="14" fill="#1F2937" text-anchor="middle">第 20 组呢？</text>
+<rect x="32.0" y="222.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="233.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="248.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="249.0" font-size="14" fill="#1F2937" text-anchor="start">每一组有几行？每行有几个？和组号 n 有什么关系？</text>
+</svg>

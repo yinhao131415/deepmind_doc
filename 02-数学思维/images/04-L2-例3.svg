@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 362.0" width="800" height="362.0" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>七巧板：拆开重新摆，总面积不变</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="361.0" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">七巧板：拆开重新摆，总面积不变</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">以小方格为单位，七块的面积是 4、4、2、2、2、1、1</text>
+<path d="M70.0,288.0 L230.0,288.0 L150.0,208.0 Z" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="150.0" y="266.3" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<path d="M70.0,288.0 L150.0,208.0 L70.0,128.0 Z" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="96.7" y="213.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<path d="M150.0,128.0 L230.0,128.0 L230.0,208.0 Z" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="203.3" y="159.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<path d="M150.0,208.0 L190.0,248.0 L230.0,208.0 L190.0,168.0 Z" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="190.0" y="213.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<path d="M230.0,288.0 L230.0,208.0 L190.0,248.0 Z" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="216.7" y="253.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<path d="M70.0,128.0 L110.0,168.0 L190.0,168.0 L150.0,128.0 Z" fill="#F4F6F9" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="130.0" y="153.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<path d="M110.0,168.0 L150.0,208.0 L190.0,168.0 Z" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="150.0" y="186.3" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<text x="150.0" y="338.0" font-size="13" fill="#6B7280" text-anchor="middle">拼成 4 × 4 的正方形</text>
+<path d="M380.0,312.0 L540.0,312.0 L460.0,232.0 Z" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="460.0" y="290.3" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<path d="M356.0,288.0 L436.0,208.0 L356.0,128.0 Z" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="382.7" y="213.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<path d="M484.0,104.0 L564.0,104.0 L564.0,184.0 Z" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="537.3" y="135.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<path d="M476.0,208.0 L516.0,248.0 L556.0,208.0 L516.0,168.0 Z" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="516.0" y="213.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<path d="M588.0,304.0 L588.0,224.0 L548.0,264.0 Z" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="574.7" y="269.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<path d="M360.0,104.0 L400.0,144.0 L480.0,144.0 L440.0,104.0 Z" fill="#F4F6F9" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="420.0" y="129.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<path d="M420.0,156.0 L460.0,196.0 L500.0,156.0 Z" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="460.0" y="174.3" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<text x="460.0" y="338.0" font-size="13" fill="#6B7280" text-anchor="middle">拆开挪动，不重叠</text>
+<rect x="620.0" y="130.0" width="150.0" height="120.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="695.0" y="163.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">总面积</text>
+<text x="695.0" y="185.3" font-size="14" fill="#1F2937" text-anchor="middle">4+4+2+2</text>
+<text x="695.0" y="206.3" font-size="14" fill="#1F2937" text-anchor="middle">+2+1+1</text>
+<text x="695.0" y="227.3" font-size="14" fill="#1F2937" text-anchor="middle">= 16</text>
+</svg>

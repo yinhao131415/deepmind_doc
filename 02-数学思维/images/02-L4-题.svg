@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 358" width="800" height="358" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>检验一个“所有”的说法</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="357" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">检验一个“所有”的说法</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">说法：两个数的乘积为正，那么这两个数都是正数</text>
+<rect x="32.0" y="96.0" width="352.0" height="60.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="208.0" y="120.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">条件</text>
+<text x="208.0" y="142.3" font-size="14" fill="#1F2937" text-anchor="middle">乘积为正</text>
+<rect x="416.0" y="96.0" width="352.0" height="60.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="592.0" y="120.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">结论</text>
+<text x="592.0" y="142.3" font-size="14" fill="#1F2937" text-anchor="middle">两个数都是正数</text>
+<text x="40.0" y="196.0" font-size="14" fill="#1F2937" text-anchor="start" font-weight="600">试一试：</text>
+<rect x="120.0" y="180.5" width="42.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="141.0" y="196.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">正数</text>
+<rect x="174.0" y="180.5" width="42.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="195.0" y="196.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">负数</text>
+<rect x="228.0" y="180.5" width="23.8" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="239.9" y="196.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">0</text>
+<rect x="263.8" y="180.5" width="42.0" height="23" rx="11.5" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1"/>
+<text x="284.8" y="196.7" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">分数</text>
+<rect x="32.0" y="224.0" width="736.0" height="48.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="400.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle">找到一组满足条件、但不满足结论的数，并检查它真的满足条件</text>
+<rect x="32.0" y="290.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="301.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="316.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="317.0" font-size="14" fill="#1F2937" text-anchor="start">只试正数会发现问题吗？每个数都可以换成不同类型的数试试。</text>
+</svg>

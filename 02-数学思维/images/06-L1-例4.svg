@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>存钱罐：y = 20 + 5n</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="369" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">存钱罐：y = 20 + 5n</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">灰色是原有的 20 元（常量），每周多一块 5 元（橙色）</text>
+<line x1="50.0" y1="330.0" x2="610.0" y2="330.0" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="70.0" y="230.0" width="64.0" height="100.0" rx="0" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="102.0" y="222.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">20 元</text>
+<text x="102.0" y="350.0" font-size="12" fill="#6B7280" text-anchor="middle">第 0 周</text>
+<rect x="178.0" y="230.0" width="64.0" height="100.0" rx="0" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<rect x="178.0" y="205.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="210.0" y="197.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">25 元</text>
+<text x="210.0" y="350.0" font-size="12" fill="#6B7280" text-anchor="middle">第 1 周</text>
+<rect x="286.0" y="230.0" width="64.0" height="100.0" rx="0" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<rect x="286.0" y="205.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="286.0" y="180.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="318.0" y="172.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">30 元</text>
+<text x="318.0" y="350.0" font-size="12" fill="#6B7280" text-anchor="middle">第 2 周</text>
+<rect x="394.0" y="230.0" width="64.0" height="100.0" rx="0" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<rect x="394.0" y="205.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="394.0" y="180.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="394.0" y="155.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="426.0" y="147.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">35 元</text>
+<text x="426.0" y="350.0" font-size="12" fill="#6B7280" text-anchor="middle">第 3 周</text>
+<rect x="502.0" y="230.0" width="64.0" height="100.0" rx="0" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<rect x="502.0" y="205.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="502.0" y="180.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="502.0" y="155.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="502.0" y="130.0" width="64.0" height="25.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="534.0" y="122.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">40 元</text>
+<text x="534.0" y="350.0" font-size="12" fill="#6B7280" text-anchor="middle">第 4 周</text>
+<rect x="600.0" y="170.0" width="170.0" height="84.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="685.0" y="206.5" font-size="14" fill="#1F2937" text-anchor="middle">常量：20、5</text>
+<text x="685.0" y="227.5" font-size="14" fill="#1F2937" text-anchor="middle">变量：n、y</text>
+</svg>

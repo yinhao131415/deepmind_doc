@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 316" width="800" height="316" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>甲、乙两人的书</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="315" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">甲、乙两人的书</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两个条件：总数和相差的本数</text>
+<rect x="60.0" y="104.0" width="180.0" height="120.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="150.0" y="157.3" font-size="19" fill="#2F5FC4" text-anchor="middle" font-weight="600">甲</text>
+<text x="150.0" y="184.7" font-size="18" fill="#1F2937" text-anchor="middle">? 本</text>
+<rect x="280.0" y="104.0" width="180.0" height="120.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="370.0" y="157.3" font-size="19" fill="#23845A" text-anchor="middle" font-weight="600">乙</text>
+<text x="370.0" y="184.7" font-size="18" fill="#1F2937" text-anchor="middle">? 本</text>
+<rect x="520.0" y="104.0" width="248.0" height="54.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="644.0" y="136.8" font-size="16" fill="#1F2937" text-anchor="middle">合计 84 本</text>
+<rect x="520.0" y="170.0" width="248.0" height="54.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="644.0" y="202.8" font-size="16" fill="#1F2937" text-anchor="middle">甲比乙多 12 本</text>
+<rect x="32.0" y="248.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="259.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="274.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">想一想</text>
+<text x="110.0" y="275.0" font-size="14" fill="#1F2937" text-anchor="start">画线段图：选谁做基准？多出的部分画在哪里？</text>
+</svg>

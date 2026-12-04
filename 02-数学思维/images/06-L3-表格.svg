@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 334" width="800" height="334" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>列表比较：每一列找最低的费用</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="333" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">列表比较：每一列找最低的费用</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">A = 30 + 2x，B = 10 + 4x，C = 50 + x；绿色是该用量下最便宜的方案</text>
+<rect x="32.0" y="96.0" width="110.0" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="87.0" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">用量 x</text>
+<rect x="142.0" y="96.0" width="89.4" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="186.7" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle">0</text>
+<rect x="231.4" y="96.0" width="89.4" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="276.1" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle">5</text>
+<rect x="320.9" y="96.0" width="89.4" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="365.6" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle">10</text>
+<rect x="410.3" y="96.0" width="89.4" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="455.0" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle">15</text>
+<rect x="499.7" y="96.0" width="89.4" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="544.4" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle">20</text>
+<rect x="589.1" y="96.0" width="89.4" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="633.9" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle">25</text>
+<rect x="678.6" y="96.0" width="89.4" height="38.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="723.3" y="119.7" font-size="13" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="32.0" y="134.0" width="110.0" height="38.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="142.0" y="134.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="186.7" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="231.4" y="134.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="276.1" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle">40</text>
+<rect x="320.9" y="134.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="365.6" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle">50</text>
+<rect x="410.3" y="134.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="455.0" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle">60</text>
+<rect x="499.7" y="134.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="544.4" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle">70</text>
+<rect x="589.1" y="134.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="633.9" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle">80</text>
+<rect x="678.6" y="134.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="723.3" y="157.7" font-size="13" fill="#1F2937" text-anchor="middle">90</text>
+<rect x="32.0" y="172.0" width="110.0" height="38.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">B</text>
+<rect x="142.0" y="172.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="186.7" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle">10</text>
+<rect x="231.4" y="172.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="276.1" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="320.9" y="172.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="365.6" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle">50</text>
+<rect x="410.3" y="172.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="455.0" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle">70</text>
+<rect x="499.7" y="172.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="544.4" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle">90</text>
+<rect x="589.1" y="172.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="633.9" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle">110</text>
+<rect x="678.6" y="172.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="723.3" y="195.7" font-size="13" fill="#1F2937" text-anchor="middle">130</text>
+<rect x="32.0" y="210.0" width="110.0" height="38.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="87.0" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">C</text>
+<rect x="142.0" y="210.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="186.7" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle">50</text>
+<rect x="231.4" y="210.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="276.1" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle">55</text>
+<rect x="320.9" y="210.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="365.6" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle">60</text>
+<rect x="410.3" y="210.0" width="89.4" height="38.0" rx="0" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="455.0" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle">65</text>
+<rect x="499.7" y="210.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="544.4" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle">70</text>
+<rect x="589.1" y="210.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="633.9" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle">75</text>
+<rect x="678.6" y="210.0" width="89.4" height="38.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="723.3" y="233.7" font-size="13" fill="#1F2937" text-anchor="middle">80</text>
+<rect x="32.0" y="266.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="277.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="292.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">读表</text>
+<text x="98.0" y="293.0" font-size="14" fill="#1F2937" text-anchor="start">x = 10 时 A、B 并列，x = 20 时 A、C 并列：切换点在 10 和 20。</text>
+</svg>

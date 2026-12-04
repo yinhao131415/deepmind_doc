@@ -30,36 +30,6 @@ def bars(f, x0, base, vals, labels, k, bw, gap, tones, vmin):
 
 
 # ---------------- L1 ----------------
-f = Fig("05-L1-误区", W, 0, "倒推顺序弄反会怎样", "正向是“先 ×3，再 +7”；倒推必须先撤销 +7")
-f.text(32, 104, "错：先除后减", 13, T["red"][0], "start", bold=True)
-chain(f, 114, ["40", "约 13.33", "约 6.33"], ["÷ 3", "− 7"], tones=["slate", "slate", "red"], gap=120)
-f.text(W - 32, 192, "检验：6.33 × 3 + 7 ≈ 26 ≠ 40", 13, T["red"][0], "end")
-f.text(32, 222, "对：先减后除", 13, T["green"][0], "start", bold=True)
-chain(f, 232, ["40", "33", "11"], ["− 7", "÷ 3"], tones=["slate", "slate", "green"], gap=120)
-f.text(W - 32, 310, "检验：11 × 3 + 7 = 40", 13, T["green"][0], "end")
-f.h = 336
-f.save()
-
-f = Fig("05-L1-不唯一", W, 0, "有些操作不能唯一撤销", "左边是可能的原数，右边是运算结果")
-pw = (W - 64 - 32) / 3
-panels = [("× 3 + 7", ["11"], "40", "green", "唯一"), ("平方", ["5", "−5"], "25", "amber", "两个"),
-          ("× 0 + 3", ["1", "2", "−7", "…"], "3", "red", "无法确定")]
-for i, (op, ins, out_, tone, tag) in enumerate(panels):
-    x0 = 32 + i * (pw + 16)
-    f.rect(x0, 92, pw, 216, "slate")
-    f.pill(x0 + pw / 2, 114, op, tone, 13, anchor="middle", solid=True)
-    n = len(ins)
-    ys = [200 + (j - (n - 1) / 2) * 40 for j in range(n)]
-    for y, s_ in zip(ys, ins):
-        circle(f, x0 + 50, y, 16, "slate")
-        f.text(x0 + 50, y + 5, s_, 13, INK, bold=True)
-        f.arrow(x0 + 68, y, x0 + pw - 72, 200, color=T[tone][0], sw=1.5)
-    circle(f, x0 + pw - 50, 200, 20, tone, solid=True)
-    f.text(x0 + pw - 50, 205, out_, 14, "#FFFFFF", bold=True)
-    f.text(x0 + pw / 2, 292, f"原数：{tag}", 14, T[tone][0], bold=True)
-f.h = 336
-f.save()
-
 # ---------------- L2 ----------------
 f = Fig("05-L2-枚举", W, 0, "有序枚举与停止条件", "宽 a 从 1 开始增加，a×a 超过 48 时停止")
 heads = ["宽 a", "48 ÷ a", "长 b", "周长"]
@@ -171,6 +141,109 @@ for i, (hd, tone, ls, tag) in enumerate(items):
     f.card(x0, 92, pw, 120, tone, ls, head=hd, size=13)
     f.pill(x0 + pw / 2, 236, tag, tone, 13, anchor="middle", solid=True)
 ask(f, 266, "补充条件（如“这个数是负数”）可以把“几种可能”变成“唯一”。", tag="记住")
+f.save()
+
+# ================= L1 例子图 =================
+def twoway(f, y, states, fwd, back, h=52, gap=130, size=16):
+    """上排正向（左→右），下排倒推（右→左）。"""
+    n = len(states)
+    bw = (W - 64 - (n - 1) * gap) / n
+    xs = [32 + i * (bw + gap) for i in range(n)]
+    f.text(32, y - 12, "正向：按顺序做", 13, T["blue"][0], "start", bold=True)
+    for i, st in enumerate(states):
+        f.card(xs[i], y, bw, h, "blue", [st], size=size, pad=8)
+        if i < n - 1:
+            f.arrow(xs[i] + bw + 6, y + h / 2, xs[i + 1] - 6, y + h / 2, color=T["blue"][0])
+            f.label(xs[i] + bw + gap / 2, y + h / 2 - 14, fwd[i], 14, INK)
+    y2 = y + h + 64
+    f.text(32, y2 - 12, "倒推：从右往左，最后做的一步最先撤销", 13, T["amber"][0], "start", bold=True)
+    for i, st in enumerate(states):
+        f.card(xs[i], y2, bw, h, "green" if i == 0 else "amber", [st], size=size, pad=8)
+    for k, i in enumerate(range(n - 2, -1, -1)):
+        f.arrow(xs[i + 1] - 6, y2 + h / 2, xs[i] + bw + 6, y2 + h / 2, color=T["amber"][0])
+        f.label(xs[i] + bw + gap / 2, y2 + h / 2 - 14, back[i], 14, INK)
+        f.text(xs[i] + bw + gap / 2, y2 + h / 2 + 22, f"第 {k + 1} 步", 12, T["amber"][0])
+    return y2 + h
+
+
+f = Fig("05-L1-例1", W, 0, "乘 3 再加 7 得 40：倒着走回去", "下排从 40 出发：先撤销 +7，再撤销 ×3")
+yb = twoway(f, 112, ["11", "33", "40"], ["× 3", "+ 7"], ["÷ 3", "− 7"])
+ask(f, yb + 40, "检验：11 × 3 + 7 = 40，正好回到结果。", tag="检验")
+f.save()
+
+f = Fig("05-L1-例2", W, 0, "加 5 再乘 2 得 30：倒着走回去", "下排从 30 出发：先撤销 ×2，再撤销 +5")
+yb = twoway(f, 112, ["10", "15", "30"], ["+ 5", "× 2"], ["− 5", "÷ 2"])
+ask(f, yb + 40, "检验：(10 + 5) × 2 = 30，正好回到结果。", tag="检验")
+f.save()
+
+f = Fig("05-L1-例3", W, 0, "上学和回家的路线", "回家时把每一步反过来，顺序也反过来（按比例画）")
+k = 1.6
+hx, hy = 110, 300
+cx, sy = hx + 200 * k, hy - 100 * k
+f.path(f"M{hx},{hy} H{cx} V{sy + 14}", color=T["blue"][0], sw=3)
+o = 16
+f.path(f"M{cx + o},{sy} V{hy + o} H{hx + 14}", color=T["amber"][0], sw=3, dash="8 5")
+circle(f, hx, hy, 12, "green", solid=True)
+f.text(hx, hy + 38, "家", 15, INK, bold=True)
+circle(f, cx, sy, 12, "blue", solid=True)
+f.text(cx, sy - 20, "学校", 15, INK, bold=True)
+f.text((hx + cx) / 2, hy - 14, "① 向东 200 米", 14, T["blue"][0], bold=True)
+f.text(cx - 14, (hy + sy) / 2 + 5, "② 向北 100 米", 14, T["blue"][0], "end", bold=True)
+f.text(cx + o + 14, (hy + sy) / 2 + 5, "① 向南 100 米", 14, T["amber"][0], "start", bold=True)
+f.text((hx + cx) / 2, hy + o + 24, "② 向西 200 米", 14, T["amber"][0], bold=True)
+f.arrow(740, 150, 740, 104, color=MUTED, sw=1.5)
+f.text(740, 168, "北", 13, MUTED, bold=True)
+f.card(590, 196, 180, 46, "blue", ["去：东 → 北"], size=14)
+f.card(590, 254, 180, 46, "amber", ["回：南 → 西"], size=14)
+f.h = hy + o + 50
+f.save()
+
+f = Fig("05-L1-例4", W, 0, "穿鞋袜和脱鞋袜", "穿的顺序是“先袜子、后鞋”，脱的顺序正好相反")
+yb = twoway(f, 112, ["光脚", "穿着袜子", "穿好鞋"], ["穿袜子", "穿鞋"], ["脱袜子", "脱鞋"])
+ask(f, yb + 40, "如果先脱袜子，鞋还在脚上，脱不下来。", tag="想一想")
+f.save()
+
+# ================= L2 更多例子图 =================
+f = Fig("05-L2-例1", W, 0, "24 人排成长方形队伍", "行数从 1 开始试；每个点是一个人")
+y = 104
+d = 13
+for r, c in [(1, 24), (2, 12), (3, 8), (4, 6)]:
+    f.text(32, y + r * d / 2 + 5, f"{r} 行 × {c} 人", 14, INK, "start", bold=True)
+    for i in range(r):
+        for j in range(c):
+            circle(f, 160 + j * d + d / 2, y + i * d + d / 2, 4.2, "blue", solid=True)
+    y += r * d + 24
+f.card(520, 214, 248, 60, "red", ["5 不能整除 24", "5 × 5 = 25 > 24，停止"], size=13)
+f.card(520, 140, 248, 50, "green", ["共 4 种"], size=15)
+ask(f, y + 6, "再往后试 6、8、12、24，只是把前面的队伍转过来。", tag="为什么停")
+f.save()
+
+f = Fig("05-L2-例2", W, 0, "积为 18 的两个正整数", "较小的数 a 从 1 开始试，a × a 超过 18 时停止")
+heads = ["较小的数 a", "另一个数", "两数之和"]
+rows = [("1", "18", "19"), ("2", "9", "11"), ("3", "6", "9"), ("4", "不能整除", "—"), ("5", "5×5=25>18", "停止")]
+cw, ch, X, Y = 190, 34, 115, 96
+for c, hd in enumerate(heads):
+    f.rect(X + c * cw, Y, cw, ch, "blue", rx=0)
+    f.text(X + c * cw + cw / 2, Y + 22, hd, 14, INK, bold=True)
+for r, row in enumerate(rows):
+    tone = "green" if r == 2 else ("red" if r == 4 else "slate")
+    for c, s_ in enumerate(row):
+        f.rect(X + c * cw, Y + (r + 1) * ch, cw, ch, tone, rx=0, fill="#FFFFFF" if tone == "slate" else None)
+        f.text(X + c * cw + cw / 2, Y + (r + 1) * ch + 22, s_, 14, MUTED if r == 3 else INK, bold=(r == 2 and c == 2))
+f.text(X + 3 * cw + 10, Y + 3 * ch + 22, "← 最小", 13, T["green"][0], "start", bold=True)
+ask(f, Y + 6 * ch + 20, "两个数越接近，和越小：3 + 6 = 9。", tag="结论")
+f.save()
+
+f = Fig("05-L2-例3", W, 0, "17 是质数吗？", "只要试到 a × a 超过 17 为止")
+items = [("2", "17 ÷ 2 = 8 余 1", "slate"), ("3", "17 ÷ 3 = 5 余 2", "slate"), ("4", "17 ÷ 4 = 4 余 1", "slate"),
+         ("5", "5 × 5 = 25 > 17", "red")]
+pw = (W - 64 - 3 * 12) / 4
+for i, (a, s_, tone) in enumerate(items):
+    x0 = 32 + i * (pw + 12)
+    f.card(x0, 100, pw, 84, tone, [s_, "停止" if tone == "red" else "不能整除"], head=f"试 {a}", size=13)
+f.text(W / 2, 222, "如果 17 = a × b，并且 a 不大于 b，那么 a × a 不会超过 17。", 14, INK)
+f.text(W / 2, 248, "所以试到 4 就够了：2、3、4 都不行，17 只能写成 1 × 17。", 14, INK)
+ask(f, 272, "17 是质数。", tag="结论")
 f.save()
 
 print("done")

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 334" width="800" height="334" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>拼桌子：每多 1 张只多 2 人</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="333" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">拼桌子：每多 1 张只多 2 人</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">正方形桌子每边坐 1 人；红色虚线是拼在一起、坐不了人的边</text>
+<rect x="84.0" y="150.0" width="44.0" height="44.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="106.0" cy="134.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="106.0" cy="210.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="68.0" cy="172.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="144.0" cy="172.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="106.0" y="250.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">1 张：4 人</text>
+<rect x="230.0" y="150.0" width="44.0" height="44.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="252.0" cy="134.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="252.0" cy="210.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="274.0" y="150.0" width="44.0" height="44.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="296.0" cy="134.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="296.0" cy="210.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="274.0" y1="153.0" x2="274.0" y2="191.0" stroke="#C2412D" stroke-width="3" stroke-dasharray="4 3"/>
+<circle cx="214.0" cy="172.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="334.0" cy="172.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="274.0" y="250.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">2 张：6 人</text>
+<rect x="420.0" y="150.0" width="44.0" height="44.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="442.0" cy="134.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="442.0" cy="210.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="464.0" y="150.0" width="44.0" height="44.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="486.0" cy="134.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="486.0" cy="210.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="464.0" y1="153.0" x2="464.0" y2="191.0" stroke="#C2412D" stroke-width="3" stroke-dasharray="4 3"/>
+<rect x="508.0" y="150.0" width="44.0" height="44.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="530.0" cy="134.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="530.0" cy="210.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="508.0" y1="153.0" x2="508.0" y2="191.0" stroke="#C2412D" stroke-width="3" stroke-dasharray="4 3"/>
+<circle cx="404.0" cy="172.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="568.0" cy="172.0" r="8" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="486.0" y="250.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">3 张：8 人</text>
+<rect x="600.0" y="104.0" width="168.0" height="136.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="684.0" y="145.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">n 张一排</text>
+<text x="684.0" y="167.3" font-size="14" fill="#1F2937" text-anchor="middle">上下各 n 人</text>
+<text x="684.0" y="188.3" font-size="14" fill="#1F2937" text-anchor="middle">两头各 1 人</text>
+<text x="684.0" y="209.3" font-size="14" fill="#1F2937" text-anchor="middle">共 2n + 2 人</text>
+<rect x="32.0" y="266.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="277.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="292.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">为什么</text>
+<text x="110.0" y="293.0" font-size="14" fill="#1F2937" text-anchor="start">每多 1 张桌子：上面多 1 人，下面多 1 人，两头不变。</text>
+</svg>

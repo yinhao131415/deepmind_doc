@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" width="800" height="372" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>前几项也会骗人</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="371" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">前几项也会骗人</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">圆上取几个点，两两连线，最多把圆分成几块？</text>
+<circle cx="104.0" cy="160.0" r="50" fill="#FFFFFF" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="104.0" y1="110.0" x2="104.0" y2="210.0" stroke="#2F5FC4" stroke-width="1.2"/>
+<circle cx="104.0" cy="110.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="104.0" cy="210.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="104.0" y="236.0" font-size="13" fill="#6B7280" text-anchor="middle">2 个点</text>
+<text x="104.0" y="262.0" font-size="17" fill="#2F5FC4" text-anchor="middle" font-weight="600">2 块</text>
+<circle cx="252.0" cy="160.0" r="50" fill="#FFFFFF" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="252.0" y1="110.0" x2="208.7" y2="185.0" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="252.0" y1="110.0" x2="295.3" y2="185.0" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="208.7" y1="185.0" x2="295.3" y2="185.0" stroke="#2F5FC4" stroke-width="1.2"/>
+<circle cx="252.0" cy="110.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="208.7" cy="185.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="295.3" cy="185.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="252.0" y="236.0" font-size="13" fill="#6B7280" text-anchor="middle">3 个点</text>
+<text x="252.0" y="262.0" font-size="17" fill="#2F5FC4" text-anchor="middle" font-weight="600">4 块</text>
+<circle cx="400.0" cy="160.0" r="50" fill="#FFFFFF" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="435.4" y1="124.6" x2="364.6" y2="124.6" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="435.4" y1="124.6" x2="364.6" y2="195.4" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="435.4" y1="124.6" x2="435.4" y2="195.4" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="364.6" y1="124.6" x2="364.6" y2="195.4" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="364.6" y1="124.6" x2="435.4" y2="195.4" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="364.6" y1="195.4" x2="435.4" y2="195.4" stroke="#2F5FC4" stroke-width="1.2"/>
+<circle cx="435.4" cy="124.6" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="364.6" cy="124.6" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="364.6" cy="195.4" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="435.4" cy="195.4" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="400.0" y="236.0" font-size="13" fill="#6B7280" text-anchor="middle">4 个点</text>
+<text x="400.0" y="262.0" font-size="17" fill="#2F5FC4" text-anchor="middle" font-weight="600">8 块</text>
+<circle cx="548.0" cy="160.0" r="50" fill="#FFFFFF" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="548.0" y1="110.0" x2="500.4" y2="144.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="548.0" y1="110.0" x2="518.6" y2="200.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="548.0" y1="110.0" x2="577.4" y2="200.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="548.0" y1="110.0" x2="595.6" y2="144.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="500.4" y1="144.5" x2="518.6" y2="200.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="500.4" y1="144.5" x2="577.4" y2="200.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="500.4" y1="144.5" x2="595.6" y2="144.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="518.6" y1="200.5" x2="577.4" y2="200.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="518.6" y1="200.5" x2="595.6" y2="144.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<line x1="577.4" y1="200.5" x2="595.6" y2="144.5" stroke="#2F5FC4" stroke-width="1.2"/>
+<circle cx="548.0" cy="110.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="500.4" cy="144.5" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="518.6" cy="200.5" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="577.4" cy="200.5" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="595.6" cy="144.5" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="548.0" y="236.0" font-size="13" fill="#6B7280" text-anchor="middle">5 个点</text>
+<text x="548.0" y="262.0" font-size="17" fill="#2F5FC4" text-anchor="middle" font-weight="600">16 块</text>
+<circle cx="696.0" cy="160.0" r="50" fill="#FFFFFF" stroke="#C2412D" stroke-width="2"/>
+<line x1="745.2" y1="151.3" x2="713.1" y2="113.0" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="745.2" y1="151.3" x2="657.7" y2="127.9" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="745.2" y1="151.3" x2="646.2" y2="155.6" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="745.2" y1="151.3" x2="678.9" y2="207.0" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="745.2" y1="151.3" x2="721.0" y2="203.3" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="713.1" y1="113.0" x2="657.7" y2="127.9" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="713.1" y1="113.0" x2="646.2" y2="155.6" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="713.1" y1="113.0" x2="678.9" y2="207.0" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="713.1" y1="113.0" x2="721.0" y2="203.3" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="657.7" y1="127.9" x2="646.2" y2="155.6" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="657.7" y1="127.9" x2="678.9" y2="207.0" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="657.7" y1="127.9" x2="721.0" y2="203.3" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="646.2" y1="155.6" x2="678.9" y2="207.0" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="646.2" y1="155.6" x2="721.0" y2="203.3" stroke="#C2412D" stroke-width="1.2"/>
+<line x1="678.9" y1="207.0" x2="721.0" y2="203.3" stroke="#C2412D" stroke-width="1.2"/>
+<circle cx="745.2" cy="151.3" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="713.1" cy="113.0" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="657.7" cy="127.9" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="646.2" cy="155.6" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="678.9" cy="207.0" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="721.0" cy="203.3" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="696.0" y="236.0" font-size="13" fill="#6B7280" text-anchor="middle">6 个点</text>
+<text x="696.0" y="262.0" font-size="17" fill="#C2412D" text-anchor="middle" font-weight="600">31 块</text>
+<text x="696.0" y="284.0" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">不是 32</text>
+<rect x="32.0" y="304.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="315.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="330.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">注意</text>
+<text x="98.0" y="331.0" font-size="14" fill="#1F2937" text-anchor="start">2、4、8、16 像是每次翻倍，第 6 个点却只有 31 块：猜想要用结构说明。</text>
+</svg>

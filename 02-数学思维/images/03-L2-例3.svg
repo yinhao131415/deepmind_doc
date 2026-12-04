@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 306" width="800" height="306" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>口算 24 × 15 = (20 + 4) × (10 + 5)</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="305" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">口算 24 × 15 = (20 + 4) × (10 + 5)</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">拆成整十数和零头，每块都好算</text>
+<rect x="80.0" y="124.0" width="200.0" height="100.0" rx="0" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="180.0" y="180.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">200</text>
+<rect x="280.0" y="124.0" width="40.0" height="100.0" rx="0" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="300.0" y="180.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">40</text>
+<rect x="80.0" y="224.0" width="200.0" height="50.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="180.0" y="255.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">100</text>
+<rect x="280.0" y="224.0" width="40.0" height="50.0" rx="0" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="300.0" y="255.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">20</text>
+<text x="180.0" y="114.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">20</text>
+<text x="300.0" y="114.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">4</text>
+<text x="70.0" y="179.0" font-size="14" fill="#B26F12" text-anchor="end" font-weight="600">10</text>
+<text x="70.0" y="254.0" font-size="14" fill="#B26F12" text-anchor="end" font-weight="600">5</text>
+<rect x="400.0" y="124.0" width="340.0" height="150.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="570.0" y="181.1" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">四块加起来</text>
+<text x="570.0" y="205.5" font-size="16" fill="#1F2937" text-anchor="middle">200 + 40 + 100 + 20</text>
+<text x="570.0" y="229.5" font-size="16" fill="#1F2937" text-anchor="middle">= 360</text>
+</svg>

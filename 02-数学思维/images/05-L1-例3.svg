@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 366" width="800" height="366" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>上学和回家的路线</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="365" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">上学和回家的路线</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">回家时把每一步反过来，顺序也反过来（按比例画）</text>
+<path d="M110,300 H430.0 V154.0" fill="none" stroke="#2F5FC4" stroke-width="3" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M446.0,140.0 V316 H124" fill="none" stroke="#B26F12" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="110.0" cy="300.0" r="12" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<text x="110.0" y="338.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">家</text>
+<circle cx="430.0" cy="140.0" r="12" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="430.0" y="120.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">学校</text>
+<text x="270.0" y="286.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">① 向东 200 米</text>
+<text x="416.0" y="225.0" font-size="14" fill="#2F5FC4" text-anchor="end" font-weight="600">② 向北 100 米</text>
+<text x="460.0" y="225.0" font-size="14" fill="#B26F12" text-anchor="start" font-weight="600">① 向南 100 米</text>
+<text x="270.0" y="340.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">② 向西 200 米</text>
+<line x1="740.0" y1="150.0" x2="740.0" y2="104.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="740.0" y="168.0" font-size="13" fill="#6B7280" text-anchor="middle" font-weight="600">北</text>
+<rect x="590.0" y="196.0" width="180.0" height="46.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="680.0" y="224.0" font-size="14" fill="#1F2937" text-anchor="middle">去：东 → 北</text>
+<rect x="590.0" y="254.0" width="180.0" height="46.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="680.0" y="282.0" font-size="14" fill="#1F2937" text-anchor="middle">回：南 → 西</text>
+</svg>

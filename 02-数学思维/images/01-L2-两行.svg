@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两行正方形按方向数木棒</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="279" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">两行正方形按方向数木棒</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">以每行 3 个为例：横向 3 条线、竖向 4 条线</text>
+<line x1="80.0" y1="104.0" x2="230.0" y2="104.0" stroke="#2F5FC4" stroke-width="4"/>
+<line x1="80.0" y1="154.0" x2="230.0" y2="154.0" stroke="#2F5FC4" stroke-width="4"/>
+<line x1="80.0" y1="204.0" x2="230.0" y2="204.0" stroke="#2F5FC4" stroke-width="4"/>
+<line x1="80.0" y1="104.0" x2="80.0" y2="204.0" stroke="#23845A" stroke-width="4"/>
+<line x1="130.0" y1="104.0" x2="130.0" y2="204.0" stroke="#23845A" stroke-width="4"/>
+<line x1="180.0" y1="104.0" x2="180.0" y2="204.0" stroke="#23845A" stroke-width="4"/>
+<line x1="230.0" y1="104.0" x2="230.0" y2="204.0" stroke="#23845A" stroke-width="4"/>
+<rect x="340.0" y="100.0" width="428.0" height="44.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="554.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">横向：3 条线 × 每条 3 根 = 9</text>
+<rect x="340.0" y="154.0" width="428.0" height="44.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="554.0" y="181.0" font-size="14" fill="#1F2937" text-anchor="middle">竖向：4 条线 × 每条 2 根 = 8</text>
+<rect x="340.0" y="208.0" width="428.0" height="44.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="554.0" y="235.0" font-size="14" fill="#1F2937" text-anchor="middle">合计 17 = 5 × 3 + 2；每行 n 个时 5n + 2</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 316" width="800" height="316" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两张购物清单合起来要买几样</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="315" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">两张购物清单合起来要买几样</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">小明 6 样，小红 5 样，有 2 样相同</text>
+<circle cx="250.0" cy="200.0" r="88" fill="none" stroke="#B26F12" stroke-width="2"/>
+<circle cx="370.0" cy="200.0" r="88" fill="none" stroke="#6B4FBF" stroke-width="2"/>
+<text x="220.0" y="100.0" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">小明 6 样</text>
+<text x="400.0" y="100.0" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">小红 5 样</text>
+<text x="205.0" y="207.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<text x="310.0" y="207.0" font-size="20" fill="#C2412D" text-anchor="middle" font-weight="600">2</text>
+<text x="415.0" y="207.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="500.0" y="120.0" width="250.0" height="150.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="625.0" y="179.4" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">合起来</text>
+<text x="625.0" y="200.8" font-size="14" fill="#1F2937" text-anchor="middle">6 + 5 − 2 = 9</text>
+<text x="625.0" y="221.8" font-size="14" fill="#1F2937" text-anchor="middle">检验：4 + 2 + 3 = 9</text>
+</svg>

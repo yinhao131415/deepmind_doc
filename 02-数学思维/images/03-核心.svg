@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 408" width="800" height="408" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>数形结合：在数、式和图之间来回转换</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="407" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">数形结合：在数、式和图之间来回转换</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">用图找思路，用式子算准确，再回到图上检查</text>
+<text x="180.0" y="100.0" font-size="14" fill="#6B7280" text-anchor="middle" font-weight="600">数与式</text>
+<text x="620.0" y="100.0" font-size="14" fill="#6B7280" text-anchor="middle" font-weight="600">图</text>
+<rect x="60.0" y="112.0" width="240.0" height="42.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="180.0" y="138.0" font-size="14" fill="#1F2937" text-anchor="middle">有理数、变化量</text>
+<rect x="500.0" y="112.0" width="240.0" height="42.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="620.0" y="138.4" font-size="15" fill="#1F2937" text-anchor="middle">数轴</text>
+<line x1="308.0" y1="133.0" x2="492.0" y2="133.0" stroke="#2F5FC4" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<rect x="60.0" y="166.0" width="240.0" height="42.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="180.0" y="192.0" font-size="14" fill="#1F2937" text-anchor="middle">和、差、倍关系</text>
+<rect x="500.0" y="166.0" width="240.0" height="42.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="620.0" y="192.4" font-size="15" fill="#1F2937" text-anchor="middle">线段图</text>
+<line x1="308.0" y1="187.0" x2="492.0" y2="187.0" stroke="#23845A" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<rect x="60.0" y="220.0" width="240.0" height="42.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="180.0" y="246.0" font-size="14" fill="#1F2937" text-anchor="middle">乘积、乘法公式</text>
+<rect x="500.0" y="220.0" width="240.0" height="42.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="620.0" y="246.4" font-size="15" fill="#1F2937" text-anchor="middle">面积图</text>
+<line x1="308.0" y1="241.0" x2="492.0" y2="241.0" stroke="#B26F12" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<rect x="60.0" y="274.0" width="240.0" height="42.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="180.0" y="300.0" font-size="14" fill="#1F2937" text-anchor="middle">两个变量的关系</text>
+<rect x="500.0" y="274.0" width="240.0" height="42.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="620.0" y="300.4" font-size="15" fill="#1F2937" text-anchor="middle">坐标图</text>
+<line x1="308.0" y1="295.0" x2="492.0" y2="295.0" stroke="#6B4FBF" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<rect x="32.0" y="340.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="351.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="366.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">检查</text>
+<text x="98.0" y="367.0" font-size="14" fill="#1F2937" text-anchor="start">画完图要检查：单位、比例、取值范围和图式是否一致。</text>
+</svg>

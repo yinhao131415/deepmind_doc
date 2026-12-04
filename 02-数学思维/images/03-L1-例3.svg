@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 368" width="800" height="368" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>潜水员从水下 8 米上浮到水下 3 米</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="367" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">潜水员从水下 8 米上浮到水下 3 米</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">竖着的数轴：水面记作 0，水面以下记作负数</text>
+<line x1="60.0" y1="112.0" x2="740.0" y2="112.0" stroke="#2F5FC4" stroke-width="2"/>
+<text x="740.0" y="102.0" font-size="13" fill="#2F5FC4" text-anchor="end" font-weight="600">水面</text>
+<rect x="60.0" y="112.0" width="680.0" height="232.0" rx="0" fill="#EEF3FC" stroke="none" stroke-width="1.5"/>
+<line x1="250.0" y1="342.0" x2="250.0" y2="94.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="245.0" y1="112.0" x2="255.0" y2="112.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="116.0" font-size="12" fill="#6B7280" text-anchor="end">0</text>
+<line x1="245.0" y1="134.0" x2="255.0" y2="134.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="138.0" font-size="12" fill="#6B7280" text-anchor="end">−1</text>
+<line x1="245.0" y1="156.0" x2="255.0" y2="156.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="160.0" font-size="12" fill="#6B7280" text-anchor="end">−2</text>
+<line x1="245.0" y1="178.0" x2="255.0" y2="178.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="182.0" font-size="12" fill="#6B7280" text-anchor="end">−3</text>
+<line x1="245.0" y1="200.0" x2="255.0" y2="200.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="204.0" font-size="12" fill="#6B7280" text-anchor="end">−4</text>
+<line x1="245.0" y1="222.0" x2="255.0" y2="222.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="226.0" font-size="12" fill="#6B7280" text-anchor="end">−5</text>
+<line x1="245.0" y1="244.0" x2="255.0" y2="244.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="248.0" font-size="12" fill="#6B7280" text-anchor="end">−6</text>
+<line x1="245.0" y1="266.0" x2="255.0" y2="266.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="270.0" font-size="12" fill="#6B7280" text-anchor="end">−7</text>
+<line x1="245.0" y1="288.0" x2="255.0" y2="288.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="292.0" font-size="12" fill="#6B7280" text-anchor="end">−8</text>
+<line x1="245.0" y1="310.0" x2="255.0" y2="310.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="314.0" font-size="12" fill="#6B7280" text-anchor="end">−9</text>
+<line x1="245.0" y1="332.0" x2="255.0" y2="332.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="236.0" y="336.0" font-size="12" fill="#6B7280" text-anchor="end">−10</text>
+<circle cx="250.0" cy="288.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="250.0" cy="178.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<text x="270.0" y="293.0" font-size="13" fill="#475569" text-anchor="start" font-weight="600">起点 −8</text>
+<text x="270.0" y="183.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">终点 −3</text>
+<line x1="360.0" y1="288.0" x2="360.0" y2="180.0" stroke="#23845A" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="327.4" y="223.2" width="65.1" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="360.0" y="237.7" font-size="13" fill="#23845A" text-anchor="middle">向上 5 格</text>
+<rect x="470.0" y="150.0" width="250.0" height="120.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="595.0" y="192.9" font-size="15" fill="#1F2937" text-anchor="middle">变化量 = −3 − (−8)</text>
+<text x="595.0" y="215.4" font-size="15" fill="#1F2937" text-anchor="middle">= +5</text>
+<text x="595.0" y="237.9" font-size="15" fill="#1F2937" text-anchor="middle">上升了 5 米</text>
+</svg>

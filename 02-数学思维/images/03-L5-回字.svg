@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>回字形的两种算法</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="319" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">回字形的两种算法</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">10×8 的长方形正中间挖去 4×2</text>
+<rect x="80.0" y="110.0" width="200.0" height="160.0" rx="0" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="140.0" y="170.0" width="80.0" height="40.0" rx="0" fill="#FFFFFF" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="180.0" y="195.0" font-size="12" fill="#6B7280" text-anchor="middle">4×2</text>
+<text x="180.0" y="296.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">整体减部分：80 − 8 = 72</text>
+<rect x="440.0" y="110.0" width="200.0" height="60.0" rx="0" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="540.0" y="145.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">10×3</text>
+<rect x="440.0" y="210.0" width="200.0" height="60.0" rx="0" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="540.0" y="245.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">10×3</text>
+<rect x="440.0" y="170.0" width="60.0" height="40.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="470.0" y="195.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">3×2</text>
+<rect x="580.0" y="170.0" width="60.0" height="40.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="610.0" y="195.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">3×2</text>
+<text x="540.0" y="296.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">分割：30 + 30 + 6 + 6 = 72</text>
+</svg>

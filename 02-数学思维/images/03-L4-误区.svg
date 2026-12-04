@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 358" width="800" height="358" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>只看固定费会选错</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="357" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">只看固定费会选错</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">把用量从 0 列到 20，便宜的方案会换</text>
+<rect x="32.0" y="100.0" width="156.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="110.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">用量 x（GB）</text>
+<rect x="188.0" y="100.0" width="110.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="243.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">0</text>
+<rect x="298.0" y="100.0" width="110.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="353.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">5</text>
+<rect x="408.0" y="100.0" width="110.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="463.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">10</text>
+<rect x="518.0" y="100.0" width="110.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="573.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">15</text>
+<rect x="628.0" y="100.0" width="110.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="683.0" y="127.0" font-size="14" fill="#1F2937" text-anchor="middle">20</text>
+<rect x="32.0" y="142.0" width="156.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="110.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">A 费用（元）</text>
+<rect x="188.0" y="142.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="243.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="298.0" y="142.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="353.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">40</text>
+<rect x="408.0" y="142.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="463.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">50</text>
+<rect x="518.0" y="142.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="573.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">60</text>
+<rect x="628.0" y="142.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="683.0" y="169.0" font-size="14" fill="#1F2937" text-anchor="middle">70</text>
+<rect x="32.0" y="184.0" width="156.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="110.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">B 费用（元）</text>
+<rect x="188.0" y="184.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="243.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">10</text>
+<rect x="298.0" y="184.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="353.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="408.0" y="184.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="463.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">50</text>
+<rect x="518.0" y="184.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="573.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">70</text>
+<rect x="628.0" y="184.0" width="110.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="683.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="middle">90</text>
+<rect x="32.0" y="226.0" width="156.0" height="42.0" rx="0" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="110.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">更省</text>
+<rect x="188.0" y="226.0" width="110.0" height="42.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="243.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">B</text>
+<rect x="298.0" y="226.0" width="110.0" height="42.0" rx="0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="353.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">B</text>
+<rect x="408.0" y="226.0" width="110.0" height="42.0" rx="0" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="463.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">一样</text>
+<rect x="518.0" y="226.0" width="110.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="573.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="628.0" y="226.0" width="110.0" height="42.0" rx="0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="683.0" y="253.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="32.0" y="290.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="301.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="316.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">结论</text>
+<text x="98.0" y="317.0" font-size="14" fill="#1F2937" text-anchor="start">B 固定费低，但每 GB 贵；用量超过 10 GB 后 A 更省。</text>
+</svg>

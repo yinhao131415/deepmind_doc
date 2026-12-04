@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>邻补角和对顶角不要混淆</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">邻补角和对顶角不要混淆</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">有公共边的是邻补角，相对的是对顶角</text>
+<line x1="347.5" y1="182.2" x2="112.5" y2="267.8" stroke="#1F2937" stroke-width="2"/>
+<line x1="167.5" y1="116.7" x2="292.5" y2="333.3" stroke="#1F2937" stroke-width="2"/>
+<circle cx="230.0" cy="225.0" r="3.5" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<path d="M254.4,216.1 A26,26 0 0,0 217.0,202.5" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="251.2" y="171.7" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">∠1</text>
+<path d="M217.0,202.5 A26,26 0 0,0 205.6,233.9" fill="none" stroke="#23845A" stroke-width="1.5"/>
+<text x="171.7" y="208.8" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">∠2</text>
+<path d="M205.6,233.9 A26,26 0 0,0 243.0,247.5" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="208.8" y="288.3" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">∠3</text>
+<path d="M243.0,247.5 A26,26 0 0,0 254.4,216.1" fill="none" stroke="#23845A" stroke-width="1.5"/>
+<text x="288.3" y="251.2" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">∠4</text>
+<rect x="440.0" y="96.0" width="328.0" height="80.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="604.0" y="121.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">错误</text>
+<text x="604.0" y="141.4" font-size="13" fill="#1F2937" text-anchor="middle">∠1 = ∠2（对顶角相等）</text>
+<text x="604.0" y="160.9" font-size="13" fill="#1F2937" text-anchor="middle">∠1 和 ∠2 相邻，不是对顶角</text>
+<rect x="440.0" y="188.0" width="328.0" height="100.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="604.0" y="223.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">正确</text>
+<text x="604.0" y="243.4" font-size="13" fill="#1F2937" text-anchor="middle">∠1 + ∠2 = 180°（邻补角互补）</text>
+<text x="604.0" y="262.9" font-size="13" fill="#1F2937" text-anchor="middle">∠1 = ∠3，∠2 = ∠4（对顶角相等）</text>
+</svg>

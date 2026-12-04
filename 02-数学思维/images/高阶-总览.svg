@@ -1,31 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 328" width="800" height="328" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
-<title>六个高阶专题：什么时候想到它</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 442" width="800" height="442" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>高阶思维的三层结构</title>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
-<rect x="0.5" y="0.5" width="799" height="327" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
-<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">六个高阶专题：什么时候想到它</text>
-<text x="32" y="70" font-size="14" fill="#6B7280">在 L3–L6 阶段选学（D3/D4）；先做陌生任务，再看提示</text>
-<rect x="32.0" y="92.0" width="234.7" height="96.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
-<text x="149.3" y="125.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">不变量与染色</text>
-<text x="149.3" y="145.4" font-size="13" fill="#1F2937" text-anchor="middle">反复操作，问能否到达</text>
-<text x="149.3" y="164.9" font-size="13" fill="#1F2937" text-anchor="middle">某个状态</text>
-<rect x="282.7" y="92.0" width="234.7" height="96.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
-<text x="400.0" y="125.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">递推与递归</text>
-<text x="400.0" y="145.4" font-size="13" fill="#1F2937" text-anchor="middle">规模为 n 的问题能拆成</text>
-<text x="400.0" y="164.9" font-size="13" fill="#1F2937" text-anchor="middle">更小的同类问题</text>
-<rect x="533.3" y="92.0" width="234.7" height="96.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
-<text x="650.7" y="125.5" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">算法与搜索</text>
-<text x="650.7" y="145.4" font-size="13" fill="#1F2937" text-anchor="middle">可能性很多，需要系统地</text>
-<text x="650.7" y="164.9" font-size="13" fill="#1F2937" text-anchor="middle">缩小范围</text>
-<rect x="32.0" y="204.0" width="234.7" height="96.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
-<text x="149.3" y="237.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">组合与分类计数</text>
-<text x="149.3" y="257.4" font-size="13" fill="#1F2937" text-anchor="middle">数“有多少种”，先定</text>
-<text x="149.3" y="276.9" font-size="13" fill="#1F2937" text-anchor="middle">顺序与重复</text>
-<rect x="282.7" y="204.0" width="234.7" height="96.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
-<text x="400.0" y="237.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">极端情况与边界</text>
-<text x="400.0" y="257.4" font-size="13" fill="#1F2937" text-anchor="middle">结论要说明在什么范围</text>
-<text x="400.0" y="276.9" font-size="13" fill="#1F2937" text-anchor="middle">成立</text>
-<rect x="533.3" y="204.0" width="234.7" height="96.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
-<text x="650.7" y="237.5" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">最优化与约束</text>
-<text x="650.7" y="257.4" font-size="13" fill="#1F2937" text-anchor="middle">求最大或最小，先可行</text>
-<text x="650.7" y="276.9" font-size="13" fill="#1F2937" text-anchor="middle">再比较</text>
+<rect x="0.5" y="0.5" width="799" height="441" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">高阶思维的三层结构</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">八种基础思维是主干；三层回答的问题不同，不放在一起比较</text>
+<rect x="32.0" y="92.0" width="736.0" height="46.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="400.0" y="120.4" font-size="15" fill="#1F2937" text-anchor="middle">八种基础思维（L1–L6 主干课程）</text>
+<line x1="149.3" y1="142.0" x2="149.3" y2="160.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="32.0" y="164.0" width="234.7" height="250.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="149.3" y="192.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">第一层 · 解题策略</text>
+<text x="149.3" y="216.0" font-size="12" fill="#6B7280" text-anchor="middle">遇到题目时用的工具</text>
+<rect x="102.3" y="236.5" width="94.0" height="23" rx="11.5" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="149.3" y="252.7" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">不变量与染色</text>
+<rect x="108.8" y="270.5" width="81.0" height="23" rx="11.5" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="149.3" y="286.7" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">递推与递归</text>
+<rect x="95.8" y="304.5" width="107.0" height="23" rx="11.5" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="149.3" y="320.7" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">极端情况与边界</text>
+<line x1="400.0" y1="142.0" x2="400.0" y2="160.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="282.7" y="164.0" width="234.7" height="250.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="192.0" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">第二层 · 问题领域</text>
+<text x="400.0" y="216.0" font-size="12" fill="#6B7280" text-anchor="middle">一类题型，综合运用策略</text>
+<rect x="366.0" y="236.5" width="68.0" height="23" rx="11.5" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="400.0" y="252.7" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">组合计数</text>
+<rect x="372.5" y="270.5" width="55.0" height="23" rx="11.5" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="400.0" y="286.7" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">最优化</text>
+<rect x="359.5" y="304.5" width="81.0" height="23" rx="11.5" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="400.0" y="320.7" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">算法与搜索</text>
+<rect x="379.0" y="338.5" width="42.0" height="23" rx="11.5" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="400.0" y="354.7" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">博弈</text>
+<rect x="359.5" y="372.5" width="81.0" height="23" rx="11.5" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="400.0" y="388.7" font-size="13" fill="#23845A" text-anchor="middle" font-weight="600">空间与结构</text>
+<line x1="650.7" y1="142.0" x2="650.7" y2="160.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="533.3" y="164.0" width="234.7" height="250.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="650.7" y="192.0" font-size="15" fill="#6B4FBF" text-anchor="middle" font-weight="600">第三层 · 思维品质</text>
+<text x="650.7" y="216.0" font-size="12" fill="#6B7280" text-anchor="middle">评价任何一次思考的标准</text>
+<rect x="623.2" y="236.5" width="55.0" height="23" rx="11.5" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="650.7" y="252.7" font-size="13" fill="#6B4FBF" text-anchor="middle" font-weight="600">批判性</text>
+<rect x="623.2" y="270.5" width="55.0" height="23" rx="11.5" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="650.7" y="286.7" font-size="13" fill="#6B4FBF" text-anchor="middle" font-weight="600">系统性</text>
+<rect x="623.2" y="304.5" width="55.0" height="23" rx="11.5" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="650.7" y="320.7" font-size="13" fill="#6B4FBF" text-anchor="middle" font-weight="600">探究性</text>
+<rect x="623.2" y="338.5" width="55.0" height="23" rx="11.5" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="650.7" y="354.7" font-size="13" fill="#6B4FBF" text-anchor="middle" font-weight="600">创造性</text>
 </svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 374" width="800" height="374" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>三个套餐：找最低的那条线</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="373" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">三个套餐：找最低的那条线</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">A = 30 + 2x，B = 10 + 4x，C = 60（不限量）；粗线是每个用量下的最低费用</text>
+<line x1="90.0" y1="330.0" x2="714.0" y2="330.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="90.0" y1="330.0" x2="90.0" y2="94.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="90.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<text x="210.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">5</text>
+<text x="330.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">10</text>
+<text x="450.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">15</text>
+<text x="570.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">20</text>
+<text x="690.0" y="348.0" font-size="11" fill="#6B7280" text-anchor="middle">25</text>
+<line x1="90.0" y1="290.0" x2="690.0" y2="290.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="82.0" y="294.0" font-size="11" fill="#6B7280" text-anchor="end">20</text>
+<line x1="90.0" y1="250.0" x2="690.0" y2="250.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="82.0" y="254.0" font-size="11" fill="#6B7280" text-anchor="end">40</text>
+<line x1="90.0" y1="210.0" x2="690.0" y2="210.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="82.0" y="214.0" font-size="11" fill="#6B7280" text-anchor="end">60</text>
+<line x1="90.0" y1="170.0" x2="690.0" y2="170.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="82.0" y="174.0" font-size="11" fill="#6B7280" text-anchor="end">80</text>
+<line x1="90.0" y1="130.0" x2="690.0" y2="130.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="82.0" y="134.0" font-size="11" fill="#6B7280" text-anchor="end">100</text>
+<text x="714.0" y="322.0" font-size="12" fill="#6B7280" text-anchor="end">用量 x</text>
+<text x="98.0" y="98.0" font-size="12" fill="#6B7280" text-anchor="start">费用 y</text>
+<polyline points="90.0,270.0 690.0,170.0" fill="none" stroke="#2F5FC4" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="90.0,310.0 690.0,110.0" fill="none" stroke="#23845A" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="90.0,210.0 690.0,210.0" fill="none" stroke="#6B4FBF" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="90.0,310.0 330.0,230.0 450.0,210.0 690.0,210.0" fill="none" stroke="#1F2937" stroke-width="4" stroke-linejoin="round"/>
+<text x="696.0" y="174.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">A</text>
+<text x="696.0" y="114.0" font-size="14" fill="#23845A" text-anchor="start" font-weight="600">B</text>
+<text x="696.0" y="214.0" font-size="14" fill="#6B4FBF" text-anchor="start" font-weight="600">C</text>
+<circle cx="330.0" cy="230.0" r="5" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="450.0" cy="210.0" r="5" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="331.9" y="237.0" width="64.2" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="364.0" y="250.3" font-size="12" fill="#C2412D" text-anchor="middle">(10, 50)</text>
+<rect x="427.9" y="219.0" width="64.2" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="460.0" y="232.3" font-size="12" fill="#C2412D" text-anchor="middle">(15, 60)</text>
+<circle cx="390.0" cy="210.0" r="5" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+<rect x="300.4" y="185.0" width="139.1" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="370.0" y="198.3" font-size="12" fill="#6B7280" text-anchor="middle">B、C 交点：此时 A 更低</text>
+<rect x="187.3" y="86.5" width="93.5" height="23" rx="11.5" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="234.0" y="102.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">x &lt; 10：选 B</text>
+<rect x="341.4" y="86.5" width="125.2" height="23" rx="11.5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="404.0" y="102.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">10 &lt; x &lt; 15：选 A</text>
+<rect x="527.3" y="86.5" width="93.5" height="23" rx="11.5" fill="#6B4FBF" stroke="#6B4FBF" stroke-width="1"/>
+<text x="574.0" y="102.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">x &gt; 15：选 C</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 354" width="800" height="354" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>分割时出现重叠</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="353" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">分割时出现重叠</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">下面一块取 12×5，上面一块却用了整个高度 8</text>
+<path d="M90,110 L258,110 L258,182 L378,182 L378,302 L90,302 Z" fill="none" stroke="#1F2937" stroke-width="1.5"/>
+<rect x="90.0" y="182.0" width="288.0" height="120.0" rx="0" fill="#EEF3FCaa" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="90.0" y="110.0" width="168.0" height="192.0" rx="0" fill="#FBF3E4aa" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="90.0" y="182.0" width="168.0" height="120.0" rx="0" fill="#F3C9C0" stroke="#C2412D" stroke-width="1.5"/>
+<text x="174.0" y="247.0" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">重叠 7×5 = 35</text>
+<text x="174.0" y="151.0" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">上面一块 7×8</text>
+<path d="M90,308 v8 h288 v-8" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="234.0" y="334.0" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">下面一块 12×5（含红色部分）</text>
+<rect x="460.0" y="120.0" width="308.0" height="56.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="614.0" y="153.4" font-size="15" fill="#1F2937" text-anchor="middle">错：12×5 + 7×8 = 116</text>
+<rect x="460.0" y="190.0" width="308.0" height="56.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="614.0" y="223.4" font-size="15" fill="#1F2937" text-anchor="middle">对：12×5 + 7×3 = 81</text>
+<rect x="460.0" y="260.0" width="308.0" height="40.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="614.0" y="285.0" font-size="14" fill="#1F2937" text-anchor="middle">116 − 35 = 81</text>
+</svg>

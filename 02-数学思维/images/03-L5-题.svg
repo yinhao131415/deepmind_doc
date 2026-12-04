@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 346" width="800" height="346" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>切去一角的长方形</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="345" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">切去一角的长方形</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">长 12、宽 8 的长方形，切去右上角一个长 5、宽 3 的长方形</text>
+<path d="M100,110 L268,110 L268,182 L388,182 L388,302 L100,302 Z" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="268.0" y="110.0" width="120.0" height="72.0" rx="0" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="244.0" y="324.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">12</text>
+<text x="88.0" y="211.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">8</text>
+<text x="328.0" y="100.0" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">5</text>
+<text x="400.0" y="151.0" font-size="14" fill="#C2412D" text-anchor="start" font-weight="600">3</text>
+<text x="196.0" y="230.0" font-size="18" fill="#23845A" text-anchor="middle" font-weight="600">面积 = ?</text>
+<rect x="470.0" y="130.0" width="298.0" height="120.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="619.0" y="174.0" font-size="14" fill="#1F2937" text-anchor="middle">方法一：补成完整长方形</text>
+<text x="619.0" y="195.0" font-size="14" fill="#1F2937" text-anchor="middle">方法二：切成两块长方形</text>
+<text x="619.0" y="216.0" font-size="14" fill="#1F2937" text-anchor="middle">两种方法结果相同吗？</text>
+</svg>

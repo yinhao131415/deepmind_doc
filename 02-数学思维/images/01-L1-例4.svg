@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>问题变了，要保留的信息也变了</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="289" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">问题变了，要保留的信息也变了</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">同一个 6 行 8 列的队伍，红点表示穿红衣服的人</text>
+<circle cx="60.0" cy="118.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="84.0" cy="118.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="108.0" cy="118.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="132.0" cy="118.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="156.0" cy="118.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="180.0" cy="118.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="204.0" cy="118.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="228.0" cy="118.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="60.0" cy="142.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="84.0" cy="142.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="108.0" cy="142.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="132.0" cy="142.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="156.0" cy="142.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="180.0" cy="142.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="204.0" cy="142.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="228.0" cy="142.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="60.0" cy="166.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="84.0" cy="166.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="108.0" cy="166.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="132.0" cy="166.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="156.0" cy="166.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="180.0" cy="166.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="204.0" cy="166.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="228.0" cy="166.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="60.0" cy="190.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="84.0" cy="190.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="108.0" cy="190.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="132.0" cy="190.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="156.0" cy="190.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="180.0" cy="190.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="204.0" cy="190.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="228.0" cy="190.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="60.0" cy="214.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="84.0" cy="214.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="108.0" cy="214.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="132.0" cy="214.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="156.0" cy="214.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="180.0" cy="214.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="204.0" cy="214.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="228.0" cy="214.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="60.0" cy="238.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="84.0" cy="238.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="108.0" cy="238.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="132.0" cy="238.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="156.0" cy="238.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="180.0" cy="238.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<circle cx="204.0" cy="238.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="228.0" cy="238.0" r="7" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<rect x="288.0" y="96.0" width="480.0" height="80.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="528.0" y="130.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">问：一共几个人？</text>
+<text x="528.0" y="152.3" font-size="14" fill="#1F2937" text-anchor="middle">6 × 8 = 48，只看行和列就够</text>
+<rect x="288.0" y="190.0" width="480.0" height="80.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="528.0" y="224.9" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">问：几个人穿红衣服？</text>
+<text x="528.0" y="246.3" font-size="14" fill="#1F2937" text-anchor="middle">行和列帮不上忙，要一个个看颜色：13 人</text>
+</svg>
