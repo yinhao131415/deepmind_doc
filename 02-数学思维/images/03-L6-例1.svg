@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>温差问题：选数轴</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="339" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">温差问题：选数轴</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">一天最低气温 −5°C，最高气温 4°C，相差多少度？</text>
+<line x1="50.0" y1="200.0" x2="760.0" y2="200.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="60.0" y1="195.0" x2="60.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="60.0" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">-6</text>
+<line x1="116.7" y1="195.0" x2="116.7" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="116.7" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">-5</text>
+<line x1="173.3" y1="195.0" x2="173.3" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="173.3" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">-4</text>
+<line x1="230.0" y1="195.0" x2="230.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="230.0" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">-3</text>
+<line x1="286.7" y1="195.0" x2="286.7" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="286.7" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">-2</text>
+<line x1="343.3" y1="195.0" x2="343.3" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="343.3" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">-1</text>
+<line x1="400.0" y1="195.0" x2="400.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="400.0" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="456.7" y1="195.0" x2="456.7" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="456.7" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="513.3" y1="195.0" x2="513.3" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="513.3" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="570.0" y1="195.0" x2="570.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="570.0" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">3</text>
+<line x1="626.7" y1="195.0" x2="626.7" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="626.7" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="683.3" y1="195.0" x2="683.3" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="683.3" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">5</text>
+<line x1="740.0" y1="195.0" x2="740.0" y2="205.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="740.0" y="220.0" font-size="12" fill="#6B7280" text-anchor="middle">6</text>
+<path d="M116.7,190 Q371.7,100 626.7,190" fill="none" stroke="#23845A" stroke-width="2.5" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="339.1" y="131.2" width="65.1" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="371.7" y="145.7" font-size="13" fill="#23845A" text-anchor="middle">向右 9 格</text>
+<circle cx="116.7" cy="200.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="116.7" y="246.0" font-size="13" fill="#2F5FC4" text-anchor="middle" font-weight="600">最低 −5</text>
+<circle cx="626.7" cy="200.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="626.7" y="246.0" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">最高 4</text>
+<rect x="32.0" y="272.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="283.0" width="52.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="72.0" y="298.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">为什么</text>
+<text x="110.0" y="299.0" font-size="14" fill="#1F2937" text-anchor="start">顺序和距离的问题选数轴：温差 4 − (−5) = 9°C。</text>
+</svg>

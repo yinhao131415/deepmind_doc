@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>规律不能一直往后推</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="369" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">规律不能一直往后推</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">小树前 4 年每年长 50 厘米，之后越长越慢</text>
+<line x1="80.0" y1="100.0" x2="80.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="133.8" y1="100.0" x2="133.8" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="133.8" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="187.5" y1="100.0" x2="187.5" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="187.5" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="241.2" y1="100.0" x2="241.2" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="241.2" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">3</text>
+<line x1="295.0" y1="100.0" x2="295.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="295.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="348.8" y1="100.0" x2="348.8" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="348.8" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">5</text>
+<line x1="402.5" y1="100.0" x2="402.5" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="402.5" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">6</text>
+<line x1="456.2" y1="100.0" x2="456.2" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="456.2" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">7</text>
+<line x1="510.0" y1="100.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="510.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">8</text>
+<line x1="80.0" y1="310.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="314.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="80.0" y1="257.5" x2="510.0" y2="257.5" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="261.5" font-size="11" fill="#6B7280" text-anchor="end">100</text>
+<line x1="80.0" y1="205.0" x2="510.0" y2="205.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="209.0" font-size="11" fill="#6B7280" text-anchor="end">200</text>
+<line x1="80.0" y1="152.5" x2="510.0" y2="152.5" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="156.5" font-size="11" fill="#6B7280" text-anchor="end">300</text>
+<line x1="80.0" y1="100.0" x2="510.0" y2="100.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="104.0" font-size="11" fill="#6B7280" text-anchor="end">400</text>
+<line x1="80.0" y1="310.0" x2="524.0" y2="310.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="310.0" x2="80.0" y2="86.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="524.0" y="346.0" font-size="12" fill="#6B7280" text-anchor="end">第几年</text>
+<text x="88.0" y="94.0" font-size="12" fill="#6B7280" text-anchor="start">高度（厘米）</text>
+<line x1="295.0" y1="310.0" x2="295.0" y2="100.0" stroke="#6B7280" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="155.0" y="103.0" width="65.0" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="187.5" y="115.2" font-size="11" fill="#6B7280" text-anchor="middle">测过的范围</text>
+<polyline points="295.0,205.0 510.0,100.0" fill="none" stroke="#B26F12" stroke-width="2.5" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="133.8,283.8 187.5,257.5 241.2,231.2 295.0,205.0 348.8,184.0 402.5,168.2 456.2,157.8 510.0,152.5" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="133.8" cy="283.8" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="187.5" cy="257.5" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="241.2" cy="231.2" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="295.0" cy="205.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="348.8" cy="184.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="402.5" cy="168.2" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="456.2" cy="157.8" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="510.0" cy="152.5" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="510.0" cy="100.0" r="5" fill="#FFFFFF" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="384.2" y="105.7" width="79.6" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="424.0" y="119.0" font-size="12" fill="#B26F12" text-anchor="middle">按规律：400</text>
+<rect x="446.2" y="163.5" width="67.6" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="480.0" y="176.8" font-size="12" fill="#2F5FC4" text-anchor="middle">实际：300</text>
+<rect x="570.0" y="104.0" width="200.0" height="64.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="670.0" y="131.3" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">照规律推</text>
+<text x="670.0" y="151.2" font-size="13" fill="#1F2937" text-anchor="middle">第 8 年 400 厘米</text>
+<rect x="570.0" y="180.0" width="200.0" height="64.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="207.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">实际测量</text>
+<text x="670.0" y="227.2" font-size="13" fill="#1F2937" text-anchor="middle">第 8 年 300 厘米</text>
+<rect x="570.0" y="256.0" width="200.0" height="64.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="670.0" y="283.3" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">误差</text>
+<text x="670.0" y="303.2" font-size="13" fill="#1F2937" text-anchor="middle">+100：越往后越大</text>
+</svg>

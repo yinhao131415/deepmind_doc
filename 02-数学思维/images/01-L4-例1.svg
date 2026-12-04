@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 328" width="800" height="328" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>用掉两个角的贴纸</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="327" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">用掉两个角的贴纸</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">6 行 8 列，左上角用掉 2 × 3，右下角用掉 1 × 4，两处不重叠</text>
+<rect x="60.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="94.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="128.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="162.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="196.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="230.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="264.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="298.0" y="100.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="60.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="94.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="128.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="162.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="196.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="230.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="264.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="298.0" y="134.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="60.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="94.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="128.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="162.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="196.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="230.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="264.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="298.0" y="168.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="60.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="94.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="128.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="162.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="196.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="230.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="264.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="298.0" y="202.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="60.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="94.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="128.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="162.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="196.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="230.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="264.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="298.0" y="236.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="60.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="94.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="128.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="162.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#C9D8F5" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="196.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="230.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="264.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="298.0" y="270.0" width="32.0" height="32.0" rx="2" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="346.0" y="122.0" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">5</text>
+<text x="346.0" y="156.0" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">5</text>
+<text x="346.0" y="190.0" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">8</text>
+<text x="346.0" y="224.0" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">8</text>
+<text x="346.0" y="258.0" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">8</text>
+<text x="346.0" y="292.0" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">4</text>
+<text x="346.0" y="90.0" font-size="11" fill="#6B7280" text-anchor="start">每行</text>
+<rect x="430.0" y="100.0" width="338.0" height="86.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="599.0" y="127.4" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">整体减缺口</text>
+<text x="599.0" y="148.8" font-size="14" fill="#1F2937" text-anchor="middle">6 × 8 − 2 × 3 − 1 × 4</text>
+<text x="599.0" y="169.8" font-size="14" fill="#1F2937" text-anchor="middle">= 48 − 6 − 4 = 38</text>
+<rect x="430.0" y="198.0" width="338.0" height="86.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="599.0" y="235.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">按行核对</text>
+<text x="599.0" y="257.3" font-size="14" fill="#1F2937" text-anchor="middle">5 + 5 + 8 + 8 + 8 + 4 = 38</text>
+</svg>

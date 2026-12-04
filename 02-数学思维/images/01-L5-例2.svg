@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 398" width="800" height="398" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>三角形点阵的三条边：三种数法</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="397" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">三角形点阵的三条边：三种数法</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每条边 5 个点；三个角上的点各属于两条边</text>
+<rect x="32.0" y="92.0" width="234.7" height="220.0" rx="12" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<line x1="149.3" y1="112.0" x2="69.3" y2="250.0" stroke="#DCE1E8" stroke-width="2"/>
+<line x1="69.3" y1="250.0" x2="229.3" y2="250.0" stroke="#DCE1E8" stroke-width="2"/>
+<line x1="229.3" y1="250.0" x2="149.3" y2="112.0" stroke="#DCE1E8" stroke-width="2"/>
+<circle cx="149.3" cy="112.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="129.3" cy="146.5" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="109.3" cy="181.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="89.3" cy="215.5" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="69.3" cy="250.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="69.3" cy="250.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="109.3" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="149.3" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="189.3" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="229.3" cy="250.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="229.3" cy="250.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<circle cx="209.3" cy="215.5" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="189.3" cy="181.0" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="169.3" cy="146.5" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="149.3" cy="112.0" r="7" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<text x="149.3" y="280.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">3 × 5 − 3 = 12</text>
+<text x="149.3" y="302.0" font-size="12" fill="#6B7280" text-anchor="middle">三条边相加，减去三个角</text>
+<rect x="282.7" y="92.0" width="234.7" height="220.0" rx="12" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<line x1="400.0" y1="112.0" x2="320.0" y2="250.0" stroke="#DCE1E8" stroke-width="2"/>
+<line x1="320.0" y1="250.0" x2="480.0" y2="250.0" stroke="#DCE1E8" stroke-width="2"/>
+<line x1="480.0" y1="250.0" x2="400.0" y2="112.0" stroke="#DCE1E8" stroke-width="2"/>
+<circle cx="400.0" cy="112.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="380.0" cy="146.5" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="360.0" cy="181.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="340.0" cy="215.5" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="320.0" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="360.0" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="400.0" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="440.0" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="480.0" cy="250.0" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="460.0" cy="215.5" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="440.0" cy="181.0" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="420.0" cy="146.5" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="400.0" y="280.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">3 × 4 = 12</text>
+<text x="400.0" y="302.0" font-size="12" fill="#6B7280" text-anchor="middle">每条边只数去掉一端的 4 个</text>
+<rect x="533.3" y="92.0" width="234.7" height="220.0" rx="12" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<line x1="650.7" y1="112.0" x2="570.7" y2="250.0" stroke="#DCE1E8" stroke-width="2"/>
+<line x1="570.7" y1="250.0" x2="730.7" y2="250.0" stroke="#DCE1E8" stroke-width="2"/>
+<line x1="730.7" y1="250.0" x2="650.7" y2="112.0" stroke="#DCE1E8" stroke-width="2"/>
+<circle cx="650.7" cy="112.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="630.7" cy="146.5" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="610.7" cy="181.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="590.7" cy="215.5" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="570.7" cy="250.0" r="7" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="610.7" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="650.7" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="690.7" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="730.7" cy="250.0" r="7" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="710.7" cy="215.5" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="690.7" cy="181.0" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="670.7" cy="146.5" r="7" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="650.7" y="280.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">5 + 4 + 3 = 12</text>
+<text x="650.7" y="302.0" font-size="12" fill="#6B7280" text-anchor="middle">第三条边只剩中间 3 个</text>
+<rect x="32.0" y="330.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="341.0" width="64.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="78.0" y="356.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">三个式子</text>
+<text x="122.0" y="357.0" font-size="14" fill="#1F2937" text-anchor="start">每条边 n 个点时：3n − 3 = 3(n − 1) = n + (n − 1) + (n − 2)。</text>
+</svg>

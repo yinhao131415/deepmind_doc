@@ -398,4 +398,198 @@ f.text(104 + 4 * 148, CY + R + 74, "不是 32", 13, T["red"][0], bold=True)
 ask(f, 304, "2、4、8、16 像是每次翻倍，第 6 个点却只有 31 块：猜想要用结构说明。", tag="注意")
 f.save()
 
+# ================= 例子配图：L3 =================
+f = Fig("01-L3-例1", W, 0, "方阵的两条对角线：2n − 1 个点", "n 是奇数时，正中间的点被两条对角线共用（红点）")
+d = 22
+xs = [60, 200, 384]
+for X, n in zip(xs, [3, 5, 7]):
+    c = (n - 1) // 2
+    def tone_of(i, j, n=n, c=c):
+        if i == c and j == c:
+            return "red"
+        if i == j or i + j == n - 1:
+            return "blue"
+        return "slate"
+    Y = 104 + (7 - n) * d / 2
+    for i in range(n):
+        for j in range(n):
+            t = tone_of(i, j)
+            circle(f, X + j * d, Y + i * d, 7 if t != "slate" else 4, t, solid=(t != "slate"), fill=None if t != "slate" else "#FFFFFF")
+    f.text(X + (n - 1) * d / 2, 104 + 7 * d + 16, f"n = {n}：{2 * n - 1} 个", 15, INK, bold=True)
+f.card(588, 100, 180, 150, "blue", ["每条 n 个", "中心算了两次", "共 2n − 1 个"], head="结构", size=14)
+ask(f, 296, "反过来：共 25 个点时，2n − 1 = 25，n = 13。", tag="反求")
+f.save()
+
+f = Fig("01-L3-例2", W, 0, "座位编号：8(r − 1) + c", "每排 8 个座位，从第 1 排开始按顺序编号")
+cw, ch, X, Y = 40, 30, 96, 96
+for r in range(6):
+    f.text(X - 12, Y + r * ch + 20, f"第 {r + 1} 排", 12, MUTED, "end")
+    for c in range(8):
+        n = r * 8 + c + 1
+        if n == 21:
+            tone = "green"
+        elif n == 45:
+            tone = "red"
+        elif r < 5:
+            tone = "blue"
+        else:
+            tone = "slate"
+        f.rect(X + c * cw, Y + r * ch, cw - 4, ch - 4, tone, rx=4, fill=None if tone != "slate" else "#FFFFFF")
+        f.text(X + c * cw + (cw - 4) / 2, Y + r * ch + 18, str(n), 12, INK, bold=(n in (21, 45)))
+f.add(f'<path d="M{X + 8 * cw + 4},{Y} h8 v{5 * ch - 4} h-8" fill="none" stroke="{T["blue"][0]}" stroke-width="1.5"/>')
+f.text(X + 8 * cw + 18, Y + 2.5 * ch + 4, "前 5 排坐满：40 个", 12, T["blue"][0], "start", bold=True)
+f.card(566, 96, 202, 78, "green", ["8 × 2 + 5 = 21"], head="第 3 排第 5 个", size=14)
+f.card(566, 186, 202, 78, "red", ["45 = 8 × 5 + 5", "第 6 排第 5 个"], head="45 号在哪里", size=14)
+f.h = Y + 6 * ch + 24
+f.save()
+
+# ================= 例子配图：L4 =================
+f = Fig("01-L4-例1", W, 0, "用掉两个角的贴纸", "6 行 8 列，左上角用掉 2 × 3，右下角用掉 1 × 4，两处不重叠")
+c, X, Y = 34, 60, 100
+def gone(r, k):
+    return (r < 2 and k < 3) or (r == 5 and k >= 4)
+cell_grid(f, X, Y, 6, 8, c, lambda r, k: None if gone(r, k) else "blue", strong=True)
+for r, s_ in [(0, "5"), (1, "5"), (2, "8"), (3, "8"), (4, "8"), (5, "4")]:
+    f.text(X + 8 * c + 14, Y + r * c + 22, s_, 13, T["blue"][0], "start", bold=True)
+f.text(X + 8 * c + 14, Y - 10, "每行", 11, MUTED, "start")
+f.card(430, 100, 338, 86, "green", ["6 × 8 − 2 × 3 − 1 × 4", "= 48 − 6 − 4 = 38"], head="整体减缺口", size=14)
+f.card(430, 198, 338, 86, "blue", ["5 + 5 + 8 + 8 + 8 + 4 = 38"], head="按行核对", size=14)
+f.h = Y + 6 * c + 24
+f.save()
+
+f = Fig("01-L4-例2", W, 0, "箱子堆三层：行 × 列 × 层", "每层 4 行 5 列；平面模型多了一个“层”")
+c = 28
+ox = 26
+for L in range(2, -1, -1):
+    X0 = 70 + L * ox
+    Y0 = 120 + (2 - L) * 54
+    for r in range(4):
+        for k in range(5):
+            f.rect(X0 + k * c, Y0 + r * 10, c - 3, 9, ["blue", "green", "amber"][L], rx=2, stroke=T[["blue", "green", "amber"][L]][0])
+    f.text(X0 + 5 * c + 12, Y0 + 26, ["下层", "中层", "上层"][L] + "：4 × 5 = 20", 13, T[["blue", "green", "amber"][L]][0], "start", bold=True)
+f.card(470, 110, 298, 120, "blue", ["一层：4 × 5 = 20 个", "三层：3 × 20 = 60 个", "也就是 3 × 4 × 5"], head="结构还在，多乘一个数", size=14)
+f.h = 120 + 2 * 54 + 40 + 24
+f.save()
+
+f = Fig("01-L4-例3", W, 0, "每排不一样多：先拼成长方形", "第 1 排 10 座，往后每排多 2 座，共 6 排")
+c, X, Y = 14, 60, 104
+for r in range(6):
+    n = 10 + 2 * r
+    for k in range(30):
+        tone = "blue" if k < n else "amber"
+        f.rect(X + k * c, Y + r * 24, c - 3, 18, tone, rx=2, stroke=T[tone][0])
+    f.text(X - 10, Y + r * 24 + 14, str(n), 12, T["blue"][0], "end", bold=True)
+    f.text(X + 30 * c + 10, Y + r * 24 + 14, str(30 - n), 12, T["amber"][0], "start", bold=True)
+f.text(X + 5 * c, Y - 10, "原来的看台", 12, T["blue"][0], bold=True)
+f.text(X + 25 * c, Y - 10, "倒过来的一份", 12, T["amber"][0], bold=True)
+f.card(560, 104, 208, 140, "green", ["每排 10 + 20 = 30", "长方形 6 × 30 = 180", "看台是一半：90 座"], head="补成长方形", size=14)
+f.h = Y + 6 * 24 + 24
+f.save()
+
+# ================= 例子配图：L5 =================
+f = Fig("01-L5-例1", W, 0, "5 × 5 方阵的一个“L”角：三种数法", "最左一列和最下一行涂色，一共几个？")
+pw = (W - 64 - 32) / 3
+d = 22
+heads = [("一列 + 一行 − 角", "5 + 5 − 1 = 9"), ("一列 + 一行去掉角", "5 + 4 = 9"), ("整体 − 右上角", "25 − 16 = 9")]
+for m, (hd, eq) in enumerate(heads):
+    x0 = 32 + m * (pw + 16)
+    f.rect(x0, 92, pw, 220, "slate", fill="#FFFFFF")
+    f.text(x0 + pw / 2, 116, hd, 14, INK, bold=True)
+    X = x0 + (pw - 4 * d) / 2
+    for i in range(5):
+        for j in range(5):
+            inL = (j == 0 or i == 4)
+            if m == 0:
+                t = "red" if (i == 4 and j == 0) else ("blue" if j == 0 else ("green" if i == 4 else None))
+            elif m == 1:
+                t = "blue" if j == 0 else ("green" if i == 4 else None)
+            else:
+                t = "blue" if inL else "slate"
+            if t is None:
+                circle(f, X + j * d, 140 + i * d, 4, "slate", fill="#FFFFFF")
+            elif m == 2 and t == "slate":
+                circle(f, X + j * d, 140 + i * d, 7, "slate", fill=T["slate"][2])
+            else:
+                circle(f, X + j * d, 140 + i * d, 7, t, solid=True)
+    f.text(x0 + pw / 2, 290, eq, 16, INK, bold=True)
+ask(f, 330, "换成 n × n：2n − 1、n + (n − 1)、n² − (n − 1)²，数的是同一批点。", tag="三个式子")
+f.save()
+
+f = Fig("01-L5-例2", W, 0, "三角形点阵的三条边：三种数法", "每条边 5 个点；三个角上的点各属于两条边")
+import math as _m2
+pw = (W - 64 - 32) / 3
+heads = [("3 × 5 − 3 = 12", "三条边相加，减去三个角"), ("3 × 4 = 12", "每条边只数去掉一端的 4 个"), ("5 + 4 + 3 = 12", "第三条边只剩中间 3 个")]
+for m, (eq, note) in enumerate(heads):
+    x0 = 32 + m * (pw + 16)
+    f.rect(x0, 92, pw, 220, "slate", fill="#FFFFFF")
+    A = (x0 + pw / 2, 112)
+    B = (x0 + pw / 2 - 80, 112 + 138)
+    C = (x0 + pw / 2 + 80, 112 + 138)
+    edges = [(A, B), (B, C), (C, A)]
+    tones = ["blue", "green", "amber"]
+    for e, (P, Q) in enumerate(edges):
+        line(f, P[0], P[1], Q[0], Q[1], T["slate"][2], 2)
+    for e, (P, Q) in enumerate(edges):
+        for k in range(5):
+            x = P[0] + (Q[0] - P[0]) * k / 4
+            y = P[1] + (Q[1] - P[1]) * k / 4
+            corner = k in (0, 4)
+            if m == 0:
+                t = "red" if corner else tones[e]
+            elif m == 1:
+                t = tones[e] if k < 4 else None
+            else:
+                t = tones[e] if (e == 0 or (e == 1 and k > 0) or (e == 2 and 0 < k < 4)) else None
+            if t:
+                circle(f, x, y, 7, t, solid=True)
+    f.text(x0 + pw / 2, 280, eq, 16, INK, bold=True)
+    f.text(x0 + pw / 2, 302, note, 12, MUTED, maxw=pw - 12)
+ask(f, 330, "每条边 n 个点时：3n − 3 = 3(n − 1) = n + (n − 1) + (n − 2)。", tag="三个式子")
+f.save()
+
+f = Fig("01-L5-例3", W, 0, "5 个人两两握手：两种数法", "每条线代表一次握手")
+cx, cy, R = 170, 210, 100
+pts = [(cx + R * _m2.cos(_m2.radians(90 + 72 * k)), cy - R * _m2.sin(_m2.radians(90 + 72 * k))) for k in range(5)]
+for a in range(5):
+    for b in range(a + 1, 5):
+        line(f, pts[a][0], pts[a][1], pts[b][0], pts[b][1], T["blue"][0], 1.5)
+for k, p in enumerate(pts):
+    circle(f, p[0], p[1], 15, "amber", solid=True)
+    f.text(p[0], p[1] + 5, "ABCDE"[k], 13, "#FFFFFF", bold=True)
+f.card(330, 100, 438, 96, "blue", ["每人和另外 4 人握手：5 × 4 = 20", "每次握手被两个人各数一次：20 ÷ 2 = 10"], head="数法一：按人数", size=14)
+f.card(330, 210, 438, 96, "green", ["A 握 4 次，B 再握 3 次，C 再握 2 次，D 再握 1 次", "4 + 3 + 2 + 1 = 10"], head="数法二：一个个往后数", size=14)
+f.h = 330
+f.save()
+
+# ================= 例子配图：L6 =================
+f = Fig("01-L6-例1", W, 0, "同一次春游，两个目标", "全班 45 人；目标不同，保留的信息不同")
+f.pill(W / 2, 104, "全班 45 人去春游", "slate", 15, anchor="middle", solid=True)
+cw2 = (W - 64 - 16) / 2
+for i, (hd, tone, keep, calc) in enumerate([
+        ("目标一：租几辆车？", "blue", ["人数 45", "每辆车 20 座"], ["45 ÷ 20 = 2.25", "要租 3 辆"]),
+        ("目标二：买多少瓶水？", "purple", ["人数 45", "每人 2 瓶"], ["45 × 2 = 90", "买 90 瓶"])]):
+    x = 32 + i * (cw2 + 16)
+    f.arrow(W / 2, 120, x + cw2 / 2, 140)
+    f.pill(x + cw2 / 2, 158, hd, tone, 14, anchor="middle", solid=True)
+    f.card(x, 180, cw2 / 2 - 6, 90, "green", keep, head="保留", size=13)
+    f.card(x + cw2 / 2 + 6, 180, cw2 / 2 - 6, 90, tone, calc, head="计算", size=13)
+ask(f, 288, "身高、衣服颜色：两个目标都用不上，可以忽略。", tag="忽略")
+f.save()
+
+f = Fig("01-L6-例2", W, 0, "铺地砖：走完抽象的五步", "房间长 4 米、宽 3 米，地砖边长 0.5 米")
+c, X, Y = 24, 48, 104
+cell_grid(f, X, Y, 6, 8, c, lambda r, k: "amber", strong=True)
+f.text(X + 4 * c, Y + 6 * c + 22, "4 米：8 块", 13, INK, bold=True)
+f.text(X - 10, Y + 3 * c + 5, "3 米", 13, INK, "end", bold=True)
+f.text(X - 10, Y + 3 * c + 22, "6 块", 13, INK, "end", bold=True)
+steps = [("确定目标", "买多少块地砖"), ("选取变量", "长 4、宽 3、砖边 0.5"), ("建立关系", "8 × 6 = 48 块"),
+         ("检查假设", "边角切割会有损坏"), ("修正模型", "多买约 5%：48 × 1.05 = 50.4，买 51 块")]
+for k, (a, b) in enumerate(steps):
+    y = 96 + k * 44
+    f.badge(282, y + 16, str(k + 1), "blue")
+    f.text(302, y + 21, a, 14, T["blue"][0], "start", bold=True)
+    f.text(380, y + 21, b, 14, INK, "start", maxw=W - 32 - 380)
+f.h = 96 + 5 * 44 + 20
+f.save()
+
 print("done")

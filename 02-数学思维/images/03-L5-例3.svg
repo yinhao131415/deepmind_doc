@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" width="800" height="392" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>T 形：两种算法</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="391" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">T 形：两种算法</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">上面一横 10 × 2，下面一竖宽 2、高 6，在正中间</text>
+<rect x="146.0" y="87.0" width="88.0" height="22" rx="11.0" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="190.0" y="102.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">补成整体再减</text>
+<rect x="532.0" y="87.0" width="76.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="570.0" y="102.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">分割再相加</text>
+<rect x="90.0" y="120.0" width="200.0" height="160.0" rx="0" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="190.0" y="268.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600"></text>
+<rect x="90.0" y="160.0" width="80.0" height="120.0" rx="0" fill="#FFFFFF" stroke="#F3C9C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="210.0" y="160.0" width="80.0" height="120.0" rx="0" fill="#FFFFFF" stroke="#F3C9C0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="130.0" y="225.0" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">缺 24</text>
+<text x="250.0" y="225.0" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">缺 24</text>
+<rect x="470.0" y="120.0" width="200.0" height="40.0" rx="0" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="570.0" y="145.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">10×2 = 20</text>
+<rect x="550.0" y="160.0" width="40.0" height="120.0" rx="0" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="570.0" y="225.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">12</text>
+<text x="190.0" y="302.0" font-size="12" fill="#6B7280" text-anchor="middle">宽 10，高 8</text>
+<text x="570.0" y="302.0" font-size="12" fill="#6B7280" text-anchor="middle">一横 + 一竖</text>
+<rect x="32.0" y="324.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="335.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="350.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">结果</text>
+<text x="98.0" y="351.0" font-size="14" fill="#1F2937" text-anchor="start">10 × 8 − 24 × 2 = 32；20 + 12 = 32：两种算法一样。</text>
+</svg>

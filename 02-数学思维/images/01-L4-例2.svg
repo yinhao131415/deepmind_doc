@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 292" width="800" height="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>箱子堆三层：行 × 列 × 层</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="291" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">箱子堆三层：行 × 列 × 层</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每层 4 行 5 列；平面模型多了一个“层”</text>
+<rect x="122.0" y="120.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="150.0" y="120.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="178.0" y="120.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="206.0" y="120.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="234.0" y="120.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="122.0" y="130.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="150.0" y="130.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="178.0" y="130.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="206.0" y="130.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="234.0" y="130.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="122.0" y="140.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="150.0" y="140.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="178.0" y="140.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="206.0" y="140.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="234.0" y="140.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="122.0" y="150.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="150.0" y="150.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="178.0" y="150.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="206.0" y="150.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="234.0" y="150.0" width="25.0" height="9.0" rx="2" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="274.0" y="146.0" font-size="13" fill="#B26F12" text-anchor="start" font-weight="600">上层：4 × 5 = 20</text>
+<rect x="96.0" y="174.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="124.0" y="174.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="152.0" y="174.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="180.0" y="174.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="208.0" y="174.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="96.0" y="184.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="124.0" y="184.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="152.0" y="184.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="180.0" y="184.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="208.0" y="184.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="96.0" y="194.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="124.0" y="194.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="152.0" y="194.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="180.0" y="194.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="208.0" y="194.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="96.0" y="204.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="124.0" y="204.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="152.0" y="204.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="180.0" y="204.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="208.0" y="204.0" width="25.0" height="9.0" rx="2" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="248.0" y="200.0" font-size="13" fill="#23845A" text-anchor="start" font-weight="600">中层：4 × 5 = 20</text>
+<rect x="70.0" y="228.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="98.0" y="228.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="126.0" y="228.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="154.0" y="228.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="182.0" y="228.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="70.0" y="238.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="98.0" y="238.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="126.0" y="238.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="154.0" y="238.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="182.0" y="238.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="70.0" y="248.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="98.0" y="248.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="126.0" y="248.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="154.0" y="248.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="182.0" y="248.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="70.0" y="258.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="98.0" y="258.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="126.0" y="258.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="154.0" y="258.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="182.0" y="258.0" width="25.0" height="9.0" rx="2" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="222.0" y="254.0" font-size="13" fill="#2F5FC4" text-anchor="start" font-weight="600">下层：4 × 5 = 20</text>
+<rect x="470.0" y="110.0" width="298.0" height="120.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="619.0" y="143.9" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">结构还在，多乘一个数</text>
+<text x="619.0" y="165.3" font-size="14" fill="#1F2937" text-anchor="middle">一层：4 × 5 = 20 个</text>
+<text x="619.0" y="186.3" font-size="14" fill="#1F2937" text-anchor="middle">三层：3 × 20 = 60 个</text>
+<text x="619.0" y="207.3" font-size="14" fill="#1F2937" text-anchor="middle">也就是 3 × 4 × 5</text>
+</svg>

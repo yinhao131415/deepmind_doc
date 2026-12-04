@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>读路程—时间图：小红骑车去图书馆</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="369" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">读路程—时间图：小红骑车去图书馆</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">水平的一段表示停下；线越陡，骑得越快</text>
+<line x1="80.0" y1="100.0" x2="80.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="166.0" y1="100.0" x2="166.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="166.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">5</text>
+<line x1="252.0" y1="100.0" x2="252.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="252.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">10</text>
+<line x1="338.0" y1="100.0" x2="338.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="338.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">15</text>
+<line x1="424.0" y1="100.0" x2="424.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="424.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">20</text>
+<line x1="510.0" y1="100.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="510.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">25</text>
+<line x1="80.0" y1="310.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="314.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="80.0" y1="240.0" x2="510.0" y2="240.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="244.0" font-size="11" fill="#6B7280" text-anchor="end">1000</text>
+<line x1="80.0" y1="205.0" x2="510.0" y2="205.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="209.0" font-size="11" fill="#6B7280" text-anchor="end">1500</text>
+<line x1="80.0" y1="170.0" x2="510.0" y2="170.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="174.0" font-size="11" fill="#6B7280" text-anchor="end">2000</text>
+<line x1="80.0" y1="100.0" x2="510.0" y2="100.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="104.0" font-size="11" fill="#6B7280" text-anchor="end">3000</text>
+<line x1="80.0" y1="310.0" x2="524.0" y2="310.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="310.0" x2="80.0" y2="86.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="524.0" y="346.0" font-size="12" fill="#6B7280" text-anchor="end">时间（分）</text>
+<text x="88.0" y="94.0" font-size="12" fill="#6B7280" text-anchor="start">路程（米）</text>
+<polyline points="80.0,310.0 252.0,205.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="252.0,205.0 338.0,205.0" fill="none" stroke="#C2412D" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="338.0,205.0 510.0,100.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="252.0" cy="205.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="338.0" cy="205.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="510.0" cy="100.0" r="4" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="264.6" y="184.0" width="60.9" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="295.0" y="197.3" font-size="12" fill="#C2412D" text-anchor="middle">停 5 分钟</text>
+<rect x="176.7" y="252.5" width="66.6" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="210.0" y="265.8" font-size="12" fill="#2F5FC4" text-anchor="middle">150 米/分</text>
+<rect x="434.7" y="147.5" width="66.6" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="468.0" y="160.8" font-size="12" fill="#2F5FC4" text-anchor="middle">150 米/分</text>
+<rect x="570.0" y="104.0" width="200.0" height="80.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="129.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">骑行的两段</text>
+<text x="670.0" y="149.4" font-size="13" fill="#1F2937" text-anchor="middle">1500 ÷ 10 = 150</text>
+<text x="670.0" y="168.9" font-size="13" fill="#1F2937" text-anchor="middle">米/分，一样快</text>
+<rect x="570.0" y="196.0" width="200.0" height="80.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="670.0" y="221.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">水平的一段</text>
+<text x="670.0" y="241.4" font-size="13" fill="#1F2937" text-anchor="middle">10 到 15 分钟</text>
+<text x="670.0" y="260.9" font-size="13" fill="#1F2937" text-anchor="middle">路程不变：停下</text>
+</svg>

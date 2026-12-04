@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>三种通话套餐：100 分钟不是切换点</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="369" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">三种通话套餐：100 分钟不是切换点</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">甲 0.5x；乙 20 + 0.25x；丙包月 50 元（x 是通话分钟数）</text>
+<line x1="80.0" y1="100.0" x2="80.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="187.5" y1="100.0" x2="187.5" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="187.5" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">40</text>
+<line x1="295.0" y1="100.0" x2="295.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="295.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">80</text>
+<line x1="348.8" y1="100.0" x2="348.8" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="348.8" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">100</text>
+<line x1="402.5" y1="100.0" x2="402.5" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="402.5" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">120</text>
+<line x1="510.0" y1="100.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="510.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">160</text>
+<line x1="80.0" y1="310.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="314.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="80.0" y1="257.5" x2="510.0" y2="257.5" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="261.5" font-size="11" fill="#6B7280" text-anchor="end">20</text>
+<line x1="80.0" y1="205.0" x2="510.0" y2="205.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="209.0" font-size="11" fill="#6B7280" text-anchor="end">40</text>
+<line x1="80.0" y1="178.8" x2="510.0" y2="178.8" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="182.8" font-size="11" fill="#6B7280" text-anchor="end">50</text>
+<line x1="80.0" y1="152.5" x2="510.0" y2="152.5" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="156.5" font-size="11" fill="#6B7280" text-anchor="end">60</text>
+<line x1="80.0" y1="100.0" x2="510.0" y2="100.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="104.0" font-size="11" fill="#6B7280" text-anchor="end">80</text>
+<line x1="80.0" y1="310.0" x2="524.0" y2="310.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="310.0" x2="80.0" y2="86.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="524.0" y="346.0" font-size="12" fill="#6B7280" text-anchor="end">通话时间（分）</text>
+<text x="88.0" y="94.0" font-size="12" fill="#6B7280" text-anchor="start">费用（元）</text>
+<polyline points="80.0,310.0 510.0,100.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="80.0,257.5 510.0,152.5" fill="none" stroke="#B26F12" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="80.0,178.8 510.0,178.8" fill="none" stroke="#6B4FBF" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="420.8" y="116.5" width="23.0" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="432.2" y="130.9" font-size="13" fill="#2F5FC4" text-anchor="middle">甲</text>
+<rect x="466.2" y="138.6" width="23.0" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="477.8" y="153.1" font-size="13" fill="#B26F12" text-anchor="middle">乙</text>
+<rect x="122.2" y="159.0" width="23.0" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="133.8" y="173.4" font-size="13" fill="#6B4FBF" text-anchor="middle">丙</text>
+<circle cx="295.0" cy="205.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="402.5" cy="178.8" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<circle cx="348.8" cy="178.8" r="6" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+<rect x="215.0" y="156.5" width="119.6" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="274.8" y="168.7" font-size="11" fill="#6B7280" text-anchor="middle">100 分：乙只要 45 元</text>
+<rect x="570.0" y="104.0" width="200.0" height="64.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="131.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">80 分钟以内</text>
+<text x="670.0" y="151.2" font-size="13" fill="#1F2937" text-anchor="middle">选甲</text>
+<rect x="570.0" y="180.0" width="200.0" height="64.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="670.0" y="207.3" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">80 到 120 分钟</text>
+<text x="670.0" y="227.2" font-size="13" fill="#1F2937" text-anchor="middle">选乙</text>
+<rect x="570.0" y="256.0" width="200.0" height="64.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="670.0" y="283.3" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">超过 120 分钟</text>
+<text x="670.0" y="303.2" font-size="13" fill="#1F2937" text-anchor="middle">选丙</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 408" width="800" height="408" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>固定费用：人越多，每人分摊越少</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="407" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">固定费用：人越多，每人分摊越少</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">租车 600 元，由参加的人平均分摊</text>
+<rect x="140.0" y="120.0" width="80.0" height="180.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="180.0" y="110.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">每人 30 元</text>
+<text x="180.0" y="320.0" font-size="13" fill="#6B7280" text-anchor="middle">20 人</text>
+<rect x="270.0" y="180.0" width="80.0" height="120.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="310.0" y="170.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">每人 20 元</text>
+<text x="310.0" y="320.0" font-size="13" fill="#6B7280" text-anchor="middle">30 人</text>
+<rect x="400.0" y="210.0" width="80.0" height="90.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="440.0" y="200.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">每人 15 元</text>
+<text x="440.0" y="320.0" font-size="13" fill="#6B7280" text-anchor="middle">40 人</text>
+<line x1="120.0" y1="300.0" x2="500.0" y2="300.0" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="560.0" y="140.0" width="190.0" height="150.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="655.0" y="188.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">总数都是 600</text>
+<text x="655.0" y="210.3" font-size="14" fill="#1F2937" text-anchor="middle">600 ÷ 20 = 30</text>
+<text x="655.0" y="231.3" font-size="14" fill="#1F2937" text-anchor="middle">600 ÷ 30 = 20</text>
+<text x="655.0" y="252.3" font-size="14" fill="#1F2937" text-anchor="middle">600 ÷ 40 = 15</text>
+<rect x="32.0" y="340.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="351.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="366.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">分类</text>
+<text x="98.0" y="367.0" font-size="14" fill="#1F2937" text-anchor="start">固定费用不随人数变；按人数的费用才随人数变。分类时先问：它跟着什么变？</text>
+</svg>

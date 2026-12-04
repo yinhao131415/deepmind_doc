@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" width="800" height="372" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>加一条角平分线：两步推理</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="371" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">加一条角平分线：两步推理</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">直线 AB、CD 交于 O，∠AOC = 40°，OE 平分 ∠BOC</text>
+<line x1="250.0" y1="236.0" x2="410.0" y2="236.0" stroke="#1F2937" stroke-width="2"/>
+<text x="428.0" y="241.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">B</text>
+<line x1="250.0" y1="236.0" x2="90.0" y2="236.0" stroke="#1F2937" stroke-width="2"/>
+<text x="72.0" y="241.0" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">A</text>
+<line x1="250.0" y1="236.0" x2="127.4" y2="133.2" stroke="#1F2937" stroke-width="2"/>
+<text x="113.6" y="126.6" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">C</text>
+<line x1="250.0" y1="236.0" x2="372.6" y2="338.8" stroke="#1F2937" stroke-width="2"/>
+<text x="386.4" y="355.4" font-size="15" fill="#1F2937" text-anchor="middle" font-weight="600">D</text>
+<line x1="250.0" y1="236.0" x2="294.5" y2="113.8" stroke="#6B4FBF" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="299.9" y="103.8" font-size="15" fill="#6B4FBF" text-anchor="middle" font-weight="600">E</text>
+<circle cx="250.0" cy="236.0" r="3.5" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<text x="254.0" y="258.0" font-size="14" fill="#1F2937" text-anchor="start" font-weight="600">O</text>
+<path d="M213.2,205.1 A48,48 0 0,0 202.0,236.0" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="169.2" y="211.6" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">40°</text>
+<path d="M280.0,236.0 A30,30 0 0,0 260.3,207.8" fill="none" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="300.8" y="205.4" font-size="15" fill="#6B4FBF" text-anchor="middle" font-weight="600">70°</text>
+<path d="M260.3,207.8 A30,30 0 0,0 227.0,216.7" fill="none" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="234.0" y="181.1" font-size="15" fill="#6B4FBF" text-anchor="middle" font-weight="600">70°</text>
+<rect x="470.0" y="126.0" width="298.0" height="84.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="619.0" y="152.4" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">第 1 步</text>
+<text x="619.0" y="173.8" font-size="14" fill="#1F2937" text-anchor="middle">∠BOC = 180° − 40° = 140°</text>
+<text x="619.0" y="194.8" font-size="14" fill="#1F2937" text-anchor="middle">（邻补角互补）</text>
+<rect x="470.0" y="222.0" width="298.0" height="84.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="619.0" y="248.4" font-size="15" fill="#6B4FBF" text-anchor="middle" font-weight="600">第 2 步</text>
+<text x="619.0" y="269.8" font-size="14" fill="#1F2937" text-anchor="middle">∠COE = 140° ÷ 2 = 70°</text>
+<text x="619.0" y="290.8" font-size="14" fill="#1F2937" text-anchor="middle">（角平分线的定义）</text>
+</svg>

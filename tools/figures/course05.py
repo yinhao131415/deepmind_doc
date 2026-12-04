@@ -246,4 +246,156 @@ f.text(W / 2, 248, "所以试到 4 就够了：2、3、4 都不行，17 只能�
 ask(f, 272, "17 是质数。", tag="结论")
 f.save()
 
+# ================= L3–L6 例子图 =================
+def brace(f, x, y, w, up=True, color=INK):
+    d = -8 if up else 8
+    f.add(f'<path d="M{x:.1f},{y} v{d} h{w:.1f} v{-d}" fill="none" stroke="{color}" stroke-width="1.5"/>')
+
+
+# ---- L3 ----
+f = Fig("05-L3-例1", W, 0, "图书角：借出 2/5，又还回 6 本", "把原来的书平均分成 5 份：借出 2 份，剩 3 份")
+X, Y, u = 70, 132, 104
+for i in range(5):
+    out = i < 2
+    box(f, X + i * u, Y, u, 50, "slate" if out else "blue", rx=0, dash="5 4" if out else None)
+    f.text(X + i * u + u / 2, Y + 31, "借出" if out else "8 本", 15, MUTED if out else INK, bold=True)
+u6 = u * 6 / 8
+box(f, X + 5 * u, Y, u6, 50, "amber", rx=0)
+f.text(X + 5 * u + u6 / 2, Y + 31, "还回 6", 14, T["amber"][0], bold=True)
+brace(f, X, Y - 10, 5 * u)
+f.text(X + 2.5 * u, Y - 26, "原来：5 份 = 8 × 5 = 40 本", 14, INK, bold=True)
+brace(f, X + 2 * u, Y + 60, 3 * u + u6, up=False, color=T["blue"][0])
+f.text(X + 2 * u + (3 * u + u6) / 2, Y + 90, "现在 30 本 = 3 份 + 6 本", 14, T["blue"][0], bold=True)
+ask(f, Y + 116, "倒推：30 − 6 = 24 是 3 份，每份 8 本，原来 8 × 5 = 40 本。", tag="倒推")
+f.save()
+
+f = Fig("05-L3-例2", W, 0, "先打八折、再减 20 元：倒推原价", "八折是“原价的 80%”，撤销它要除以 0.8")
+yb = twoway(f, 112, ["200 元", "160 元", "140 元"], ["打八折", "减 20 元"], ["÷ 0.8", "+ 20"])
+ask(f, yb + 40, "检验：200 × 0.8 − 20 = 140，正好是付的钱。", tag="检验")
+f.save()
+
+f = Fig("05-L3-例3", W, 0, "剪绳子：先剪 30%，再剪 2 米", "每一小格代表 1 米；30% 是“全长”的 30%")
+X, Y, u = 70, 132, 66
+for a, b, tone, txt in [(0, 3, "red", "剪去 30%（3 米）"), (3, 5, "amber", "剪去 2 米"), (5, 10, "green", "还剩 5 米")]:
+    box(f, X + a * u, Y, (b - a) * u, 40, tone, rx=0, dash="5 4" if tone != "green" else None)
+    f.text(X + (a + b) * u / 2, Y + 26, txt, 14, T[tone][0], bold=True)
+for i in range(11):
+    line(f, X + i * u, Y + 40, X + i * u, Y + 47, MUTED)
+brace(f, X, Y - 10, 10 * u)
+f.text(X + 5 * u, Y - 26, "全长 = 10 米", 14, INK, bold=True)
+brace(f, X + 3 * u, Y + 56, 7 * u, up=False, color=T["blue"][0])
+f.text(X + 6.5 * u, Y + 86, "剪去 30% 后剩 70% = 5 + 2 = 7 米", 14, T["blue"][0], bold=True)
+ask(f, Y + 112, "倒推：5 + 2 = 7 米是全长的 70%，全长 7 ÷ 0.7 = 10 米。", tag="倒推")
+f.save()
+
+# ---- L4 ----
+f = Fig("05-L4-例1", W, 0, "和是 16，积是 60", "两数写成 8+t 和 8−t，积 = 64 − t²（纵轴从 40 开始）")
+tones = ["slate"] * 5
+tones[2] = "green"
+bars(f, 130, 300, [64, 63, 60, 55, 48], ["8×8", "9×7", "10×6", "11×5", "12×4"], 8, 80, 40, tones, 40)
+for i, t in enumerate(range(5)):
+    f.text(130 + i * 120 + 40, 340, f"t = {t}", 12, T["blue"][0])
+ask(f, 364, "64 − t² = 60，t² = 4，t = 2：两数是 10 和 6。", tag="解")
+f.save()
+
+f = Fig("05-L4-例2", W, 0, "36 米栏杆围花坛，面积 77", "长 + 宽 = 18：写成 9+t 和 9−t，面积 = 81 − t²（按比例画）")
+k = 15
+base = 262
+for x0, (a, b), tone in [(60, (9, 9), "slate"), (270, (10, 8), "slate"), (500, (11, 7), "green")]:
+    box(f, x0, base - b * k, a * k, b * k, tone, rx=0)
+    f.text(x0 + a * k / 2, base - b * k / 2 + 6, f"{a} × {b} = {a * b}", 15, INK, bold=True)
+    f.text(x0 + a * k / 2, base + 22, f"t = {a - 9}", 13, T["blue"][0])
+f.text(500 + 11 * k / 2, base - 7 * k - 12, "面积 77：长 11、宽 7", 13, T["green"][0], bold=True)
+ask(f, base + 48, "81 − t² = 77，t = 2：长 11 米，宽 7 米。检验：(11 + 7) × 2 = 36。", tag="解")
+f.save()
+
+f = Fig("05-L4-例3", W, 0, "和是 14，积能是 50 吗？", "两数写成 7+t 和 7−t，积 = 49 − t²（纵轴从 25 开始）")
+base, k = 300, 8
+y50 = base - (50 - 25) * k
+line(f, 70, y50, 760, y50, T["red"][0], 1.5, "6 4")
+f.text(760, y50 - 8, "积 50：比最大值 49 还大", 12, T["red"][0], "end")
+tones = ["green"] + ["slate"] * 4
+bars(f, 130, base, [49, 48, 45, 40, 33], ["7×7", "8×6", "9×5", "10×4", "11×3"], k, 80, 40, tones, 25)
+ask(f, base + 40, "和为 14 时积最大是 49：50 一定不存在，不用一个个试。", tag="结论")
+f.save()
+
+# ---- L5 ----
+f = Fig("05-L5-例1", W, 0, "抢报 20：从终点往回找关键数", "每次报 1 个或 2 个连续的数；绿色是要抢到的数")
+n = 20
+cw = (W - 64) / n
+tones = ["green" if v % 3 == 2 else "slate" for v in range(1, n + 1)]
+cells(f, 32, 150, list(range(1, n + 1)), cw, 44, tones, size=14)
+keys = [v for v in range(1, n + 1) if v % 3 == 2]
+for a, b in zip(keys, keys[1:]):
+    xa = 32 + (a - 1) * cw + (cw - 4) / 2
+    xb = 32 + (b - 1) * cw + (cw - 4) / 2
+    f.path(f"M{xa:.1f},146 Q{(xa + xb) / 2:.1f},110 {xb:.1f},146", color=T["green"][0])
+    f.label((xa + xb) / 2, 112, "+3", 11, T["green"][0])
+f.text(W / 2, 226, "报到 17 的人，对手报 18 或 18、19，他都能接着报到 20。", 14, INK)
+ask(f, 248, "先报“1、2”；对手报 1 个你报 2 个，对手报 2 个你报 1 个。", tag="策略")
+f.save()
+
+f = Fig("05-L5-例2", W, 0, "每次取 1 枚或 3 枚：重新列状态表", "红色：轮到的人必败；绿色：轮到的人必胜")
+n = 13
+cw = (W - 64) / n
+tones = ["red" if s_ % 2 == 0 else "green" for s_ in range(n)]
+sub = ["必败" if s_ % 2 == 0 else "必胜" for s_ in range(n)]
+cells(f, 32, 110, list(range(n)), cw, 46, tones, sub=sub)
+f.text(W / 2, 206, "取 1 或 3 枚都会把奇数变成偶数、偶数变成奇数。", 14, INK)
+ask(f, 228, "9 枚时先手取 1 枚（或 3 枚），留下偶数枚，对手必败。", tag="策略")
+f.save()
+
+f = Fig("05-L5-例3", W, 0, "每次取 1、2 或 4 枚：必败状态是几的倍数？", "从 0 开始逐个判断，不要直接套“m+1 的倍数”")
+n = 13
+cw = (W - 64) / n
+tones = ["red" if s_ % 3 == 0 else "green" for s_ in range(n)]
+sub = ["必败" if s_ % 3 == 0 else "必胜" for s_ in range(n)]
+cells(f, 32, 150, list(range(n)), cw, 46, tones, sub=sub)
+x6 = 32 + 6 * cw + (cw - 4) / 2
+for j in (1, 2, 4):
+    xj = 32 + (6 - j) * cw + (cw - 4) / 2
+    f.path(f"M{x6:.1f},146 Q{(x6 + xj) / 2:.1f},{116 - 6 * j} {xj:.1f},146", color=T["red"][0])
+f.label(x6 - 2.5 * cw, 96, "6 枚：取 1、2、4 后对手面对 5、4、2，都是必胜", 12, T["red"][0])
+ask(f, 236, "必败状态是 3 的倍数，不是 5 的倍数：规则变了，要从终点重新列表。", tag="结论")
+f.save()
+
+# ---- L6 ----
+f = Fig("05-L6-例1", W, 0, "两个骰子点数和是 4：有几种可能？", "横行是第一个骰子，竖列是第二个骰子，格子里是点数和")
+c, X, Y = 36, 90, 120
+for j in range(6):
+    f.text(X + j * c + c / 2, Y - 10, str(j + 1), 13, T["blue"][0], bold=True)
+    f.text(X - 14, Y + j * c + c / 2 + 5, str(j + 1), 13, T["blue"][0], bold=True)
+for i in range(6):
+    for j in range(6):
+        sm = i + j + 2
+        tone = "green" if sm == 4 else "slate"
+        box(f, X + j * c, Y + i * c, c - 3, c - 3, tone, rx=4, fill=None if sm == 4 else "#FFFFFF")
+        f.text(X + j * c + (c - 3) / 2, Y + i * c + c / 2 + 3, str(sm), 13, INK if sm == 4 else MUTED, bold=(sm == 4))
+f.card(400, 130, 360, 130, "green", ["1 和 3", "2 和 2", "3 和 1"], head="和为 4 的三种可能", size=15)
+ask(f, Y + 6 * c + 22, "一个结果对应几种原因时，要把可能全部列出来，不能只说一种。", tag="记住")
+f.save()
+
+f = Fig("05-L6-例2", W, 0, "补充一个条件，逆推变成唯一", "已知点数和是 4，再知道“第一个骰子比第二个大”")
+cw3 = (W - 64 - 32) / 3
+for i, (a, b) in enumerate([(1, 3), (2, 2), (3, 1)]):
+    ok = a > b
+    x0 = 32 + i * (cw3 + 16)
+    f.card(x0, 104, cw3, 96, "green" if ok else "red",
+           [f"第一个 {a}，第二个 {b}", "符合" if ok else "不符合：第一个不比第二个大"], head=f"{a} + {b} = 4", size=13)
+ask(f, 224, "加上条件后只剩“3 和 1”：条件越多，可能的原因越少。", tag="结论")
+f.save()
+
+f = Fig("05-L6-例3", W, 0, "灯不亮了：用证据一个个排除", "结果只有一个，可能的原因有三个")
+cw3 = (W - 64 - 32) / 3
+items = [("停电了", "red", "看别的灯：亮着", "排除"), ("开关坏了", "red", "换上好灯泡：灯亮了", "排除"),
+         ("灯泡坏了", "green", "换上好灯泡：灯亮了", "就是它")]
+for i, (cause, tone, ev, tag) in enumerate(items):
+    x0 = 32 + i * (cw3 + 16)
+    f.card(x0, 100, cw3, 56, "slate", [cause], size=16)
+    f.arrow(x0 + cw3 / 2, 162, x0 + cw3 / 2, 194, color=MUTED)
+    f.card(x0, 200, cw3, 56, "blue", [ev], size=13)
+    f.pill(x0 + cw3 / 2, 284, tag, tone, 13, anchor="middle", solid=True)
+ask(f, 312, "证据不够时只能说“可能”；每找到一个证据，就排除一个原因。", tag="记住")
+f.save()
+
 print("done")

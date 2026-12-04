@@ -314,4 +314,173 @@ f.card(xf + 4 * k + 40, 120, 170, 4 * k, "red", ["纸还是 32", "只是叠起�
 ask(f, 120 + 4 * k + 48, "面积守恒要求不重叠、不留缝；折叠让纸重叠，所以不能用。", tag="注意")
 f.save()
 
+# ---------------- L3 更多例子 ----------------
+def rect_u(f, X0, Y0, k, x, y, w, h, tone, fill=None, dash=None):
+    box(f, X0 + x * k, Y0 + y * k, w * k, h * k, tone, rx=0, fill=fill, dash=dash)
+
+
+f = Fig("04-L3-例1", W, 0, "两张纸叠在一起，盖住多大一块桌面", "6 × 4 的纸和 5 × 3 的纸，重叠部分是 2 × 2")
+X0, Y0, k = 110, 110, 30
+rect_u(f, X0, Y0, k, 0, 0, 6, 4, "blue")
+rect_u(f, X0, Y0, k, 4, 2, 5, 3, "amber")
+rect_u(f, X0, Y0, k, 4, 2, 2, 2, "red", fill="#F6D6D2")
+f.text(X0 + 2 * k, Y0 + 1.6 * k, "6 × 4 = 24", 14, T["blue"][0], bold=True)
+f.text(X0 + 7.3 * k, Y0 + 4.5 * k, "5 × 3 = 15", 14, T["amber"][0], bold=True)
+f.text(X0 + 5 * k, Y0 + 3 * k + 5, "重叠 4", 13, T["red"][0], bold=True)
+f.card(500, 110, 250, 150, "green", ["24 + 15 − 4 = 35", "重叠的 4 只算一次"], head="盖住的面积", size=14)
+f.h = Y0 + 5 * k + 30
+f.save()
+
+f = Fig("04-L3-例2", W, 0, "菜园里一条竖着的小路", "12 × 8 米的菜园，中间一条宽 1 米、从上到下贯通的小路")
+k = 18
+for i, (X0, tag, tone) in enumerate([(90, "原来的位置", "blue"), (470, "把小路推到右边", "amber")]):
+    Y0 = 120
+    f.pill(X0 + 6 * k, Y0 - 22, tag, tone, 12, anchor="middle", solid=True)
+    rect_u(f, X0, Y0, k, 0, 0, 12, 8, "green")
+    px = 5.5 if i == 0 else 11
+    rect_u(f, X0, Y0, k, px, 0, 1, 8, "slate", fill="#E5E7EB")
+    if i == 1:
+        f.text(X0 + 5.5 * k, Y0 + 4 * k + 5, "草地 11 × 8 = 88", 14, T["green"][0], bold=True)
+    else:
+        f.text(X0 + 2.75 * k, Y0 + 4 * k + 5, "草地", 13, T["green"][0], bold=True)
+        f.text(X0 + 9.25 * k, Y0 + 4 * k + 5, "草地", 13, T["green"][0], bold=True)
+    f.text(X0 + 6 * k, Y0 + 8 * k + 20, "12 米", 12, MUTED)
+ask(f, 120 + 8 * k + 40, "整体减小路：96 − 1 × 8 = 88；推到边上：(12 − 1) × 8 = 88。", tag="两种方法")
+f.save()
+
+f = Fig("04-L3-例3", W, 0, "广场上的小路和花坛", "10 × 6 米的广场：横路宽 1 米贯通；2 × 2 的花坛有一半压在路上")
+X0, Y0, k = 100, 112, 28
+rect_u(f, X0, Y0, k, 0, 0, 10, 6, "green")
+rect_u(f, X0, Y0, k, 0, 3, 10, 1, "slate", fill="#E5E7EB")
+rect_u(f, X0, Y0, k, 6, 2, 2, 2, "purple")
+rect_u(f, X0, Y0, k, 6, 3, 2, 1, "red", fill="#F6D6D2")
+f.text(X0 + 2.5 * k, Y0 + 3.5 * k + 5, "横路 10", 13, INK, bold=True)
+f.text(X0 + 7 * k, Y0 + 2.5 * k + 5, "花坛 4", 12, T["purple"][0], bold=True)
+f.text(X0 + 7 * k, Y0 + 3.5 * k + 5, "重叠 2", 12, T["red"][0], bold=True)
+f.card(480, 112, 270, 168, "green", ["10 + 4 − 2 = 12", "草地：60 − 12 = 48"], head="被占的面积", size=14)
+f.h = Y0 + 6 * k + 30
+f.save()
+
+
+# ---------------- L4 更多例子 ----------------
+f = Fig("04-L4-例1", W, 0, "1 到 50：能被 4 或 5 整除的数", "4 的倍数 12 个，5 的倍数 10 个，20 和 40 两边都有")
+yb = venn(f, 88, "4 的倍数 12", "5 的倍数 10", "10", "2", "8")
+f.card(500, 120, 250, 150, "green", ["12 + 10 − 2 = 20", "重叠是 20 的倍数：", "20、40"], head="至少一个", size=14)
+f.h = yb + 28
+f.save()
+
+f = Fig("04-L4-例2", W, 0, "一个月 30 天：游泳和打球", "每 3 天游泳一次（3、6、9…日），每 4 天打球一次（4、8、12…日）")
+X0, Y0, cw, ch = 80, 120, 64, 46
+for d in range(1, 31):
+    r, c = (d - 1) // 10, (d - 1) % 10
+    tone = "red" if d % 12 == 0 else ("blue" if d % 3 == 0 else ("amber" if d % 4 == 0 else "slate"))
+    box(f, X0 + c * cw, Y0 + r * ch, cw - 6, ch - 6, tone, rx=6, fill="#FFFFFF" if tone == "slate" else None)
+    f.text(X0 + c * cw + (cw - 6) / 2, Y0 + r * ch + (ch - 6) / 2 + 5, str(d), 14, INK, bold=(tone != "slate"))
+for i, (tone, s_) in enumerate([("blue", "只游泳"), ("amber", "只打球"), ("red", "两样都做")]):
+    f.pill(X0 + i * 120, 100, s_, tone, 12)
+ask(f, Y0 + 3 * ch + 14, "游泳 10 天，打球 7 天，两样都做 2 天（12、24 日）：10 + 7 − 2 = 15 天。", tag="算式")
+f.save()
+
+f = Fig("04-L4-例3", W, 0, "两路公交车什么时候同时发车", "7:00 同时发车；1 路每 6 分钟一班，2 路每 9 分钟一班")
+x0, x1, Y = 110, 740, 0
+kx = (x1 - x0) / 60
+ya, yb2 = 140, 200
+f.text(x0 - 16, ya + 5, "1 路", 13, T["blue"][0], "end", bold=True)
+f.text(x0 - 16, yb2 + 5, "2 路", 13, T["amber"][0], "end", bold=True)
+for t in (0, 18, 36, 54):
+    f.rect(x0 + t * kx - 9, ya - 22, 18, yb2 - ya + 44, "red", rx=6)
+line(f, x0, ya, x1, ya, LINE)
+line(f, x0, yb2, x1, yb2, LINE)
+for t in range(0, 61, 6):
+    circle(f, x0 + t * kx, ya, 6, "blue", solid=True)
+for t in range(0, 61, 9):
+    circle(f, x0 + t * kx, yb2, 6, "amber", solid=True)
+axis_x(f, x0, x1 + 10, 250, [(x0 + t * kx, f"{t}") for t in range(0, 61, 6)], size=11)
+f.text(x1 + 14, 270, "分钟", 11, MUTED, "start")
+for t, s_ in [(0, "7:00"), (18, "7:18"), (36, "7:36"), (54, "7:54")]:
+    f.text(x0 + t * kx, 104, s_, 12, T["red"][0], bold=True)
+ask(f, 290, "同时发车的分钟数是 6 和 9 的公倍数，也就是 18 的倍数：一小时内共 4 次。", tag="结论")
+f.save()
+
+
+# ---------------- L5 更多例子 ----------------
+f = Fig("04-L5-例1", W, 0, "8 层罐头一共几罐", "从上往下每层多 1 罐：再摆一堆倒过来的，拼成 8 行 9 列")
+X0, Y0, sp = 110, 112, 26
+for r in range(8):
+    for c in range(9):
+        tone = "blue" if c <= r else "amber"
+        circle(f, X0 + c * sp, Y0 + r * sp, 10, tone, solid=(tone == "blue"))
+f.text(X0 + 4 * sp, Y0 + 8 * sp + 8, "蓝色：原来的一堆　橙色：倒过来的一堆", 12, MUTED)
+f.card(470, 112, 280, 180, "green", ["两堆拼成 8 × 9 = 72", "一堆是 72 ÷ 2 = 36 罐", "核对：1 + 2 + … + 8 = 36"], head="拼接法", size=14)
+f.h = Y0 + 8 * sp + 32
+f.save()
+
+f = Fig("04-L5-例2", W, 0, "6 个人每两人握一次手", "按顺序数：A 握 5 次，B 再握 4 次（不再和 A 握）……")
+import math
+cx, cy, R = 230, 220, 100
+pts = [(cx + R * math.cos(math.pi / 2 + 2 * math.pi * i / 6), cy - R * math.sin(math.pi / 2 + 2 * math.pi * i / 6)) for i in range(6)]
+tones = ["blue", "green", "amber", "purple", "red"]
+for i in range(6):
+    for j in range(i + 1, 6):
+        line(f, *pts[i], *pts[j], T[tones[i]][0], 1.8)
+for i, (x, y) in enumerate(pts):
+    circle(f, x, y, 14, tones[i] if i < 5 else "slate", solid=True)
+    f.text(x, y + 5, "ABCDEF"[i], 13, "#FFFFFF", bold=True)
+f.card(420, 120, 330, 200, "green", ["A 5 次（蓝）、B 4 次（绿）", "C 3 次、D 2 次、E 1 次", "5 + 4 + 3 + 2 + 1 = 15", "也可以：6 × 5 ÷ 2 = 15"], head="一共几次", size=14)
+f.h = cy + R + 32
+f.save()
+
+f = Fig("04-L5-例3", W, 0, "小剧场 8 排座位，一共几个", "第 1 排 10 个，每往后一排多 2 个，第 8 排 24 个")
+X0, Y0, k, rh = 120, 104, 11, 26
+seats = [10 + 2 * i for i in range(8)]
+ptones = ["blue", "green", "amber", "purple", "purple", "amber", "green", "blue"]
+for i, n in enumerate(seats):
+    f.text(X0 - 12, Y0 + i * rh + 17, f"第 {i + 1} 排", 12, MUTED, "end")
+    box(f, X0, Y0 + i * rh, n * k, rh - 6, ptones[i], rx=3)
+    f.text(X0 + n * k + 8, Y0 + i * rh + 15, str(n), 12, INK, "start", bold=True)
+f.card(480, 104, 270, 200, "green", ["10 + 24 = 34", "12 + 22 = 34", "14 + 20 = 34", "16 + 18 = 34", "4 对 × 34 = 136 个"], head="首尾配对（同色一对）", size=14)
+f.h = Y0 + 8 * rh + 24
+f.save()
+
+
+# ---------------- L6 更多例子 ----------------
+def tree(f, root, kids, y0=100):
+    rw = 240
+    f.card(400 - rw / 2, y0, rw, 60, "slate", [root[1]], head=root[0], size=14)
+    n = len(kids)
+    cw = (W - 64 - (n - 1) * 16) / n
+    yk = y0 + 120
+    for i, (tone, head, ls) in enumerate(kids):
+        x = 32 + i * (cw + 16)
+        f.path(f"M400,{y0 + 60} L{x + cw / 2:.1f},{yk}", color=LINE, sw=1.5, arrow=False)
+        f.card(x, yk, cw, 96, tone, ls, head=head, size=14)
+    return yk + 96
+
+
+f = Fig("04-L6-例1", W, 0, "生日聚会的预算树", "12 个人参加：蛋糕 100 元，每人饮料 5 元")
+yb = tree(f, ("总预算", "100 + 60 = 160 元"),
+          [("blue", "蛋糕（固定）", ["100 元", "人多人少都一样"]), ("amber", "饮料（按人数）", ["5 × 12 = 60 元", "每多 1 人多 5 元"])])
+f.h = yb + 28
+f.save()
+
+f = Fig("04-L6-例2", W, 0, "班级出游的预算树", "40 人：租车 600 元，门票每人 20 元，保险按前两项的 5%")
+yb = tree(f, ("总预算", "600 + 800 + 70 = 1470 元"),
+          [("blue", "租车（固定）", ["600 元"]), ("amber", "门票（按人数）", ["20 × 40 = 800 元"]),
+           ("purple", "保险（按比例）", ["(600 + 800) × 5%", "= 70 元"])])
+f.h = yb + 28
+f.save()
+
+f = Fig("04-L6-例3", W, 0, "固定费用：人越多，每人分摊越少", "租车 600 元，由参加的人平均分摊")
+base, X0 = 300, 140
+for i, (n, v) in enumerate([(20, 30), (30, 20), (40, 15)]):
+    x = X0 + i * 130
+    h = v * 6
+    box(f, x, base - h, 80, h, "blue", rx=3)
+    f.text(x + 40, base - h - 10, f"每人 {v} 元", 13, INK, bold=True)
+    f.text(x + 40, base + 20, f"{n} 人", 13, MUTED)
+line(f, X0 - 20, base, X0 + 2 * 130 + 100, base, MUTED)
+f.card(560, 140, 190, 150, "green", ["600 ÷ 20 = 30", "600 ÷ 30 = 20", "600 ÷ 40 = 15"], head="总数都是 600", size=14)
+ask(f, base + 40, "固定费用不随人数变；按人数的费用才随人数变。分类时先问：它跟着什么变？", tag="分类")
+f.save()
+
 print("done")

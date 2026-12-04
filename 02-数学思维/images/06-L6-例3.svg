@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>三天的天气预报：误差要看绝对值</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">三天的天气预报：误差要看绝对值</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">灰色是预报的最高气温，蓝色是实际（纵轴从 20°C 开始）</text>
+<rect x="90.0" y="190.0" width="50.0" height="110.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="115.0" y="184.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">25</text>
+<rect x="146.0" y="212.0" width="50.0" height="88.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="171.0" y="206.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">24</text>
+<text x="143.0" y="320.0" font-size="12" fill="#6B7280" text-anchor="middle">第 1 天</text>
+<text x="143.0" y="340.0" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">误差 +1</text>
+<rect x="250.0" y="146.0" width="50.0" height="154.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="275.0" y="140.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">27</text>
+<rect x="306.0" y="124.0" width="50.0" height="176.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="331.0" y="118.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">28</text>
+<text x="303.0" y="320.0" font-size="12" fill="#6B7280" text-anchor="middle">第 2 天</text>
+<text x="303.0" y="340.0" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">误差 -1</text>
+<rect x="410.0" y="168.0" width="50.0" height="132.0" rx="3" fill="#F4F6F9" stroke="#475569" stroke-width="1.5"/>
+<text x="435.0" y="162.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">26</text>
+<rect x="466.0" y="168.0" width="50.0" height="132.0" rx="3" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="491.0" y="162.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">26</text>
+<text x="463.0" y="320.0" font-size="12" fill="#6B7280" text-anchor="middle">第 3 天</text>
+<text x="463.0" y="340.0" font-size="12" fill="#23845A" text-anchor="middle" font-weight="600">误差 0</text>
+<line x1="70.0" y1="300.0" x2="560.0" y2="300.0" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="570.0" y="110.0" width="200.0" height="80.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="670.0" y="135.5" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">直接相加</text>
+<text x="670.0" y="155.4" font-size="13" fill="#1F2937" text-anchor="middle">+1 − 1 + 0 = 0</text>
+<text x="670.0" y="174.9" font-size="13" fill="#1F2937" text-anchor="middle">看起来“没误差”</text>
+<rect x="570.0" y="202.0" width="200.0" height="80.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="670.0" y="227.5" font-size="14" fill="#C2412D" text-anchor="middle" font-weight="600">看绝对值</text>
+<text x="670.0" y="247.4" font-size="13" fill="#1F2937" text-anchor="middle">(1 + 1 + 0) ÷ 3</text>
+<text x="670.0" y="266.9" font-size="13" fill="#1F2937" text-anchor="middle">≈ 0.67°C</text>
+</svg>

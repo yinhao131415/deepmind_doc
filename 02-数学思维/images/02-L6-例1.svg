@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 324" width="800" height="324" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>爷爷每天喝茶，活到 95 岁</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="323" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">爷爷每天喝茶，活到 95 岁</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">把事实、解释和结论分开</text>
+<rect x="48.0" y="114.0" width="44.0" height="24" rx="12.0" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="70.0" y="131.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">事实</text>
+<rect x="120.0" y="96.0" width="360.0" height="60.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="300.0" y="132.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">爷爷每天喝茶；爷爷活到了 95 岁</text>
+<text x="500.0" y="132.0" font-size="13" fill="#23845A" text-anchor="start">证据：看得见、记得下</text>
+<rect x="48.0" y="186.0" width="44.0" height="24" rx="12.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="70.0" y="203.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">解释</text>
+<rect x="120.0" y="168.0" width="360.0" height="60.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="300.0" y="204.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">喝茶让爷爷长寿</text>
+<text x="500.0" y="204.0" font-size="13" fill="#B26F12" text-anchor="start">只是一种猜想：也可能常锻炼、心情好</text>
+<rect x="48.0" y="258.0" width="44.0" height="24" rx="12.0" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="70.0" y="275.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">结论</text>
+<rect x="120.0" y="240.0" width="360.0" height="60.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="300.0" y="276.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">喝茶能让所有人长寿</text>
+<text x="500.0" y="276.0" font-size="13" fill="#C2412D" text-anchor="start">只有一个人，证据远远不够</text>
+</svg>

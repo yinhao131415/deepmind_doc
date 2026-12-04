@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>环形跑道：多跑一圈就追上</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="369" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">环形跑道：多跑一圈就追上</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">跑道一圈 400 米；甲每分钟比乙多跑 250 − 200 = 50 米</text>
+<line x1="80.0" y1="100.0" x2="80.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="166.0" y1="100.0" x2="166.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="166.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="252.0" y1="100.0" x2="252.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="252.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="338.0" y1="100.0" x2="338.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="338.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">6</text>
+<line x1="424.0" y1="100.0" x2="424.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="424.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">8</text>
+<line x1="510.0" y1="100.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="510.0" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">10</text>
+<line x1="80.0" y1="310.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="314.0" font-size="11" fill="#6B7280" text-anchor="end">0</text>
+<line x1="80.0" y1="268.0" x2="510.0" y2="268.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="272.0" font-size="11" fill="#6B7280" text-anchor="end">100</text>
+<line x1="80.0" y1="226.0" x2="510.0" y2="226.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="230.0" font-size="11" fill="#6B7280" text-anchor="end">200</text>
+<line x1="80.0" y1="184.0" x2="510.0" y2="184.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="188.0" font-size="11" fill="#6B7280" text-anchor="end">300</text>
+<line x1="80.0" y1="142.0" x2="510.0" y2="142.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="146.0" font-size="11" fill="#6B7280" text-anchor="end">400</text>
+<line x1="80.0" y1="100.0" x2="510.0" y2="100.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="104.0" font-size="11" fill="#6B7280" text-anchor="end">500</text>
+<line x1="80.0" y1="310.0" x2="524.0" y2="310.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="310.0" x2="80.0" y2="86.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="524.0" y="346.0" font-size="12" fill="#6B7280" text-anchor="end">t（分）</text>
+<text x="88.0" y="94.0" font-size="12" fill="#6B7280" text-anchor="start">甲比乙多跑（米）</text>
+<line x1="80.0" y1="142.0" x2="510.0" y2="142.0" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="128.4" y="121.0" width="75.3" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="166.0" y="134.3" font-size="12" fill="#C2412D" text-anchor="middle">一圈 400 米</text>
+<polyline points="80.0,310.0 510.0,100.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="424.0" y1="310.0" x2="424.0" y2="142.0" stroke="#C2412D" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="424.0" cy="142.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<rect x="438.4" y="155.0" width="75.3" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="476.0" y="168.3" font-size="12" fill="#23845A" text-anchor="middle">t = 8：追上</text>
+<rect x="236.0" y="225.0" width="92.1" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="282.0" y="238.3" font-size="12" fill="#2F5FC4" text-anchor="middle">每分钟多 50 米</text>
+<rect x="570.0" y="104.0" width="200.0" height="80.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="670.0" y="129.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">列方程</text>
+<text x="670.0" y="149.4" font-size="13" fill="#1F2937" text-anchor="middle">250t = 200t + 400</text>
+<text x="670.0" y="168.9" font-size="13" fill="#1F2937" text-anchor="middle">t = 8</text>
+<rect x="570.0" y="196.0" width="200.0" height="80.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="221.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">检验</text>
+<text x="670.0" y="241.4" font-size="13" fill="#1F2937" text-anchor="middle">甲 2000 米，乙 1600 米</text>
+<text x="670.0" y="260.9" font-size="13" fill="#1F2937" text-anchor="middle">正好多 1 圈</text>
+</svg>

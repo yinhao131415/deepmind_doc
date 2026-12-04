@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>座位编号：8(r − 1) + c</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">座位编号：8(r − 1) + c</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每排 8 个座位，从第 1 排开始按顺序编号</text>
+<text x="84.0" y="116.0" font-size="12" fill="#6B7280" text-anchor="end">第 1 排</text>
+<rect x="96.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="114.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">1</text>
+<rect x="136.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="154.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">2</text>
+<rect x="176.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="194.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">3</text>
+<rect x="216.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="234.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">4</text>
+<rect x="256.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="274.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">5</text>
+<rect x="296.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="314.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">6</text>
+<rect x="336.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="354.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">7</text>
+<rect x="376.0" y="96.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="394.0" y="114.0" font-size="12" fill="#1F2937" text-anchor="middle">8</text>
+<text x="84.0" y="146.0" font-size="12" fill="#6B7280" text-anchor="end">第 2 排</text>
+<rect x="96.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="114.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">9</text>
+<rect x="136.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="154.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">10</text>
+<rect x="176.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="194.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">11</text>
+<rect x="216.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="234.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">12</text>
+<rect x="256.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="274.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">13</text>
+<rect x="296.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="314.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">14</text>
+<rect x="336.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="354.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">15</text>
+<rect x="376.0" y="126.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="394.0" y="144.0" font-size="12" fill="#1F2937" text-anchor="middle">16</text>
+<text x="84.0" y="176.0" font-size="12" fill="#6B7280" text-anchor="end">第 3 排</text>
+<rect x="96.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="114.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle">17</text>
+<rect x="136.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="154.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle">18</text>
+<rect x="176.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="194.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle">19</text>
+<rect x="216.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="234.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle">20</text>
+<rect x="256.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="274.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">21</text>
+<rect x="296.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="314.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle">22</text>
+<rect x="336.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="354.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle">23</text>
+<rect x="376.0" y="156.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="394.0" y="174.0" font-size="12" fill="#1F2937" text-anchor="middle">24</text>
+<text x="84.0" y="206.0" font-size="12" fill="#6B7280" text-anchor="end">第 4 排</text>
+<rect x="96.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="114.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">25</text>
+<rect x="136.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="154.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">26</text>
+<rect x="176.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="194.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">27</text>
+<rect x="216.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="234.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">28</text>
+<rect x="256.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="274.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">29</text>
+<rect x="296.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="314.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">30</text>
+<rect x="336.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="354.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">31</text>
+<rect x="376.0" y="186.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="394.0" y="204.0" font-size="12" fill="#1F2937" text-anchor="middle">32</text>
+<text x="84.0" y="236.0" font-size="12" fill="#6B7280" text-anchor="end">第 5 排</text>
+<rect x="96.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="114.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">33</text>
+<rect x="136.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="154.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">34</text>
+<rect x="176.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="194.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">35</text>
+<rect x="216.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="234.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">36</text>
+<rect x="256.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="274.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">37</text>
+<rect x="296.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="314.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">38</text>
+<rect x="336.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="354.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">39</text>
+<rect x="376.0" y="216.0" width="36.0" height="26.0" rx="4" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="394.0" y="234.0" font-size="12" fill="#1F2937" text-anchor="middle">40</text>
+<text x="84.0" y="266.0" font-size="12" fill="#6B7280" text-anchor="end">第 6 排</text>
+<rect x="96.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="114.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle">41</text>
+<rect x="136.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="154.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle">42</text>
+<rect x="176.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="194.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle">43</text>
+<rect x="216.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="234.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle">44</text>
+<rect x="256.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="274.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle" font-weight="600">45</text>
+<rect x="296.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="314.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle">46</text>
+<rect x="336.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="354.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle">47</text>
+<rect x="376.0" y="246.0" width="36.0" height="26.0" rx="4" fill="#FFFFFF" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="394.0" y="264.0" font-size="12" fill="#1F2937" text-anchor="middle">48</text>
+<path d="M420,96 h8 v146 h-8" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="434.0" y="175.0" font-size="12" fill="#2F5FC4" text-anchor="start" font-weight="600">前 5 排坐满：40 个</text>
+<rect x="566.0" y="96.0" width="202.0" height="78.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="667.0" y="129.9" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">第 3 排第 5 个</text>
+<text x="667.0" y="151.3" font-size="14" fill="#1F2937" text-anchor="middle">8 × 2 + 5 = 21</text>
+<rect x="566.0" y="186.0" width="202.0" height="78.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<text x="667.0" y="209.4" font-size="15" fill="#C2412D" text-anchor="middle" font-weight="600">45 号在哪里</text>
+<text x="667.0" y="230.8" font-size="14" fill="#1F2937" text-anchor="middle">45 = 8 × 5 + 5</text>
+<text x="667.0" y="251.8" font-size="14" fill="#1F2937" text-anchor="middle">第 6 排第 5 个</text>
+</svg>

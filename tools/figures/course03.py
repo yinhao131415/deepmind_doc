@@ -5,7 +5,7 @@
 import os
 import figlib
 from figlib import Fig, T, INK, MUTED, LINE, W
-from figlib import ask, circle, box, line, axis_x
+from figlib import ask, circle, box, line, axis_x, frame_axes
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 figlib.set_out(os.path.join(ROOT, "02-数学思维", "images"))
@@ -401,6 +401,175 @@ xe, ye = area_grid(f, 80, 124, 10, [(20, "20"), (4, "4")], [(10, "10"), (5, "5")
                    [["200", "40"], ["100", "20"]], [["blue", "green"], ["amber", "purple"]])
 f.card(400, 124, 340, 150, "green", ["200 + 40 + 100 + 20", "= 360"], head="四块加起来", size=16)
 f.h = max(ye, 274) + 32
+f.save()
+
+# ---------------- L3 更多例子 ----------------
+def bar_row(f, y, label, parts, k, x0=150, h=34):
+    """parts: [(长度, tone, 文字)]，从 x0 开始依次画。"""
+    f.text(x0 - 14, y + h / 2 + 5, label, 14, INK, "end", bold=True)
+    x = x0
+    for a, tone, s_ in parts:
+        seg(f, x, y, a * k, h, tone, s_, dash="5 4" if tone == "amber" else None)
+        x += a * k
+    return x
+
+
+f = Fig("03-L3-例1", W, 0, "父子年龄：和是 46，差是 26", "以小的量（小明）为基准，爸爸 = 小明 + 26")
+k = 12
+xe1 = bar_row(f, 104, "小明", [(10, "blue", "?")], k)
+xe2 = bar_row(f, 156, "爸爸", [(10, "blue", "?"), (26, "amber", "多 26")], k)
+f.add(f'<path d="M{xe2 + 14:.1f},104 h10 V190 h-10" fill="none" stroke="{INK}" stroke-width="1.5"/>')
+f.text(xe2 + 34, 152, "合计 46", 14, INK, "start", bold=True)
+ask(f, 222, "去掉多出的 26：46 − 26 = 20 是两个小明，小明 10 岁，爸爸 36 岁。", tag="算式")
+f.save()
+
+f = Fig("03-L3-例2", W, 0, "苹果是梨的 2 倍，一共 45 个", "梨画一段，苹果就是同样长的两段")
+k = 7
+xe1 = bar_row(f, 104, "梨", [(15, "green", "1 段")], k)
+xe2 = bar_row(f, 156, "苹果", [(15, "green", "1 段"), (15, "green", "1 段")], k)
+f.add(f'<path d="M{xe2 + 14:.1f},104 h10 V190 h-10" fill="none" stroke="{INK}" stroke-width="1.5"/>')
+f.text(xe2 + 34, 152, "合计 45", 14, INK, "start", bold=True)
+ask(f, 222, "一共 3 段 = 45，1 段 = 15：梨 15 个，苹果 30 个。检验 30 = 2 × 15。", tag="算式")
+f.save()
+
+f = Fig("03-L3-例3", W, 0, "36 厘米的绳子剪成两段", "长段是短段的 2 倍还多 3 厘米")
+k = 10
+xe1 = bar_row(f, 104, "短段", [(11, "blue", "1 段")], k)
+xe2 = bar_row(f, 156, "长段", [(11, "blue", "1 段"), (11, "blue", "1 段"), (3, "amber", "3")], k)
+f.add(f'<path d="M{xe2 + 14:.1f},104 h10 V190 h-10" fill="none" stroke="{INK}" stroke-width="1.5"/>')
+f.text(xe2 + 34, 152, "合计 36", 14, INK, "start", bold=True)
+ask(f, 222, "3 段 + 3 = 36，3 段 = 33，1 段 = 11：短段 11 厘米，长段 25 厘米。", tag="算式")
+f.save()
+
+
+# ---------------- L4 更多例子 ----------------
+def plot(f, x0, y0, w, h, xmax, ymax, xt, yt, xlab, ylab):
+    X = lambda v: x0 + v / xmax * w
+    Y = lambda v: y0 + h - v / ymax * h
+    for v in xt:
+        line(f, X(v), y0, X(v), y0 + h, "#EEF0F3", 1)
+        f.text(X(v), y0 + h + 18, f"{v:g}", 12, MUTED)
+    for v in yt:
+        line(f, x0, Y(v), x0 + w, Y(v), "#EEF0F3", 1)
+        f.text(x0 - 8, Y(v) + 4, f"{v:g}", 12, MUTED, "end")
+    frame_axes(f, x0, y0 - 14, w + 18, h + 14, xlab, ylab)
+    return X, Y
+
+
+def two_lines(name, title, sub, xmax, ymax, xt, yt, xlab, ylab, la, lb, cross, cards, note):
+    f = Fig(name, W, 0, title, sub)
+    X, Y = plot(f, 80, 110, 420, 200, xmax, ymax, xt, yt, xlab, ylab)
+    for (fn, tone, lab, lx) in (la, lb):
+        f.path(f"M{X(0):.1f},{Y(fn(0)):.1f} L{X(xmax):.1f},{Y(fn(xmax)):.1f}", color=T[tone][0], sw=2.5, arrow=False)
+        f.label(X(lx), Y(fn(lx)) - 16, lab, 12, T[tone][0])
+    if cross:
+        cx, cy, s_ = cross
+        line(f, X(cx), Y(cy), X(cx), Y(0), T["red"][0], 1.2, "5 4")
+        circle(f, X(cx), Y(cy), 6, "red", solid=True)
+        f.label(X(cx) + 52, Y(cy) + 18, s_, 12, T["red"][0])
+    for i, (tone, head, ls) in enumerate(cards):
+        f.card(560, 104 + i * 106, 210, 94, tone, ls, head=head, size=13)
+    ask(f, 350, note, tag="看图")
+    f.save()
+
+
+two_lines("03-L4-例1", "健身房：办卡还是不办卡", "办卡 100 元，每次再付 10 元；不办卡每次 30 元",
+          8, 250, [0, 2, 4, 5, 6, 8], [0, 50, 100, 150, 200, 250], "次数", "费用（元）",
+          (lambda x: 100 + 10 * x, "blue", "办卡 100 + 10x", 1.3), (lambda x: 30 * x, "amber", "不办卡 30x", 7),
+          (5, 150, "5 次：都是 150 元"),
+          [("amber", "少于 5 次", ["不办卡的线更低", "选不办卡"]), ("blue", "多于 5 次", ["办卡的线更低", "选办卡"])],
+          "100 + 10x = 30x，x = 5。交点左边橙线低，右边蓝线低。")
+
+two_lines("03-L4-例2", "复印：普通价还是会员价", "普通每张 0.5 元；会员先交 10 元，每张 0.3 元",
+          80, 40, [0, 20, 40, 50, 60, 80], [0, 10, 20, 25, 30, 40], "张数", "费用（元）",
+          (lambda x: 0.5 * x, "amber", "普通 0.5x", 70), (lambda x: 10 + 0.3 * x, "blue", "会员 10 + 0.3x", 18),
+          (50, 25, "50 张：都是 25 元"),
+          [("amber", "少于 50 张", ["普通价更省"]), ("blue", "多于 50 张", ["会员价更省"])],
+          "0.5x = 10 + 0.3x，x = 50。印得多，会员费才“赚得回来”。")
+
+two_lines("03-L4-例3", "两条线平行：没有交点", "A：20 + 3x；B：10 + 3x，每多用 1 次都多 3 元",
+          10, 50, [0, 2, 4, 6, 8, 10], [0, 10, 20, 30, 40, 50], "次数", "费用（元）",
+          (lambda x: 20 + 3 * x, "blue", "A：20 + 3x", 8), (lambda x: 10 + 3 * x, "green", "B：10 + 3x", 3),
+          None,
+          [("green", "B 一直更省", ["每个用量都", "比 A 少 10 元"]), ("slate", "为什么", ["单价相同", "两条线平行"])],
+          "20 + 3x = 10 + 3x 无解：没有临界点，不用分情况。")
+
+
+# ---------------- L5 更多例子 ----------------
+def shape(f, x0, y0, k, rects, tone, labels=None, dash=False):
+    for i, (x, y, w, h) in enumerate(rects):
+        box(f, x0 + x * k, y0 + y * k, w * k, h * k, tone if isinstance(tone, str) else tone[i], rx=0,
+            dash="5 4" if dash else None)
+        if labels and labels[i]:
+            f.text(x0 + (x + w / 2) * k, y0 + (y + h / 2) * k + 5, labels[i], 13, INK, bold=True)
+
+
+def two_ways(name, title, sub, k, whole, holes, pieces, plabs, size, left_note, right_note, result):
+    f = Fig(name, W, 0, title, sub)
+    W0, H0 = size
+    xa, xb, y0 = 90, 470, 120
+    f.pill(xa + W0 * k / 2, y0 - 22, "补成整体再减", "blue", 12, anchor="middle", solid=True)
+    f.pill(xb + W0 * k / 2, y0 - 22, "分割再相加", "amber", 12, anchor="middle", solid=True)
+    box(f, xa, y0, W0 * k, H0 * k, "blue", rx=0)
+    f.text(xa + W0 * k / 2, y0 + H0 * k - 12, whole, 13, INK, bold=True)
+    for (x, y, w, h) in holes:
+        f.rect(xa + x * k, y0 + y * k, w * k, h * k, "red", rx=0, fill="#FFFFFF", dash="5 4")
+    for (x, y, w, h), s_ in zip(holes, left_note):
+        f.text(xa + (x + w / 2) * k, y0 + (y + h / 2) * k + 5, s_, 12, T["red"][0], bold=True)
+    tones = ["amber", "green", "purple", "blue", "slate"]
+    shape(f, xb, y0, k, pieces, [tones[i % 5] for i in range(len(pieces))], plabs)
+    f.text(xa + W0 * k / 2, y0 + H0 * k + 22, f"宽 {W0}，高 {H0}", 12, MUTED)
+    f.text(xb + W0 * k / 2, y0 + H0 * k + 22, right_note, 12, MUTED)
+    ask(f, y0 + H0 * k + 44, result, tag="结果")
+    f.save()
+
+
+two_ways("03-L5-例1", "凹字形：两种算法", "9 × 6 的长方形，上边正中间挖去宽 3、深 4 的缺口", 24,
+         "9×6 = 54", [(3, 0, 3, 4)], [(0, 4, 9, 2), (0, 0, 3, 4), (6, 0, 3, 4)], ["9×2 = 18", "12", "12"],
+         (9, 6), ["缺 12"], "底下一块 + 两根柱子", "54 − 12 = 42；18 + 12 + 12 = 42：两种算法一样。")
+
+two_ways("03-L5-例2", "十字形：两种算法", "6 × 6 的正方形，四个角各去掉 2 × 2", 24,
+         "", [(0, 0, 2, 2), (4, 0, 2, 2), (0, 4, 2, 2), (4, 4, 2, 2)],
+         [(2, 0, 2, 2), (0, 2, 2, 2), (2, 2, 2, 2), (4, 2, 2, 2), (2, 4, 2, 2)], ["4", "4", "4", "4", "4"],
+         (6, 6), ["缺 4", "缺 4", "缺 4", "缺 4"], "5 个 2 × 2 的小正方形", "36 − 4 × 4 = 20；5 × 4 = 20：两种算法一样。")
+
+two_ways("03-L5-例3", "T 形：两种算法", "上面一横 10 × 2，下面一竖宽 2、高 6，在正中间", 20,
+         "", [(0, 2, 4, 6), (6, 2, 4, 6)], [(0, 0, 10, 2), (4, 2, 2, 6)], ["10×2 = 20", "12"],
+         (10, 8), ["缺 24", "缺 24"], "一横 + 一竖", "10 × 8 − 24 × 2 = 32；20 + 12 = 32：两种算法一样。")
+
+
+# ---------------- L6 更多例子 ----------------
+f = Fig("03-L6-例1", W, 0, "温差问题：选数轴", "一天最低气温 −5°C，最高气温 4°C，相差多少度？")
+y = 200
+X = numline(f, y, -6, 6)
+hcurve(f, X(-5), X(4), y - 10, 90, "green", "向右 9 格")
+nl_dot(f, X(-5), y, "blue", "最低 −5")
+nl_dot(f, X(4), y, "red", "最高 4")
+ask(f, 272, "顺序和距离的问题选数轴：温差 4 − (−5) = 9°C。", tag="为什么")
+f.save()
+
+f = Fig("03-L6-例2", W, 0, "菜地面积：选面积图", "菜地长 23 米、宽 12 米，把两条边拆成整十和零头")
+xe, ye = area_grid(f, 80, 124, 12, [(20, "20"), (3, "3")], [(10, "10"), (2, "2")],
+                   [["200", "30"], ["40", "6"]], [["blue", "green"], ["amber", "purple"]])
+f.card(420, 124, 320, 144, "green", ["200 + 30 + 40 + 6", "= 276 平方米"], head="乘积问题选面积图", size=15)
+f.h = max(ye, 220) + 32
+f.save()
+
+f = Fig("03-L6-例3", W, 0, "画图会误导：纵轴从哪里开始", "两个班平均分 86 和 88，同样的数据画出两种印象")
+for i, (lo, title, tone) in enumerate([(84, "纵轴从 84 开始", "red"), (0, "纵轴从 0 开始", "green")]):
+    x0 = 90 + i * 360
+    top, base = 120, 300
+    k_ = (base - top) / (90 - lo)
+    f.pill(x0 + 110, 100, title, tone, 12, anchor="middle", solid=True)
+    line(f, x0, base, x0 + 240, base, MUTED)
+    line(f, x0, top - 6, x0, base, MUTED)
+    for v in ([84, 86, 88, 90] if lo else [0, 30, 60, 90]):
+        f.text(x0 - 8, base - (v - lo) * k_ + 4, str(v), 11, MUTED, "end")
+    for j, (v, lab) in enumerate([(86, "一班 86"), (88, "二班 88")]):
+        hh = (v - lo) * k_
+        box(f, x0 + 40 + j * 100, base - hh, 60, hh, "blue" if j == 0 else "amber", rx=2)
+        f.text(x0 + 70 + j * 100, base + 18, lab, 12, INK)
+ask(f, 336, "左图看起来二班“高了一倍”，其实只差 2 分。纵轴不从 0 开始时要注明。", tag="检查")
 f.save()
 
 print("done")

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>苹果是梨的 2 倍，一共 45 个</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="289" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">苹果是梨的 2 倍，一共 45 个</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">梨画一段，苹果就是同样长的两段</text>
+<text x="136.0" y="126.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">梨</text>
+<rect x="150.0" y="104.0" width="105.0" height="34.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="202.5" y="126.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1 段</text>
+<text x="136.0" y="178.0" font-size="14" fill="#1F2937" text-anchor="end" font-weight="600">苹果</text>
+<rect x="150.0" y="156.0" width="105.0" height="34.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="202.5" y="178.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1 段</text>
+<rect x="255.0" y="156.0" width="105.0" height="34.0" rx="3" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="307.5" y="178.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">1 段</text>
+<path d="M374.0,104 h10 V190 h-10" fill="none" stroke="#1F2937" stroke-width="1.5"/>
+<text x="394.0" y="152.0" font-size="14" fill="#1F2937" text-anchor="start" font-weight="600">合计 45</text>
+<rect x="32.0" y="222.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="233.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="248.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">算式</text>
+<text x="98.0" y="249.0" font-size="14" fill="#1F2937" text-anchor="start">一共 3 段 = 45，1 段 = 15：梨 15 个，苹果 30 个。检验 30 = 2 × 15。</text>
+</svg>

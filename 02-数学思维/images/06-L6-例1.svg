@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>按“每年长 6 厘米”预测身高</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="369" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">按“每年长 6 厘米”预测身高</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">先写预测，再看实际：误差 = 预测值 − 实际值</text>
+<line x1="133.8" y1="100.0" x2="133.8" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="133.8" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="241.2" y1="100.0" x2="241.2" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="241.2" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="348.8" y1="100.0" x2="348.8" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="348.8" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">3</text>
+<line x1="456.2" y1="100.0" x2="456.2" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="456.2" y="328.0" font-size="11" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="80.0" y1="310.0" x2="510.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="314.0" font-size="11" fill="#6B7280" text-anchor="end">130</text>
+<line x1="80.0" y1="240.0" x2="510.0" y2="240.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="244.0" font-size="11" fill="#6B7280" text-anchor="end">140</text>
+<line x1="80.0" y1="170.0" x2="510.0" y2="170.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="174.0" font-size="11" fill="#6B7280" text-anchor="end">150</text>
+<line x1="80.0" y1="100.0" x2="510.0" y2="100.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="104.0" font-size="11" fill="#6B7280" text-anchor="end">160</text>
+<line x1="80.0" y1="310.0" x2="524.0" y2="310.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="310.0" x2="80.0" y2="86.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="524.0" y="346.0" font-size="12" fill="#6B7280" text-anchor="end">第几年</text>
+<text x="88.0" y="94.0" font-size="12" fill="#6B7280" text-anchor="start">身高（厘米）</text>
+<polyline points="133.8,240.0 241.2,198.0 348.8,156.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="348.8,156.0 456.2,114.0" fill="none" stroke="#B26F12" stroke-width="2.5" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<circle cx="133.8" cy="240.0" r="5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="241.2" cy="198.0" r="5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="348.8" cy="156.0" r="5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="456.2" cy="114.0" r="6" fill="#FFFFFF" stroke="#B26F12" stroke-width="1.5"/>
+<circle cx="456.2" cy="121.0" r="6" fill="#23845A" stroke="#23845A" stroke-width="1.5"/>
+<rect x="382.5" y="91.0" width="59.4" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="412.2" y="104.3" font-size="12" fill="#B26F12" text-anchor="middle">预测 158</text>
+<rect x="426.5" y="138.0" width="59.4" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="456.2" y="151.3" font-size="12" fill="#23845A" text-anchor="middle">实际 157</text>
+<rect x="570.0" y="104.0" width="200.0" height="80.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="670.0" y="129.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">规则</text>
+<text x="670.0" y="149.4" font-size="13" fill="#1F2937" text-anchor="middle">140、146、152</text>
+<text x="670.0" y="168.9" font-size="13" fill="#1F2937" text-anchor="middle">每年长 6 厘米</text>
+<rect x="570.0" y="196.0" width="200.0" height="80.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="670.0" y="221.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">误差</text>
+<text x="670.0" y="241.4" font-size="13" fill="#1F2937" text-anchor="middle">158 − 157 = +1</text>
+<text x="670.0" y="260.9" font-size="13" fill="#1F2937" text-anchor="middle">预测偏高 1 厘米</text>
+</svg>

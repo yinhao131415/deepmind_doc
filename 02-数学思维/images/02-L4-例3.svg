@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 334" width="800" height="334" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>“绝对值总是正数”？</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="333" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">“绝对值总是正数”？</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">绝对值是数轴上到 0 的距离</text>
+<line x1="60.0" y1="180.0" x2="740.0" y2="180.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="100.0" y1="175.0" x2="100.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="100.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">-5</text>
+<line x1="160.0" y1="175.0" x2="160.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="160.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">-4</text>
+<line x1="220.0" y1="175.0" x2="220.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="220.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">-3</text>
+<line x1="280.0" y1="175.0" x2="280.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="280.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">-2</text>
+<line x1="340.0" y1="175.0" x2="340.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="340.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">-1</text>
+<line x1="400.0" y1="175.0" x2="400.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="400.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="460.0" y1="175.0" x2="460.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="460.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="520.0" y1="175.0" x2="520.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="520.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="580.0" y1="175.0" x2="580.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="580.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">3</text>
+<line x1="640.0" y1="175.0" x2="640.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="640.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="700.0" y1="175.0" x2="700.0" y2="185.0" stroke="#6B7280" stroke-width="1.5"/>
+<text x="700.0" y="200.0" font-size="12" fill="#6B7280" text-anchor="middle">5</text>
+<circle cx="220.0" cy="180.0" r="9" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<path d="M400,210 V218 H220 V210" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="580.0" cy="180.0" r="9" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
+<path d="M400,210 V218 H580 V210" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="310.0" y="238.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">|−3| = 3</text>
+<text x="490.0" y="238.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">|3| = 3</text>
+<circle cx="400.0" cy="180.0" r="11" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/>
+<rect x="334.5" y="137.5" width="131.0" height="21.0" rx="4" fill="#FFFFFF"/>
+<text x="400.0" y="153.0" font-size="14" fill="#C2412D" text-anchor="middle">|0| = 0，不是正数</text>
+<rect x="32.0" y="266.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="277.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="292.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">改正</text>
+<text x="98.0" y="293.0" font-size="14" fill="#1F2937" text-anchor="start">试特别的数 0 就找到反例。改正：不等于 0 的数，绝对值是正数。</text>
+</svg>

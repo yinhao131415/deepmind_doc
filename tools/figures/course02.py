@@ -6,7 +6,7 @@ import math
 import os
 import figlib
 from figlib import Fig, T, INK, MUTED, LINE, W
-from figlib import ask, circle, box, line, chain
+from figlib import ask, circle, box, line, chain, axis_x
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 figlib.set_out(os.path.join(ROOT, "02-数学思维", "images"))
@@ -347,6 +347,194 @@ for c_ in range(10):
         f.text(x + (w_ - 3) / 2, Y + r * rh + 24, row[c_], 14, col, bold=(c_ == 0 or r != 1 or last))
 f.text(X + cw0 + 8.5 * cw - 1.5, Y + 3 * rh + 22, "1681 = 41 × 41", 13, T["red"][0], bold=True)
 ask(f, Y + 3 * rh + 44, "前 40 个例子都对，结论还是错的：要说“所有”，必须证明。", tag="注意")
+f.save()
+
+# ================= 例子配图：L3 =================
+f = Fig("02-L3-例1", W, 0, "剪刀张开 35°：另外三个角", "两片刀刃看成两条相交的直线")
+cx, cy = 230, 200
+lines_through(f, cx, cy, [-17.5, 17.5], L=170)
+angle_label(f, cx, cy, -17.5, 17.5, "35°", "blue", r=100, arc=60)
+angle_label(f, cx, cy, 17.5, 162.5, "145°", "green", r=60, arc=30)
+angle_label(f, cx, cy, 162.5, 197.5, "35°", "blue", r=100, arc=60)
+angle_label(f, cx, cy, 197.5, 342.5, "145°", "green", r=60, arc=30)
+f.card(470, 100, 298, 84, "blue", ["相对的角：35°", "（对顶角相等）"], head="第 1 步", size=14)
+f.card(470, 196, 298, 84, "green", ["相邻的角：180° − 35° = 145°", "（邻补角互补）"], head="第 2 步", size=14)
+f.h = 310
+f.save()
+
+f = Fig("02-L3-例2", W, 0, "加一条角平分线：两步推理", "直线 AB、CD 交于 O，∠AOC = 40°，OE 平分 ∠BOC")
+cx, cy = 250, 236
+for d, nm in [(0, "B"), (180, "A"), (140, "C"), (320, "D")]:
+    x2, y2 = pt(cx, cy, 160, d)
+    line(f, cx, cy, x2, y2, INK, 2)
+    lx, ly = pt(cx, cy, 178, d)
+    f.text(lx, ly + 5, nm, 15, INK, bold=True)
+xe, ye = pt(cx, cy, 130, 70)
+line(f, cx, cy, xe, ye, T["purple"][0], 2, "6 4")
+lx, ly = pt(cx, cy, 146, 70)
+f.text(lx, ly + 5, "E", 15, T["purple"][0], bold=True)
+circle(f, cx, cy, 3.5, "slate", solid=True)
+f.text(cx + 4, cy + 22, "O", 14, INK, "start", bold=True)
+angle_label(f, cx, cy, 140, 180, "40°", "blue", r=86, arc=48)
+angle_label(f, cx, cy, 0, 70, "70°", "purple", r=62, arc=30)
+angle_label(f, cx, cy, 70, 140, "70°", "purple", r=62, arc=30)
+f.card(470, 126, 298, 84, "green", ["∠BOC = 180° − 40° = 140°", "（邻补角互补）"], head="第 1 步", size=14)
+f.card(470, 222, 298, 84, "purple", ["∠COE = 140° ÷ 2 = 70°", "（角平分线的定义）"], head="第 2 步", size=14)
+f.h = 372
+f.save()
+
+f = Fig("02-L3-例3", W, 0, "三个角的和是 250°", "四个角合起来是一个周角 360°")
+cx, cy = 210, 200
+lines_through(f, cx, cy, [-55, 55], L=112)
+angle_label(f, cx, cy, -55, 55, "110°", "red", r=80, arc=40)
+angle_label(f, cx, cy, 55, 125, "70°", "blue", r=80, arc=40)
+angle_label(f, cx, cy, 125, 235, "110°", "green", r=80, arc=40)
+angle_label(f, cx, cy, 235, 305, "70°", "blue", r=80, arc=40)
+f.card(420, 92, 348, 64, "red", ["360° − 250° = 110°（周角）"], head="剩下的那个角", size=13)
+f.card(420, 166, 348, 64, "green", ["它的对顶角也是 110°"], head="对顶角相等", size=13)
+f.card(420, 240, 348, 64, "blue", ["另外两个角：180° − 110° = 70°"], head="邻补角互补", size=13)
+f.h = 330
+f.save()
+
+# ================= 例子配图：L4 =================
+f = Fig("02-L4-例1", W, 0, "“和一定比每个加数大”？", "反例：5 + (−2) = 3")
+X0, U, Y = 80, 64, 190
+axis_x(f, 40, W - 40, Y, [(X0 + (k + 1) * U, str(k)) for k in range(-1, 10)])
+x5 = X0 + 6 * U
+x3 = X0 + 4 * U
+circle(f, x5, Y, 9, "blue", solid=True)
+circle(f, x3, Y, 9, "red", solid=True)
+f.path(f"M{x5},{Y - 14} Q{(x5 + x3) / 2},{Y - 70} {x3 + 10},{Y - 16}", color=T["red"][0])
+f.label((x5 + x3) / 2, Y - 50, "加上 −2，向左走 2 格", 13, T["red"][0])
+f.text(x5, Y + 44, "加数 5", 13, T["blue"][0], bold=True)
+f.text(x3, Y + 44, "和 3", 13, T["red"][0], bold=True)
+ask(f, 258, "和 3 比加数 5 还小。改正：两个正数相加，和比每个加数都大。", tag="改正")
+f.save()
+
+f = Fig("02-L4-例2", W, 0, "“所有奇数都是质数”？", "1 到 15：蓝色是奇数，绿圈是质数")
+primes = {2, 3, 5, 7, 11, 13}
+cw = (W - 64) / 15
+for k in range(1, 16):
+    x = 32 + (k - 1) * cw + cw / 2
+    odd = k % 2 == 1
+    if odd:
+        bad = k not in primes
+        circle(f, x, 150, 18, "red" if bad else "blue", solid=True)
+        f.text(x, 155, str(k), 14, "#FFFFFF", bold=True)
+    else:
+        circle(f, x, 150, 18, "slate", fill="#FFFFFF")
+        f.text(x, 155, str(k), 14, MUTED)
+    if k in primes:
+        circle(f, x, 150, 24, "green", fill="none", sw=2.5)
+for k in (1, 9, 15):
+    x = 32 + (k - 1) * cw + cw / 2
+    f.text(x, 196, "反例", 12, T["red"][0], bold=True)
+f.text(32 + 8 * cw + cw / 2, 220, "1 不是质数；9 = 3 × 3，15 = 3 × 5", 13, T["red"][0], bold=True)
+ask(f, 240, "反过来才对：大于 2 的质数都是奇数。", tag="改正")
+f.save()
+
+f = Fig("02-L4-例3", W, 0, "“绝对值总是正数”？", "绝对值是数轴上到 0 的距离")
+X0, U, Y = 400, 60, 180
+axis_x(f, 60, W - 60, Y, [(X0 + k * U, str(k)) for k in range(-5, 6)])
+for v, tone in [(-3, "blue"), (3, "blue")]:
+    x = X0 + v * U
+    circle(f, x, Y, 9, tone, solid=True)
+    f.add(f'<path d="M{X0},{Y + 30} V{Y + 38} H{x} V{Y + 30}" fill="none" stroke="{T[tone][0]}" stroke-width="1.5"/>')
+f.text(X0 - 1.5 * U, Y + 58, "|−3| = 3", 14, T["blue"][0], bold=True)
+f.text(X0 + 1.5 * U, Y + 58, "|3| = 3", 14, T["blue"][0], bold=True)
+circle(f, X0, Y, 11, "red", solid=True)
+f.label(X0, Y - 32, "|0| = 0，不是正数", 14, T["red"][0])
+ask(f, 266, "试特别的数 0 就找到反例。改正：不等于 0 的数，绝对值是正数。", tag="改正")
+f.save()
+
+# ================= 例子配图：L5 =================
+f = Fig("02-L5-例1", W, 0, "两个连续整数的积是偶数：分两类", "整数只有偶数、奇数两类，逐类检查")
+f.card(300, 92, 200, 52, "slate", ["n × (n + 1)"], size=16)
+f.arrow(360, 146, 190, 182)
+f.arrow(440, 146, 610, 182)
+f.card(40, 186, 330, 110, "blue", ["偶数乘任何整数还是偶数", "例：12 × 13 = 156"], head="n 是偶数", size=14)
+f.card(430, 186, 330, 110, "green", ["n + 1 是偶数，积还是偶数", "例：7 × 8 = 56"], head="n 是奇数", size=14)
+ask(f, 314, "两类都检查完，没有第三类：所以积一定是偶数。", tag="结论")
+f.save()
+
+f = Fig("02-L5-例2", W, 0, "三个连续整数里一定有 3 的倍数", "按第一个数 n 除以 3 的余数分成三类；绿色是 3 的倍数")
+rows3 = [("余 0", "blue", [6, 7, 8], 6, "n 本身是 3 的倍数"), ("余 1", "amber", [7, 8, 9], 9, "n + 2 是 3 的倍数"),
+         ("余 2", "purple", [11, 12, 13], 12, "n + 1 是 3 的倍数")]
+for r, (tag, tone, nums, good, txt) in enumerate(rows3):
+    y = 100 + r * 64
+    f.pill(40, y + 24, "n " + tag, tone, 14, solid=True)
+    for k, v in enumerate(nums):
+        x = 150 + k * 70
+        t = "green" if v == good else "slate"
+        f.rect(x, y, 60, 48, t, rx=8, fill=None if t == "green" else "#FFFFFF")
+        f.text(x + 30, y + 30, str(v), 17, T["green"][0] if t == "green" else INK, bold=(t == "green"))
+    f.arrow(370, y + 24, 420, y + 24)
+    f.text(436, y + 29, txt, 15, T[tone][0], "start", bold=True)
+ask(f, 300, "每个整数除以 3 只能余 0、1、2，三类都有 3 的倍数，没有漏掉的情况。", tag="结论")
+f.save()
+
+f = Fig("02-L5-例3", W, 0, "5 个苹果放进 4 个抽屉", "反证：假设每个抽屉最多放 1 个")
+dw = 120
+for k in range(4):
+    x = 60 + k * (dw + 20)
+    f.rect(x, 120, dw, 90, "amber", rx=8)
+    f.rect(x + dw / 2 - 16, 196, 32, 6, "amber", rx=3, fill=T["amber"][0])
+    circle(f, x + dw / 2, 160, 16, "red", solid=True)
+    f.text(x + dw / 2, 108, f"抽屉 {k + 1}", 12, MUTED)
+circle(f, 650, 160, 16, "red", solid=True)
+f.text(650, 200, "第 5 个放哪？", 13, T["red"][0], bold=True)
+f.card(32, 232, W - 64, 60, "red", ["最多只能放 4 个，和“有 5 个苹果”矛盾，所以至少有一个抽屉放了 2 个或更多。"], size=14)
+f.h = 316
+f.save()
+
+# ================= 例子配图：L6 =================
+f = Fig("02-L6-例1", W, 0, "爷爷每天喝茶，活到 95 岁", "把事实、解释和结论分开")
+rows = [("事实", "green", "爷爷每天喝茶；爷爷活到了 95 岁", "证据：看得见、记得下"),
+        ("解释", "amber", "喝茶让爷爷长寿", "只是一种猜想：也可能常锻炼、心情好"),
+        ("结论", "red", "喝茶能让所有人长寿", "只有一个人，证据远远不够")]
+for k, (tag, tone, a, b) in enumerate(rows):
+    y = 96 + k * 72
+    f.pill(48, y + 30, tag, tone, 14, solid=True)
+    f.rect(120, y, 360, 60, tone)
+    f.text(300, y + 36, a, 14, INK, bold=True, maxw=340)
+    f.text(500, y + 36, b, 13, T[tone][0], "start", maxw=W - 32 - 500)
+f.h = 96 + 3 * 72 + 12
+f.save()
+
+f = Fig("02-L6-例2", W, 0, "鞋码越大，认识的字越多？", "全校调查：两件事一起变化，原因在第三件事")
+f.card(300, 96, 200, 56, "purple", ["年级（年龄）"], size=16)
+f.card(80, 230, 220, 56, "blue", ["鞋码更大"], size=16)
+f.card(500, 230, 220, 56, "green", ["认识的字更多"], size=16)
+f.arrow(340, 156, 220, 226, color=T["purple"][0])
+f.arrow(460, 156, 580, 226, color=T["purple"][0])
+f.label(250, 186, "长大了", 13, T["purple"][0])
+f.label(550, 186, "学得多了", 13, T["purple"][0])
+line(f, 306, 258, 494, 258, T["red"][0], 2, "6 4")
+f.text(400, 250, "✗", 22, T["red"][0], bold=True)
+f.text(400, 284, "不是鞋码让人识字", 13, T["red"][0], bold=True)
+ask(f, 306, "只比较同一个年级的同学，这个关系就不明显了。", tag="检验")
+f.save()
+
+f = Fig("02-L6-例3", W, 0, "光照会不会影响豆芽生长：公平对比", "只改变一个条件，其他条件都一样")
+heads = ["", "甲盆", "乙盆"]
+rowsd = [("土", "同一种土", "同一种土", "slate"), ("水", "每天 50 毫升", "每天 50 毫升", "slate"),
+         ("温度", "室内 22°C", "室内 22°C", "slate"), ("光照", "放在窗边", "放在暗处", "red")]
+cw0, cw, rh, X, Y = 120, 200, 40, 60, 96
+for c, hd in enumerate(heads):
+    if hd:
+        f.rect(X + cw0 + (c - 1) * cw, Y, cw - 4, rh - 4, "blue", rx=4)
+        f.text(X + cw0 + (c - 1) * cw + (cw - 4) / 2, Y + 24, hd, 14, T["blue"][0], bold=True)
+for r, (a, b, c_, tone) in enumerate(rowsd):
+    y = Y + (r + 1) * rh
+    f.rect(X, y, cw0 - 4, rh - 4, "slate", rx=4)
+    f.text(X + (cw0 - 4) / 2, y + 24, a, 14, INK, bold=True)
+    for k, v in enumerate([b, c_]):
+        f.rect(X + cw0 + k * cw, y, cw - 4, rh - 4, tone, rx=4, fill=None if tone == "red" else "#FFFFFF")
+        f.text(X + cw0 + k * cw + (cw - 4) / 2, y + 24, v, 14, T["red"][0] if tone == "red" else INK, bold=(tone == "red"))
+f.add(f'<path d="M{X + cw0 + 2 * cw + 4},{Y + rh + 2} h8 v{3 * rh - 8} h-8" fill="none" stroke="{MUTED}" stroke-width="1.5"/>')
+f.text(X + cw0 + 2 * cw + 18, Y + 2.5 * rh + 4, "三个条件一样", 13, MUTED, "start")
+f.text(X + cw0 + 2 * cw + 10, Y + 4 * rh + 24, "← 只差这一个", 13, T["red"][0], "start", bold=True)
+ask(f, Y + 5 * rh + 14, "一周后两盆不一样，差别才能归到光照上。", tag="为什么")
 f.save()
 
 print("done")

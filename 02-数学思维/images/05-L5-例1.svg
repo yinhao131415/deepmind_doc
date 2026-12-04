@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 316" width="800" height="316" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>抢报 20：从终点往回找关键数</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="315" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">抢报 20：从终点往回找关键数</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每次报 1 个或 2 个连续的数；绿色是要抢到的数</text>
+<rect x="32.0" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="48.4" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="68.8" y="150.0" width="32.8" height="44.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="85.2" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="105.6" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="122.0" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="142.4" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="158.8" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="179.2" y="150.0" width="32.8" height="44.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="195.6" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">5</text>
+<rect x="216.0" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="232.4" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">6</text>
+<rect x="252.8" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="269.2" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">7</text>
+<rect x="289.6" y="150.0" width="32.8" height="44.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="306.0" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">8</text>
+<rect x="326.4" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="342.8" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">9</text>
+<rect x="363.2" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="379.6" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">10</text>
+<rect x="400.0" y="150.0" width="32.8" height="44.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="416.4" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">11</text>
+<rect x="436.8" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="453.2" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">12</text>
+<rect x="473.6" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="490.0" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">13</text>
+<rect x="510.4" y="150.0" width="32.8" height="44.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="526.8" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">14</text>
+<rect x="547.2" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="563.6" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">15</text>
+<rect x="584.0" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="600.4" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">16</text>
+<rect x="620.8" y="150.0" width="32.8" height="44.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="637.2" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">17</text>
+<rect x="657.6" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="674.0" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">18</text>
+<rect x="694.4" y="150.0" width="32.8" height="44.0" rx="6" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="710.8" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">19</text>
+<rect x="731.2" y="150.0" width="32.8" height="44.0" rx="6" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="747.6" y="177.0" font-size="14" fill="#1F2937" text-anchor="middle" font-weight="600">20</text>
+<path d="M85.2,146 Q140.4,110 195.6,146" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="128.8" y="103.8" width="23.2" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="140.4" y="116.0" font-size="11" fill="#23845A" text-anchor="middle">+3</text>
+<path d="M195.6,146 Q250.8,110 306.0,146" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="239.2" y="103.8" width="23.2" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="250.8" y="116.0" font-size="11" fill="#23845A" text-anchor="middle">+3</text>
+<path d="M306.0,146 Q361.2,110 416.4,146" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="349.6" y="103.8" width="23.2" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="361.2" y="116.0" font-size="11" fill="#23845A" text-anchor="middle">+3</text>
+<path d="M416.4,146 Q471.6,110 526.8,146" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="460.0" y="103.8" width="23.2" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="471.6" y="116.0" font-size="11" fill="#23845A" text-anchor="middle">+3</text>
+<path d="M526.8,146 Q582.0,110 637.2,146" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="570.4" y="103.8" width="23.2" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="582.0" y="116.0" font-size="11" fill="#23845A" text-anchor="middle">+3</text>
+<path d="M637.2,146 Q692.4,110 747.6,146" fill="none" stroke="#23845A" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="680.8" y="103.8" width="23.2" height="16.5" rx="4" fill="#FFFFFF"/>
+<text x="692.4" y="116.0" font-size="11" fill="#23845A" text-anchor="middle">+3</text>
+<text x="400.0" y="226.0" font-size="14" fill="#1F2937" text-anchor="middle">报到 17 的人，对手报 18 或 18、19，他都能接着报到 20。</text>
+<rect x="32.0" y="248.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="259.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="274.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">策略</text>
+<text x="98.0" y="275.0" font-size="14" fill="#1F2937" text-anchor="start">先报“1、2”；对手报 1 个你报 2 个，对手报 2 个你报 1 个。</text>
+</svg>

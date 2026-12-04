@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 356" width="800" height="356" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>同一次春游，两个目标</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="355" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">同一次春游，两个目标</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">全班 45 人；目标不同，保留的信息不同</text>
+<rect x="333.2" y="91.5" width="133.6" height="25" rx="12.5" fill="#475569" stroke="#475569" stroke-width="1"/>
+<text x="400.0" y="109.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="600">全班 45 人去春游</text>
+<line x1="400.0" y1="120.0" x2="212.0" y2="140.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="141.0" y="146.0" width="142.0" height="24" rx="12.0" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="212.0" y="163.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">目标一：租几辆车？</text>
+<rect x="32.0" y="180.0" width="174.0" height="90.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="119.0" y="210.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">保留</text>
+<text x="119.0" y="230.4" font-size="13" fill="#1F2937" text-anchor="middle">人数 45</text>
+<text x="119.0" y="249.9" font-size="13" fill="#1F2937" text-anchor="middle">每辆车 20 座</text>
+<rect x="218.0" y="180.0" width="174.0" height="90.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="305.0" y="210.5" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">计算</text>
+<text x="305.0" y="230.4" font-size="13" fill="#1F2937" text-anchor="middle">45 ÷ 20 = 2.25</text>
+<text x="305.0" y="249.9" font-size="13" fill="#1F2937" text-anchor="middle">要租 3 辆</text>
+<line x1="400.0" y1="120.0" x2="588.0" y2="140.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="510.0" y="146.0" width="156.0" height="24" rx="12.0" fill="#6B4FBF" stroke="#6B4FBF" stroke-width="1"/>
+<text x="588.0" y="163.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">目标二：买多少瓶水？</text>
+<rect x="408.0" y="180.0" width="174.0" height="90.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="495.0" y="210.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">保留</text>
+<text x="495.0" y="230.4" font-size="13" fill="#1F2937" text-anchor="middle">人数 45</text>
+<text x="495.0" y="249.9" font-size="13" fill="#1F2937" text-anchor="middle">每人 2 瓶</text>
+<rect x="594.0" y="180.0" width="174.0" height="90.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="681.0" y="210.5" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">计算</text>
+<text x="681.0" y="230.4" font-size="13" fill="#1F2937" text-anchor="middle">45 × 2 = 90</text>
+<text x="681.0" y="249.9" font-size="13" fill="#1F2937" text-anchor="middle">买 90 瓶</text>
+<rect x="32.0" y="288.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="299.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="314.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">忽略</text>
+<text x="98.0" y="315.0" font-size="14" fill="#1F2937" text-anchor="start">身高、衣服颜色：两个目标都用不上，可以忽略。</text>
+</svg>

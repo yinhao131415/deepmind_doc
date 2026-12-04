@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>5 个人两两握手：两种数法</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="329" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">5 个人两两握手：两种数法</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每条线代表一次握手</text>
+<line x1="170.0" y1="110.0" x2="74.9" y2="179.1" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="170.0" y1="110.0" x2="111.2" y2="290.9" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="170.0" y1="110.0" x2="228.8" y2="290.9" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="170.0" y1="110.0" x2="265.1" y2="179.1" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="74.9" y1="179.1" x2="111.2" y2="290.9" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="74.9" y1="179.1" x2="228.8" y2="290.9" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="74.9" y1="179.1" x2="265.1" y2="179.1" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="111.2" y1="290.9" x2="228.8" y2="290.9" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="111.2" y1="290.9" x2="265.1" y2="179.1" stroke="#2F5FC4" stroke-width="1.5"/>
+<line x1="228.8" y1="290.9" x2="265.1" y2="179.1" stroke="#2F5FC4" stroke-width="1.5"/>
+<circle cx="170.0" cy="110.0" r="15" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="170.0" y="115.0" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">A</text>
+<circle cx="74.9" cy="179.1" r="15" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="74.9" y="184.1" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">B</text>
+<circle cx="111.2" cy="290.9" r="15" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="111.2" y="295.9" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">C</text>
+<circle cx="228.8" cy="290.9" r="15" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="228.8" y="295.9" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">D</text>
+<circle cx="265.1" cy="179.1" r="15" fill="#B26F12" stroke="#B26F12" stroke-width="1.5"/>
+<text x="265.1" y="184.1" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">E</text>
+<rect x="330.0" y="100.0" width="438.0" height="96.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="549.0" y="132.4" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">数法一：按人数</text>
+<text x="549.0" y="153.8" font-size="14" fill="#1F2937" text-anchor="middle">每人和另外 4 人握手：5 × 4 = 20</text>
+<text x="549.0" y="174.8" font-size="14" fill="#1F2937" text-anchor="middle">每次握手被两个人各数一次：20 ÷ 2 = 10</text>
+<rect x="330.0" y="210.0" width="438.0" height="96.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="549.0" y="242.4" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">数法二：一个个往后数</text>
+<text x="549.0" y="263.8" font-size="14" fill="#1F2937" text-anchor="middle">A 握 4 次，B 再握 3 次，C 再握 2 次，D 再握 1 次</text>
+<text x="549.0" y="284.8" font-size="14" fill="#1F2937" text-anchor="middle">4 + 3 + 2 + 1 = 10</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 418" width="800" height="418" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两条线平行：没有交点</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="417" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">两条线平行：没有交点</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">A：20 + 3x；B：10 + 3x，每多用 1 次都多 3 元</text>
+<line x1="80.0" y1="110.0" x2="80.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="80.0" y="328.0" font-size="12" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="164.0" y1="110.0" x2="164.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="164.0" y="328.0" font-size="12" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="248.0" y1="110.0" x2="248.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="248.0" y="328.0" font-size="12" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="332.0" y1="110.0" x2="332.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="332.0" y="328.0" font-size="12" fill="#6B7280" text-anchor="middle">6</text>
+<line x1="416.0" y1="110.0" x2="416.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="416.0" y="328.0" font-size="12" fill="#6B7280" text-anchor="middle">8</text>
+<line x1="500.0" y1="110.0" x2="500.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="500.0" y="328.0" font-size="12" fill="#6B7280" text-anchor="middle">10</text>
+<line x1="80.0" y1="310.0" x2="500.0" y2="310.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="314.0" font-size="12" fill="#6B7280" text-anchor="end">0</text>
+<line x1="80.0" y1="270.0" x2="500.0" y2="270.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="274.0" font-size="12" fill="#6B7280" text-anchor="end">10</text>
+<line x1="80.0" y1="230.0" x2="500.0" y2="230.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="234.0" font-size="12" fill="#6B7280" text-anchor="end">20</text>
+<line x1="80.0" y1="190.0" x2="500.0" y2="190.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="194.0" font-size="12" fill="#6B7280" text-anchor="end">30</text>
+<line x1="80.0" y1="150.0" x2="500.0" y2="150.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="154.0" font-size="12" fill="#6B7280" text-anchor="end">40</text>
+<line x1="80.0" y1="110.0" x2="500.0" y2="110.0" stroke="#EEF0F3" stroke-width="1"/>
+<text x="72.0" y="114.0" font-size="12" fill="#6B7280" text-anchor="end">50</text>
+<line x1="80.0" y1="310.0" x2="518.0" y2="310.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="80.0" y1="310.0" x2="80.0" y2="96.0" stroke="#6B7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="518.0" y="300.0" font-size="12" fill="#6B7280" text-anchor="end">次数</text>
+<text x="88.0" y="100.0" font-size="12" fill="#6B7280" text-anchor="start">费用（元）</text>
+<path d="M80.0,230.0 L500.0,110.0" fill="none" stroke="#2F5FC4" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="379.6" y="109.0" width="72.9" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="416.0" y="122.3" font-size="12" fill="#2F5FC4" text-anchor="middle">A：20 + 3x</text>
+<path d="M80.0,270.0 L500.0,150.0" fill="none" stroke="#23845A" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="169.6" y="209.0" width="72.9" height="18.0" rx="4" fill="#FFFFFF"/>
+<text x="206.0" y="222.3" font-size="12" fill="#23845A" text-anchor="middle">B：10 + 3x</text>
+<rect x="560.0" y="104.0" width="210.0" height="94.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="665.0" y="136.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">B 一直更省</text>
+<text x="665.0" y="156.4" font-size="13" fill="#1F2937" text-anchor="middle">每个用量都</text>
+<text x="665.0" y="175.9" font-size="13" fill="#1F2937" text-anchor="middle">比 A 少 10 元</text>
+<rect x="560.0" y="210.0" width="210.0" height="94.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="665.0" y="242.5" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">为什么</text>
+<text x="665.0" y="262.4" font-size="13" fill="#1F2937" text-anchor="middle">单价相同</text>
+<text x="665.0" y="281.9" font-size="13" fill="#1F2937" text-anchor="middle">两条线平行</text>
+<rect x="32.0" y="350.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="361.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="376.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">看图</text>
+<text x="98.0" y="377.0" font-size="14" fill="#1F2937" text-anchor="start">20 + 3x = 10 + 3x 无解：没有临界点，不用分情况。</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>剪刀张开 35°：另外三个角</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="309" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">剪刀张开 35°：另外三个角</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">两片刀刃看成两条相交的直线</text>
+<line x1="392.1" y1="251.1" x2="67.9" y2="148.9" stroke="#1F2937" stroke-width="2"/>
+<line x1="392.1" y1="148.9" x2="67.9" y2="251.1" stroke="#1F2937" stroke-width="2"/>
+<circle cx="230.0" cy="200.0" r="3.5" fill="#475569" stroke="#475569" stroke-width="1.5"/>
+<path d="M287.2,218.0 A60,60 0 0,0 287.2,182.0" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="330.0" y="205.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">35°</text>
+<path d="M258.6,191.0 A30,30 0 0,0 201.4,191.0" fill="none" stroke="#23845A" stroke-width="1.5"/>
+<text x="230.0" y="145.0" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">145°</text>
+<path d="M172.8,182.0 A60,60 0 0,0 172.8,218.0" fill="none" stroke="#2F5FC4" stroke-width="1.5"/>
+<text x="130.0" y="205.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">35°</text>
+<path d="M201.4,209.0 A30,30 0 0,0 258.6,209.0" fill="none" stroke="#23845A" stroke-width="1.5"/>
+<text x="230.0" y="265.0" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">145°</text>
+<rect x="470.0" y="100.0" width="298.0" height="84.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="619.0" y="126.4" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">第 1 步</text>
+<text x="619.0" y="147.8" font-size="14" fill="#1F2937" text-anchor="middle">相对的角：35°</text>
+<text x="619.0" y="168.8" font-size="14" fill="#1F2937" text-anchor="middle">（对顶角相等）</text>
+<rect x="470.0" y="196.0" width="298.0" height="84.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="619.0" y="222.4" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">第 2 步</text>
+<text x="619.0" y="243.8" font-size="14" fill="#1F2937" text-anchor="middle">相邻的角：180° − 35° = 145°</text>
+<text x="619.0" y="264.8" font-size="14" fill="#1F2937" text-anchor="middle">（邻补角互补）</text>
+</svg>

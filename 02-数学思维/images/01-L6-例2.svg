@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" width="800" height="336" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>铺地砖：走完抽象的五步</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="335" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">铺地砖：走完抽象的五步</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">房间长 4 米、宽 3 米，地砖边长 0.5 米</text>
+<rect x="48.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="72.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="96.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="120.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="144.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="168.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="192.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="216.0" y="104.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="48.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="72.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="96.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="120.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="144.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="168.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="192.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="216.0" y="128.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="48.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="72.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="96.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="120.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="144.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="168.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="192.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="216.0" y="152.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="48.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="72.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="96.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="120.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="144.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="168.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="192.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="216.0" y="176.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="48.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="72.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="96.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="120.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="144.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="168.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="192.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="216.0" y="200.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="48.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="72.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="96.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="120.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="144.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="168.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="192.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<rect x="216.0" y="224.0" width="22.0" height="22.0" rx="2" fill="#F0D9AE" stroke="#B26F12" stroke-width="1.5"/>
+<text x="144.0" y="270.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">4 米：8 块</text>
+<text x="38.0" y="181.0" font-size="13" fill="#1F2937" text-anchor="end" font-weight="600">3 米</text>
+<text x="38.0" y="198.0" font-size="13" fill="#1F2937" text-anchor="end" font-weight="600">6 块</text>
+<circle cx="282" cy="112" r="12" fill="#2F5FC4"/>
+<text x="282.0" y="116.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">1</text>
+<text x="302.0" y="117.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">确定目标</text>
+<text x="380.0" y="117.0" font-size="14" fill="#1F2937" text-anchor="start">买多少块地砖</text>
+<circle cx="282" cy="156" r="12" fill="#2F5FC4"/>
+<text x="282.0" y="160.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">2</text>
+<text x="302.0" y="161.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">选取变量</text>
+<text x="380.0" y="161.0" font-size="14" fill="#1F2937" text-anchor="start">长 4、宽 3、砖边 0.5</text>
+<circle cx="282" cy="200" r="12" fill="#2F5FC4"/>
+<text x="282.0" y="204.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<text x="302.0" y="205.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">建立关系</text>
+<text x="380.0" y="205.0" font-size="14" fill="#1F2937" text-anchor="start">8 × 6 = 48 块</text>
+<circle cx="282" cy="244" r="12" fill="#2F5FC4"/>
+<text x="282.0" y="248.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">4</text>
+<text x="302.0" y="249.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">检查假设</text>
+<text x="380.0" y="249.0" font-size="14" fill="#1F2937" text-anchor="start">边角切割会有损坏</text>
+<circle cx="282" cy="288" r="12" fill="#2F5FC4"/>
+<text x="282.0" y="292.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">5</text>
+<text x="302.0" y="293.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">修正模型</text>
+<text x="380.0" y="293.0" font-size="14" fill="#1F2937" text-anchor="start">多买约 5%：48 × 1.05 = 50.4，买 51 块</text>
+</svg>

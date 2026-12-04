@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>广场上的小路和花坛</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="309" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">广场上的小路和花坛</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">10 × 6 米的广场：横路宽 1 米贯通；2 × 2 的花坛有一半压在路上</text>
+<rect x="100.0" y="112.0" width="280.0" height="168.0" rx="0" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="100.0" y="196.0" width="280.0" height="28.0" rx="0" fill="#E5E7EB" stroke="#475569" stroke-width="1.5"/>
+<rect x="268.0" y="168.0" width="56.0" height="56.0" rx="0" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.5"/>
+<rect x="268.0" y="196.0" width="56.0" height="28.0" rx="0" fill="#F6D6D2" stroke="#C2412D" stroke-width="1.5"/>
+<text x="170.0" y="215.0" font-size="13" fill="#1F2937" text-anchor="middle" font-weight="600">横路 10</text>
+<text x="296.0" y="187.0" font-size="12" fill="#6B4FBF" text-anchor="middle" font-weight="600">花坛 4</text>
+<text x="296.0" y="215.0" font-size="12" fill="#C2412D" text-anchor="middle" font-weight="600">重叠 2</text>
+<rect x="480.0" y="112.0" width="270.0" height="168.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="615.0" y="180.4" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">被占的面积</text>
+<text x="615.0" y="201.8" font-size="14" fill="#1F2937" text-anchor="middle">10 + 4 − 2 = 12</text>
+<text x="615.0" y="222.8" font-size="14" fill="#1F2937" text-anchor="middle">草地：60 − 12 = 48</text>
+</svg>
