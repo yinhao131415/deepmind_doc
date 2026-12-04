@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" width="800" height="410" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>六阶段成长体系</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="409" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">六阶段成长体系</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">从认识一个概念，到主动选择方法并反思；不设固定年级门槛</text>
+<rect x="32.0" y="240.0" width="116.0" height="120.0" rx="10" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="42.0" y="251.0" width="30.4" height="22" rx="11.0" fill="#475569" stroke="#475569" stroke-width="1"/>
+<text x="57.2" y="266.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">L1</text>
+<text x="42.0" y="298.0" font-size="14" fill="#475569" text-anchor="start" font-weight="600">认知与理解</text>
+<text x="42.0" y="322.0" font-size="12" fill="#1F2937" text-anchor="start">辨认概念与反例</text>
+<rect x="156.0" y="212.0" width="116.0" height="148.0" rx="10" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="166.0" y="223.0" width="30.4" height="22" rx="11.0" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="181.2" y="238.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">L2</text>
+<text x="166.0" y="270.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">原理与方法</text>
+<text x="166.0" y="294.0" font-size="12" fill="#1F2937" text-anchor="start">解释方法和条件</text>
+<rect x="280.0" y="184.0" width="116.0" height="176.0" rx="10" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="290.0" y="195.0" width="30.4" height="22" rx="11.0" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="305.2" y="210.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">L3</text>
+<text x="290.0" y="242.0" font-size="14" fill="#2F5FC4" text-anchor="start" font-weight="600">独立应用</text>
+<text x="290.0" y="266.0" font-size="12" fill="#1F2937" text-anchor="start">独立解决典型任务</text>
+<rect x="404.0" y="156.0" width="116.0" height="204.0" rx="10" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="414.0" y="167.0" width="30.4" height="22" rx="11.0" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="429.2" y="182.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">L4</text>
+<text x="414.0" y="214.0" font-size="14" fill="#23845A" text-anchor="start" font-weight="600">拓展与迁移</text>
+<text x="414.0" y="238.0" font-size="12" fill="#1F2937" text-anchor="start">迁移到陌生情境</text>
+<rect x="528.0" y="128.0" width="116.0" height="232.0" rx="10" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="538.0" y="139.0" width="30.4" height="22" rx="11.0" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="553.2" y="154.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">L5</text>
+<text x="538.0" y="186.0" font-size="14" fill="#23845A" text-anchor="start" font-weight="600">综合与创新</text>
+<text x="538.0" y="210.0" font-size="12" fill="#1F2937" text-anchor="start">比较并改进方案</text>
+<rect x="652.0" y="100.0" width="116.0" height="260.0" rx="10" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<rect x="662.0" y="111.0" width="30.4" height="22" rx="11.0" fill="#6B4FBF" stroke="#6B4FBF" stroke-width="1"/>
+<text x="677.2" y="126.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">L6</text>
+<text x="662.0" y="158.0" font-size="14" fill="#6B4FBF" text-anchor="start" font-weight="600">内化与反思</text>
+<text x="662.0" y="182.0" font-size="12" fill="#1F2937" text-anchor="start">主动选择并反思</text>
+<text x="400.0" y="388.0" font-size="13" fill="#6B7280" text-anchor="middle">每个阶段用多次观察来判断，不以一次分数给孩子贴标签</text>
+</svg>

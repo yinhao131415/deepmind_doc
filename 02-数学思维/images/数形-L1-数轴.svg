@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>让数字和图形互相解释</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">让数字和图形互相解释</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">温度从 −3°C 升到 2°C，变化了多少？</text>
+<line x1="86.4" y1="190.0" x2="719.2" y2="190.0" stroke="#1F2937" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="120" y1="185" x2="120" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="120.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">−5</text>
+<line x1="176" y1="185" x2="176" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="176.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">−4</text>
+<line x1="232" y1="185" x2="232" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="232.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">−3</text>
+<line x1="288" y1="185" x2="288" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="288.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">−2</text>
+<line x1="344" y1="185" x2="344" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="344.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">−1</text>
+<line x1="400" y1="185" x2="400" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="400.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+<line x1="456" y1="185" x2="456" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="456.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">1</text>
+<line x1="512" y1="185" x2="512" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="512.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">2</text>
+<line x1="568" y1="185" x2="568" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="568.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">3</text>
+<line x1="624" y1="185" x2="624" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="624.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">4</text>
+<line x1="680" y1="185" x2="680" y2="195" stroke="#1F2937" stroke-width="1.5"/>
+<text x="680.0" y="216.0" font-size="13" fill="#6B7280" text-anchor="middle">5</text>
+<path d="M232,180 Q372.0,100 512,178" fill="none" stroke="#B26F12" stroke-width="2.5" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="297.1" y="130.2" width="149.9" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="372.0" y="144.7" font-size="13" fill="#B26F12" text-anchor="middle">向右走 5 格：升高 5°C</text>
+<circle cx="232" cy="190" r="8" fill="#2F5FC4"/>
+<circle cx="512" cy="190" r="8" fill="#23845A"/>
+<rect x="200.5" y="107.0" width="63.0" height="22" rx="11.0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="232.0" y="122.3" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">起点 −3</text>
+<rect x="486.5" y="107.0" width="51.0" height="22" rx="11.0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="512.0" y="122.3" font-size="12" fill="#23845A" text-anchor="middle" font-weight="600">终点 2</text>
+<text x="400.0" y="262.0" font-size="14" fill="#1F2937" text-anchor="middle">变化量 = 终点 − 起点 = 2 − (−3) = 5；距离是变化量的绝对值</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>同一圈方块，三种数法</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="359" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">同一圈方块，三种数法</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">以 6 × 6 方阵为例，数最外面一圈蓝色方块（n ≥ 2）</text>
+<rect x="40" y="100" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="74" y="100" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="108" y="100" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="142" y="100" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="176" y="100" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="210" y="100" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="40" y="134" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="74" y="134" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="108" y="134" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="142" y="134" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="176" y="134" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="210" y="134" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="40" y="168" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="74" y="168" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="108" y="168" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="142" y="168" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="176" y="168" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="210" y="168" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="40" y="202" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="74" y="202" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="108" y="202" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="142" y="202" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="176" y="202" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="210" y="202" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="40" y="236" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="74" y="236" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="108" y="236" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="142" y="236" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="176" y="236" width="30" height="30" rx="4" fill="#E2E8F0"/>
+<rect x="210" y="236" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="40" y="270" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="74" y="270" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="108" y="270" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="142" y="270" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="176" y="270" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="210" y="270" width="30" height="30" rx="4" fill="#2F5FC4"/>
+<rect x="290.0" y="100.0" width="478.0" height="58.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<rect x="304.0" y="118.0" width="76.0" height="22" rx="11.0" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1"/>
+<text x="342.0" y="133.3" font-size="12" fill="#2F5FC4" text-anchor="middle" font-weight="600">整体减内部</text>
+<text x="480.0" y="134.0" font-size="16" fill="#1F2937" text-anchor="start" font-weight="600">n² − (n − 2)²</text>
+<text x="752.0" y="134.0" font-size="14" fill="#2F5FC4" text-anchor="end" font-weight="600">36 − 16 = 20</text>
+<rect x="290.0" y="170.0" width="478.0" height="58.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<rect x="304.0" y="188.0" width="100.0" height="22" rx="11.0" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1"/>
+<text x="354.0" y="203.3" font-size="12" fill="#6B4FBF" text-anchor="middle" font-weight="600">四边减重复的角</text>
+<text x="480.0" y="204.0" font-size="16" fill="#1F2937" text-anchor="start" font-weight="600">4n − 4</text>
+<text x="752.0" y="204.0" font-size="14" fill="#6B4FBF" text-anchor="end" font-weight="600">24 − 4 = 20</text>
+<rect x="290.0" y="240.0" width="478.0" height="58.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<rect x="304.0" y="258.0" width="126.9" height="22" rx="11.0" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1"/>
+<text x="367.4" y="273.3" font-size="12" fill="#23845A" text-anchor="middle" font-weight="600">上下两边 + 左右剩余</text>
+<text x="480.0" y="274.0" font-size="16" fill="#1F2937" text-anchor="start" font-weight="600">2n + 2(n − 2)</text>
+<text x="752.0" y="274.0" font-size="14" fill="#23845A" text-anchor="end" font-weight="600">12 + 8 = 20</text>
+<text x="400.0" y="334.0" font-size="13" fill="#6B7280" text-anchor="middle">三个式子数的是同一批方块，所以一定相等；n = 1 时没有“内部”，不能套用</text>
+</svg>

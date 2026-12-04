@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>把规律迁移到新问题</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">把规律迁移到新问题</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">先判断结构是否相同，再检查有没有新的限制条件</text>
+<rect x="32.0" y="96.0" width="180.0" height="64.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="122.0" y="123.3" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">礼堂座位</text>
+<text x="122.0" y="143.2" font-size="13" fill="#1F2937" text-anchor="middle">12 排，每排 15 座</text>
+<rect x="32.0" y="176.0" width="180.0" height="64.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="122.0" y="203.5" font-size="13.5" fill="#475569" text-anchor="middle" font-weight="600">棋盘交叉点</text>
+<text x="122.0" y="222.6" font-size="12.5" fill="#1F2937" text-anchor="middle">12 条横线 × 15 条竖线</text>
+<path d="M214,128 C236,128 236,168 254,168" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M214,208 C236,208 236,168 254,168" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="258.0" y="136.0" width="196.0" height="64.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="356.0" y="163.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">相同结构</text>
+<text x="356.0" y="183.2" font-size="13" fill="#1F2937" text-anchor="middle">12 组，每组 15 个</text>
+<line x1="456.0" y1="168.0" x2="482.0" y2="168.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="486.0" y="136.0" width="96.0" height="64.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="534.0" y="175.2" font-size="20" fill="#1F2937" text-anchor="middle">180</text>
+<line x1="584.0" y1="168.0" x2="606.0" y2="168.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="610.0" y="104.0" width="158.0" height="128.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="689.0" y="153.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">有缺失要修正</text>
+<text x="689.0" y="173.4" font-size="13" fill="#1F2937" text-anchor="middle">两排各少 3 座</text>
+<text x="689.0" y="192.9" font-size="13" fill="#1F2937" text-anchor="middle">180 − 6 = 174</text>
+<text x="400.0" y="274.0" font-size="13" fill="#6B7280" text-anchor="middle">迁移不是照搬答案：结构相同才能用，条件变了就要修改模型</text>
+</svg>

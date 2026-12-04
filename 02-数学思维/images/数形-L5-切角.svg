@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>同一个图形，两种算面积的方法</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="339" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">同一个图形，两种算面积的方法</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">长 12、宽 8 的长方形，切掉角上一个长 5、宽 3 的长方形</text>
+<rect x="60.0" y="88.5" width="81.0" height="23" rx="11.5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="100.5" y="104.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">整体减部分</text>
+<rect x="60" y="120" width="216" height="144" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<rect x="186" y="120" width="90" height="54" fill="#FFFFFF" stroke="#C2412D" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="231.0" y="152.0" font-size="13" fill="#C2412D" text-anchor="middle" font-weight="600">5 × 3</text>
+<text x="168.0" y="248.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">12 × 8</text>
+<text x="168.0" y="298.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">12 × 8 − 5 × 3 = 81</text>
+<rect x="440.0" y="88.5" width="81.0" height="23" rx="11.5" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="480.5" y="104.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">分割成两块</text>
+<rect x="440" y="174" width="216" height="90" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<rect x="440" y="120" width="126" height="54" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.5"/>
+<text x="548.0" y="224.0" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">12 × 5</text>
+<text x="503.0" y="152.0" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">7 × 3</text>
+<text x="548.0" y="298.0" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="600">12 × 5 + 7 × 3 = 81</text>
+<text x="400.0" y="326.0" font-size="13" fill="#6B7280" text-anchor="middle">两种方法结果相同；分割时要检查：不重叠、不遗漏</text>
+</svg>

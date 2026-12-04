@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 352" width="800" height="352" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>根据问题选择合适的图</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="351" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">根据问题选择合适的图</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">图是思考工具，不是装饰：先看问题类型，再选表示方法</text>
+<rect x="32.0" y="96.0" width="172.0" height="210.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="118.0" y="124.0" font-size="13" fill="#6B7280" text-anchor="middle">顺序或距离</text>
+<line x1="56.0" y1="190" x2="180.0" y2="190" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="66.0" y1="184" x2="66.0" y2="196" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="96.0" y1="184" x2="96.0" y2="196" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="126.0" y1="184" x2="126.0" y2="196" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="156.0" y1="184" x2="156.0" y2="196" stroke="#2F5FC4" stroke-width="2"/>
+<line x1="186.0" y1="184" x2="186.0" y2="196" stroke="#2F5FC4" stroke-width="2"/>
+<circle cx="96.0" cy="190" r="6" fill="#2F5FC4"/><circle cx="186.0" cy="190" r="6" fill="#2F5FC4"/>
+<text x="118.0" y="270.0" font-size="17" fill="#2F5FC4" text-anchor="middle" font-weight="600">数轴</text>
+<rect x="220.0" y="96.0" width="172.0" height="210.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="306.0" y="124.0" font-size="13" fill="#6B7280" text-anchor="middle">数量的多少关系</text>
+<rect x="244.0" y="164" width="90" height="20" rx="4" fill="#fff" stroke="#B26F12" stroke-width="2"/>
+<rect x="334.0" y="164" width="40" height="20" rx="4" fill="#B26F12" opacity="0.5"/>
+<rect x="244.0" y="196" width="90" height="20" rx="4" fill="#fff" stroke="#B26F12" stroke-width="2"/>
+<text x="306.0" y="270.0" font-size="17" fill="#B26F12" text-anchor="middle" font-weight="600">线段图</text>
+<rect x="408.0" y="96.0" width="172.0" height="210.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="494.0" y="124.0" font-size="13" fill="#6B7280" text-anchor="middle">乘积与分解</text>
+<rect x="452.0" y="150" width="80" height="80" fill="#fff" stroke="#23845A" stroke-width="2"/>
+<line x1="502.0" y1="150" x2="502.0" y2="230" stroke="#23845A" stroke-width="2"/>
+<line x1="452.0" y1="200" x2="532.0" y2="200" stroke="#23845A" stroke-width="2"/>
+<text x="494.0" y="270.0" font-size="17" fill="#23845A" text-anchor="middle" font-weight="600">面积图</text>
+<rect x="596.0" y="96.0" width="172.0" height="210.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="682.0" y="124.0" font-size="13" fill="#6B7280" text-anchor="middle">两个变量的关系</text>
+<line x1="630.0" y1="230" x2="750.0" y2="230" stroke="#1F2937" stroke-width="1.5"/>
+<line x1="630.0" y1="230" x2="630.0" y2="150" stroke="#1F2937" stroke-width="1.5"/>
+<line x1="630.0" y1="205" x2="745.0" y2="165" stroke="#6B4FBF" stroke-width="2.5"/>
+<line x1="630.0" y1="222" x2="745.0" y2="155" stroke="#B26F12" stroke-width="2.5"/>
+<text x="682.0" y="270.0" font-size="17" fill="#6B4FBF" text-anchor="middle" font-weight="600">坐标图</text>
+<text x="400.0" y="334.0" font-size="13" fill="#6B7280" text-anchor="middle">画完检查：单位、比例、适用范围有没有标清楚</text>
+</svg>

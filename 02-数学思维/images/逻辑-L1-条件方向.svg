@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>条件推出结论，方向不能反过来</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="379" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">条件推出结论，方向不能反过来</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">参加决赛的学生都通过了初赛。小林通过了初赛，他一定参加决赛吗？</text>
+<circle cx="210" cy="230" r="130" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<circle cx="240" cy="260" r="62" fill="#EAF6EF" stroke="#23845A" stroke-width="1.5"/>
+<text x="210.0" y="138.0" font-size="15" fill="#2F5FC4" text-anchor="middle" font-weight="600">通过初赛</text>
+<text x="240.0" y="264.0" font-size="15" fill="#23845A" text-anchor="middle" font-weight="600">参加决赛</text>
+<circle cx="148" cy="206" r="7" fill="#B26F12"/>
+<text x="148.0" y="192.0" font-size="13" fill="#B26F12" text-anchor="middle" font-weight="600">小林？</text>
+<rect x="392.0" y="100.0" width="376.0" height="70.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="406.0" y="111.0" width="55.8" height="22" rx="11.0" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="433.9" y="126.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">✓ 成立</text>
+<text x="486.0" y="127.0" font-size="15" fill="#1F2937" text-anchor="start" font-weight="600">参加决赛 ⇒ 通过初赛</text>
+<text x="406.0" y="154.0" font-size="13" fill="#6B7280" text-anchor="start">绿圈都在蓝圈里，一定成立</text>
+<rect x="392.0" y="186.0" width="376.0" height="70.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<rect x="406.0" y="197.0" width="67.8" height="22" rx="11.0" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="439.9" y="212.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">✗ 不一定</text>
+<text x="486.0" y="213.0" font-size="15" fill="#1F2937" text-anchor="start" font-weight="600">通过初赛 ⇒ 参加决赛</text>
+<text x="406.0" y="240.0" font-size="13" fill="#6B7280" text-anchor="start">蓝圈里还有绿圈外的部分，不一定</text>
+<rect x="392.0" y="272.0" width="376.0" height="70.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="406.0" y="283.0" width="55.8" height="22" rx="11.0" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="433.9" y="298.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">✓ 成立</text>
+<text x="486.0" y="299.0" font-size="15" fill="#1F2937" text-anchor="start" font-weight="600">正方形 ⇒ 矩形</text>
+<text x="406.0" y="326.0" font-size="13" fill="#6B7280" text-anchor="start">反过来不成立：长 4 宽 2 的矩形</text>
+</svg>

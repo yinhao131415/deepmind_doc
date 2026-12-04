@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>形成证据意识</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">形成证据意识</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">小明用了某种方法后成绩提高了，能说明这个方法对所有人都有效吗？</text>
+<rect x="32.0" y="100.0" width="164.5" height="96.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="114.2" y="133.5" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">观察事实</text>
+<text x="114.2" y="153.4" font-size="13" fill="#1F2937" text-anchor="middle">用了新方法</text>
+<text x="114.2" y="172.9" font-size="13" fill="#1F2937" text-anchor="middle">这次成绩提高</text>
+<line x1="199.5" y1="148.0" x2="219.5" y2="148.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="222.5" y="100.0" width="164.5" height="96.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="304.8" y="143.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">提出解释</text>
+<text x="304.8" y="163.2" font-size="13" fill="#1F2937" text-anchor="middle">也许方法有效</text>
+<line x1="390.0" y1="148.0" x2="410.0" y2="148.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="413.0" y="100.0" width="164.5" height="96.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<text x="495.2" y="133.5" font-size="14" fill="#B26F12" text-anchor="middle" font-weight="600">寻找其他证据</text>
+<text x="495.2" y="153.4" font-size="13" fill="#1F2937" text-anchor="middle">复习时间？</text>
+<text x="495.2" y="172.9" font-size="13" fill="#1F2937" text-anchor="middle">题目难度？</text>
+<line x1="580.5" y1="148.0" x2="600.5" y2="148.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="603.5" y="100.0" width="164.5" height="96.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="685.8" y="133.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">修正结论</text>
+<text x="685.8" y="153.4" font-size="13" fill="#1F2937" text-anchor="middle">只能说：这次</text>
+<text x="685.8" y="172.9" font-size="13" fill="#1F2937" text-anchor="middle">成绩有提高</text>
+<text x="400.0" y="236.0" font-size="14" fill="#1F2937" text-anchor="middle">一个案例不能支持“对所有人都有效”这种普遍结论</text>
+<text x="400.0" y="264.0" font-size="13" fill="#6B7280" text-anchor="middle">两件事一起出现（相关），不等于一件导致另一件（因果）</text>
+</svg>

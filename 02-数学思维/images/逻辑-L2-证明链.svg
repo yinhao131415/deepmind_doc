@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>从猜想到证明</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="319" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">从猜想到证明</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">几个例子只能提出猜想；用一般表示推导，才能覆盖所有情况</text>
+<text x="32.0" y="110.0" font-size="14" fill="#6B7280" text-anchor="start" font-weight="600">观察</text>
+<rect x="80.0" y="93.5" width="71.6" height="23" rx="11.5" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1"/>
+<text x="115.8" y="109.7" font-size="13" fill="#475569" text-anchor="middle" font-weight="600">2 + 4 = 6</text>
+<rect x="161.6" y="93.5" width="79.4" height="23" rx="11.5" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1"/>
+<text x="201.4" y="109.7" font-size="13" fill="#475569" text-anchor="middle" font-weight="600">4 + 6 = 10</text>
+<rect x="251.1" y="93.5" width="87.2" height="23" rx="11.5" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1"/>
+<text x="294.7" y="109.7" font-size="13" fill="#475569" text-anchor="middle" font-weight="600">8 + 10 = 18</text>
+<text x="354.3" y="110.0" font-size="14" fill="#B26F12" text-anchor="start" font-weight="600">→ 猜想：两个偶数的和是偶数</text>
+<text x="32.0" y="168.0" font-size="14" fill="#6B7280" text-anchor="start" font-weight="600">证明</text>
+<rect x="32.0" y="186.0" width="164.5" height="80.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="114.2" y="221.3" font-size="14" fill="#475569" text-anchor="middle" font-weight="600">任意两个偶数</text>
+<text x="114.2" y="241.2" font-size="13" fill="#1F2937" text-anchor="middle">a、b 是整数</text>
+<line x1="199.5" y1="226.0" x2="219.5" y2="226.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="222.5" y="186.0" width="164.5" height="80.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="304.8" y="221.3" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">写成一般形式</text>
+<text x="304.8" y="241.2" font-size="13" fill="#1F2937" text-anchor="middle">2a 和 2b</text>
+<line x1="390.0" y1="226.0" x2="410.0" y2="226.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="413.0" y="186.0" width="164.5" height="80.0" rx="12" fill="#F2EEFB" stroke="#D9CEF3" stroke-width="1.5"/>
+<text x="495.2" y="221.3" font-size="14" fill="#6B4FBF" text-anchor="middle" font-weight="600">提出公因数 2</text>
+<text x="495.2" y="241.2" font-size="13" fill="#1F2937" text-anchor="middle">2a + 2b = 2(a + b)</text>
+<line x1="580.5" y1="226.0" x2="600.5" y2="226.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="603.5" y="186.0" width="164.5" height="80.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="685.8" y="221.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">得出结论</text>
+<text x="685.8" y="241.2" font-size="13" fill="#1F2937" text-anchor="middle">和仍是偶数</text>
+<text x="400.0" y="298.0" font-size="13" fill="#6B7280" text-anchor="middle">证明要覆盖全部符合条件的对象；只检查三个例子不够</text>
+</svg>
