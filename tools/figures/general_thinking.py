@@ -29,7 +29,7 @@ def render(s):
     a.extend([f'<text x="32" y="{H-16}" font-size="14" fill="#475569">{esc(s["foot"])}</text>',"</svg>"])
     return "\n".join(a)+"\n"
 if __name__ == "__main__":
-    out=Path(__file__).resolve().parents[2]/"05-通用思维"/"images"
+    out=Path(__file__).resolve().parents[2]/"01-通用思维"/"images"
     out.mkdir(parents=True,exist_ok=True)
     for s in DATA:
         (out/(s["name"]+".svg")).write_text(render(s),encoding="utf-8")
