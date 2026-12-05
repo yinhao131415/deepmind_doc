@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 572" width="800" height="572" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>数形结合使用指南</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="571" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">数形结合使用指南</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">数字想不清就画个图，图看不准就回到数字算一算</text>
+<rect x="32.0" y="92.5" width="120.0" height="23" rx="11.5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="92.0" y="108.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">什么时候想到它？</text>
+<rect x="32.0" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="149.3" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">“谁比谁多多少”</text>
+<text x="149.3" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">绕来绕去理不清</text>
+<rect x="282.7" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="400.0" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">有正负、方向、距离</text>
+<text x="400.0" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">或要比较两个方案</text>
+<rect x="533.3" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="650.7" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">算出了结果</text>
+<text x="650.7" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">却说不清为什么对</text>
+<rect x="32.0" y="204.5" width="107.0" height="23" rx="11.5" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="85.5" y="220.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">怎么用：三步走</text>
+<text x="151.0" y="221.0" font-size="13" fill="#6B7280" text-anchor="start">例：温度从 −3°C 升到 2°C，变化了多少？</text>
+<rect x="32.0" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="141.3" y="286.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">选：用什么图</text>
+<text x="141.3" y="306.4" font-size="13" fill="#1F2937" text-anchor="middle">有正负和方向</text>
+<text x="141.3" y="325.9" font-size="13" fill="#1F2937" text-anchor="middle">→ 用数轴</text>
+<circle cx="50.0" cy="248" r="12" fill="#23845A"/>
+<text x="50.0" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">1</text>
+<line x1="256.7" y1="301.0" x2="284.7" y2="301.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="290.7" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="276.8" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">画：把数放上去</text>
+<text x="400.0" y="296.7" font-size="13" fill="#1F2937" text-anchor="middle">−3 到 0 走 3 格</text>
+<text x="400.0" y="316.2" font-size="13" fill="#1F2937" text-anchor="middle">0 到 2 走 2 格</text>
+<text x="400.0" y="335.7" font-size="13" fill="#1F2937" text-anchor="middle">一共向右 5 格</text>
+<circle cx="308.66666666666663" cy="248" r="12" fill="#23845A"/>
+<text x="308.7" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">2</text>
+<line x1="515.3" y1="301.0" x2="543.3" y2="301.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="549.3" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="658.7" y="276.8" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">算：回到算式</text>
+<text x="658.7" y="296.7" font-size="13" fill="#1F2937" text-anchor="middle">2−(−3)=+5</text>
+<text x="658.7" y="316.2" font-size="13" fill="#1F2937" text-anchor="middle">和图一致</text>
+<text x="658.7" y="335.7" font-size="13" fill="#1F2937" text-anchor="middle">升高了 5°C</text>
+<circle cx="567.3333333333333" cy="248" r="12" fill="#23845A"/>
+<text x="567.3" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<rect x="32.0" y="376.0" width="736.0" height="112.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<rect x="46.0" y="384.5" width="81.0" height="23" rx="11.5" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="86.5" y="400.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">容易踩的坑</text>
+<text x="62.0" y="428.0" font-size="14" fill="#1F2937" text-anchor="start">图只帮你看清关系，结论还要用算式算准、代入检验</text>
+<circle cx="52" cy="423" r="3" fill="#C2412D"/>
+<text x="62.0" y="452.0" font-size="14" fill="#1F2937" text-anchor="start">面积图只能表示正的长度；割补图形时别重叠、别漏块</text>
+<circle cx="52" cy="447" r="3" fill="#C2412D"/>
+<text x="62.0" y="476.0" font-size="14" fill="#1F2937" text-anchor="start">分清“距离”（没有方向）和“变化量”（有正负）</text>
+<circle cx="52" cy="471" r="3" fill="#C2412D"/>
+<rect x="32.0" y="504.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="515.0" width="76.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="84.0" y="530.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">用完问自己</text>
+<text x="134.0" y="531.0" font-size="14" fill="#1F2937" text-anchor="start">图里的每一部分，在算式里对应哪一项？</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 572" width="800" height="572" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>变化与函数使用指南</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="571" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">变化与函数使用指南</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">一个量变了，另一个量怎么跟着变？在哪里转折、该换方案？</text>
+<rect x="32.0" y="92.5" width="120.0" height="23" rx="11.5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="92.0" y="108.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">什么时候想到它？</text>
+<rect x="32.0" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="149.3" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">题目里有“随着……”</text>
+<text x="149.3" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">“当……时”“越来越”</text>
+<rect x="282.7" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="400.0" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">两种收费或方案</text>
+<text x="400.0" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">问“什么时候选哪个”</text>
+<rect x="533.3" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="650.7" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">起步价、阶梯电价</text>
+<text x="650.7" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">“超过多少换算法”</text>
+<rect x="32.0" y="204.5" width="107.0" height="23" rx="11.5" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="85.5" y="220.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">怎么用：三步走</text>
+<text x="151.0" y="221.0" font-size="13" fill="#6B7280" text-anchor="start">例：每本笔记本 6 元，买 x 本，总价 y 元</text>
+<rect x="32.0" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="141.3" y="286.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">分：变的和不变的</text>
+<text x="141.3" y="306.4" font-size="13" fill="#1F2937" text-anchor="middle">单价 6 元不变</text>
+<text x="141.3" y="325.9" font-size="13" fill="#1F2937" text-anchor="middle">本数 x、总价 y 在变</text>
+<circle cx="50.0" cy="248" r="12" fill="#23845A"/>
+<text x="50.0" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">1</text>
+<line x1="256.7" y1="301.0" x2="284.7" y2="301.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="290.7" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="286.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">写：关系和范围</text>
+<text x="400.0" y="306.4" font-size="13" fill="#1F2937" text-anchor="middle">y=6x</text>
+<text x="400.0" y="325.9" font-size="13" fill="#1F2937" text-anchor="middle">x 只能取 0、1、2、3……</text>
+<circle cx="308.66666666666663" cy="248" r="12" fill="#23845A"/>
+<text x="308.7" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">2</text>
+<line x1="515.3" y1="301.0" x2="543.3" y2="301.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="549.3" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="658.7" y="276.8" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">看：列表找规律</text>
+<text x="658.7" y="296.7" font-size="13" fill="#1F2937" text-anchor="middle">x 每多 1，y 就多 6</text>
+<text x="658.7" y="316.2" font-size="13" fill="#1F2937" text-anchor="middle">比较两个方案时</text>
+<text x="658.7" y="335.7" font-size="13" fill="#1F2937" text-anchor="middle">先找一样贵的那一点</text>
+<circle cx="567.3333333333333" cy="248" r="12" fill="#23845A"/>
+<text x="567.3" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<rect x="32.0" y="376.0" width="736.0" height="112.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<rect x="46.0" y="384.5" width="81.0" height="23" rx="11.5" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="86.5" y="400.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">容易踩的坑</text>
+<text x="62.0" y="428.0" font-size="14" fill="#1F2937" text-anchor="start">忘了取值范围，算出“买 2.5 本”</text>
+<circle cx="52" cy="423" r="3" fill="#C2412D"/>
+<text x="62.0" y="452.0" font-size="14" fill="#1F2937" text-anchor="start">分段收费先找分界点；图像的交点不一定都是换方案的点</text>
+<circle cx="52" cy="447" r="3" fill="#C2412D"/>
+<text x="62.0" y="476.0" font-size="14" fill="#1F2937" text-anchor="start">行程问题里出发时间不同，先统一从哪一刻开始计时</text>
+<circle cx="52" cy="471" r="3" fill="#C2412D"/>
+<rect x="32.0" y="504.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="515.0" width="76.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="84.0" y="530.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">用完问自己</text>
+<text x="134.0" y="531.0" font-size="14" fill="#1F2937" text-anchor="start">我的式子在什么范围内能用？转折点在哪里？</text>
+</svg>

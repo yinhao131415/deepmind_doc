@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 572" width="800" height="572" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>逆向思维使用指南</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="571" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">逆向思维使用指南</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">正着想不出来，就从结果往回推；推完再正着算一遍检查</text>
+<rect x="32.0" y="92.5" width="120.0" height="23" rx="11.5" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="92.0" y="108.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">什么时候想到它？</text>
+<rect x="32.0" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="149.3" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">知道“最后得到多少”</text>
+<text x="149.3" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">问“原来是多少”</text>
+<rect x="282.7" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="400.0" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">正着试了好几次</text>
+<text x="400.0" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">都凑不上</text>
+<rect x="533.3" y="122.0" width="234.7" height="66.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="650.7" y="149.5" font-size="14" fill="#1F2937" text-anchor="middle">要构造满足条件的数</text>
+<text x="650.7" y="170.5" font-size="14" fill="#1F2937" text-anchor="middle">或想“怎样保证赢”</text>
+<rect x="32.0" y="204.5" width="107.0" height="23" rx="11.5" fill="#23845A" stroke="#23845A" stroke-width="1"/>
+<text x="85.5" y="220.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">怎么用：三步走</text>
+<text x="151.0" y="221.0" font-size="13" fill="#6B7280" text-anchor="start">例：一个数乘 3 再加 7 得 40，求这个数</text>
+<rect x="32.0" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="141.3" y="296.3" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">列：原来的步骤</text>
+<text x="141.3" y="316.2" font-size="13" fill="#1F2937" text-anchor="middle">先 ×3，再 +7</text>
+<circle cx="50.0" cy="248" r="12" fill="#23845A"/>
+<text x="50.0" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">1</text>
+<line x1="256.7" y1="301.0" x2="284.7" y2="301.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="290.7" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="400.0" y="276.8" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">撤：倒着撤销</text>
+<text x="400.0" y="296.7" font-size="13" fill="#1F2937" text-anchor="middle">最后做的最先撤</text>
+<text x="400.0" y="316.2" font-size="13" fill="#1F2937" text-anchor="middle">40−7=33</text>
+<text x="400.0" y="335.7" font-size="13" fill="#1F2937" text-anchor="middle">33÷3=11</text>
+<circle cx="308.66666666666663" cy="248" r="12" fill="#23845A"/>
+<text x="308.7" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">2</text>
+<line x1="515.3" y1="301.0" x2="543.3" y2="301.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="549.3" y="248.0" width="218.7" height="106.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="658.7" y="286.5" font-size="14" fill="#23845A" text-anchor="middle" font-weight="600">验：正着算回去</text>
+<text x="658.7" y="306.4" font-size="13" fill="#1F2937" text-anchor="middle">11×3+7=40</text>
+<text x="658.7" y="325.9" font-size="13" fill="#1F2937" text-anchor="middle">对了</text>
+<circle cx="567.3333333333333" cy="248" r="12" fill="#23845A"/>
+<text x="567.3" y="252.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">3</text>
+<rect x="32.0" y="376.0" width="736.0" height="112.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<rect x="46.0" y="384.5" width="81.0" height="23" rx="11.5" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="86.5" y="400.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">容易踩的坑</text>
+<text x="62.0" y="428.0" font-size="14" fill="#1F2937" text-anchor="start">撤销顺序弄反：算成 40÷3−7，代回去就对不上</text>
+<circle cx="52" cy="423" r="3" fill="#C2412D"/>
+<text x="62.0" y="452.0" font-size="14" fill="#1F2937" text-anchor="start">可能有好几个答案，也可能没有答案，要找全</text>
+<circle cx="52" cy="447" r="3" fill="#C2412D"/>
+<text x="62.0" y="476.0" font-size="14" fill="#1F2937" text-anchor="start">逐个试要按顺序，并想清楚试到哪里可以停</text>
+<circle cx="52" cy="471" r="3" fill="#C2412D"/>
+<rect x="32.0" y="504.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="515.0" width="76.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="84.0" y="530.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">用完问自己</text>
+<text x="134.0" y="531.0" font-size="14" fill="#1F2937" text-anchor="start">代回原题，所有条件都满足吗？还有别的答案吗？</text>
+</svg>
