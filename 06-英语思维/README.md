@@ -1,6 +1,6 @@
 # 英语思维
 
-英语思维关注语言的理解、规律、结构、语篇和交际。它不是另一套教材，也不是要求学生排除中文进行所谓“全英文思考”。先用已有语言知识理解与表达，在真实使用中发现具体缺口。
+英语思维沉淀跨年级、跨教材、可长期复用的语言学习方法与思维能力，关注语义、语言结构、规律归纳、语篇和交际。它不是另一套教材，也不是要求学生排除中文进行所谓“全英文思考”。先用已有语言知识理解与表达，在真实使用中发现具体缺口。
 
 ## 从实际困难开始
 
@@ -16,19 +16,9 @@
 
 ## 与 Knowledge 的分工
 
-[Knowledge 七年级英语](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/00-学习导航.md) 已按七上单元和专题提供词汇、语法、听说读写材料与诊断。DeepMind 提供可迁移的方法与解释，不重复建设单词表、语法题库、教材单元或评分体系。
+[Knowledge](https://github.com/yinhao131415/knowledge_doc) 按实际学习进度维护词汇、语法、教材单元、听说读写材料与诊断。DeepMind 维护语言理解和学习的原理、方法、适用条件、案例与迁移验证，不重复建设单词表、语法题库、教材单元或学科评分体系。当前以初中适龄案例为主要载体，后续可更换材料的语言复杂度、信息密度与交际需求，方法本身保持稳定。
 
-| Knowledge 已有单元主题 | 建议调用的英语思维 |
-|---|---|
-| [U1 认识新同学](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/01-U1-You-and-Me-认识新同学.md) | 语义与语境、语言表达 |
-| [U2 介绍家人](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/02-U2-Were-Family-介绍家人.md) | 语言结构、语言表达 |
-| [U3 校园导览](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/03-U3-My-School-校园导览.md) | 语言结构、语义与语境 |
-| [U4 课程选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/04-U4-My-Favourite-Subject-课程选择.md) | 语篇与逻辑、表达与交际 |
-| [U5 社团选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/05-U5-Fun-Clubs-社团选择.md) | 语义与语境、语篇与逻辑、交际 |
-| [U6 作息安排](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/06-U6-A-Day-in-the-Life-作息安排.md) | 语言结构、规律归纳、语篇 |
-| [U7 生日计划](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/07-U7-Happy-Birthday-生日计划.md) | 语境、交际 |
-
-上表沿用 Knowledge 已有七上单元主题，不是重新核实学校用书；具体版本和进度以课本为准。
+具体年级、教材和单元的应用关联见[实施路线：英语学科试用](../04-实施路线/README.md#八英语学科试用)，核心方法不随教材版本变化。
 
 [综合应用：四个完整英语情境](06-综合应用.md) 包含社团选择、听力通知、校园介绍与自主学习观点表达。可按当前课内问题选用，不要求完成全部。
 

@@ -110,4 +110,22 @@
 
 首轮可从孩子手头的语文阅读或英语知识整理选一个实际任务开始，遇到科学现象或史料判断时自然迁移。不规定每周数量、时间或固定进度；已能独立完成的任务不额外训练。证据记录方式见[学习与测评](../03-学习与测评/README.md#通用思维的实际观察)。
 
+## 八、英语学科试用
+
+英语思维本身不绑定年级或教材。下表是当前七年级上册的应用索引，不是英语能力分类，也不是必修顺序。后续年级的映射在实际需要时更新，不改变[英语思维核心方法](../06-英语思维/README.md)。
+
+| Knowledge 已有单元主题 | 建议调用的英语思维 |
+|---|---|
+| [U1 认识新同学](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/01-U1-You-and-Me-认识新同学.md) | 语义与语境、语言表达 |
+| [U2 介绍家人](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/02-U2-Were-Family-介绍家人.md) | 语言结构、语言表达 |
+| [U3 校园导览](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/03-U3-My-School-校园导览.md) | 语言结构、语义与语境 |
+| [U4 课程选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/04-U4-My-Favourite-Subject-课程选择.md) | 语篇与逻辑、表达与交际 |
+| [U5 社团选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/05-U5-Fun-Clubs-社团选择.md) | 语义与语境、语篇与逻辑、交际 |
+| [U6 作息安排](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/06-U6-A-Day-in-the-Life-作息安排.md) | 语言结构、规律归纳、语篇 |
+| [U7 生日计划](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/07-U7-Happy-Birthday-生日计划.md) | 语境、交际 |
+
+上表沿用 Knowledge 已有七上单元主题，不是重新核实学校用书；具体版本和进度以课本为准。
+
+当前关联均为教学建议，尚未通过真实学习验证。优先使用正在学习的材料，区分词汇语法缺口与语言理解、组织、表达、迁移障碍；按需调用方法，再回原材料与新材料观察独立应用。具体知识点与评测关联由 Knowledge 维护，不重复建设。
+
 [返回首页](../README.md)
