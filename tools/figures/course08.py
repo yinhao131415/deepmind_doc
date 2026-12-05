@@ -385,7 +385,7 @@ for i, (name, v, tone) in enumerate(items):
     f.text(X0 - 14, y + 22, name, 14, INK, "end", bold=True)
     box(f, X0, y, v * k, 32, tone, rx=3)
     f.text(X0 + v * k + 10, y + 22, f"利润少 {v} 元", 13, T[tone][0], "start", bold=True)
-ask(f, 310, "每次只改一个量：售价和成本最敏感，定价要特别小心。", tag="比较")
+ask(f, 310, "在给定变化幅度下，售价和成本的影响最大。", tag="比较")
 f.save()
 
 f = Fig("08-L5-案例", W, 0, "人数从 40 到 60：预算什么时候不够", "费用 = 200 + 8n（纵轴从 500 开始）")
@@ -496,9 +496,9 @@ def errbars(x0, vals, tone, head, note):
             box(f, x, y, 36, h, tone, rx=2)
         f.text(x + 18, zero - h - 6 if v > 0 else zero + h + 16, f"{v:+g}" if v else "0", 12, T[tone][0], bold=True)
     f.text(x0 + 160, 326, note, 13, T[tone][0], bold=True)
-errbars(40, [-0.5, -0.8, -1.6, -2.1, -2.4], "red", "旧模型：全偏一边、越来越大", "系统误差：假设错了，要改")
-errbars(430, [0, 0.2, -0.1, -0.1, 0.1], "green", "新模型：有正有负、都很小", "偶然误差：模型可以用")
-ask(f, 346, "误差全是负数、越排越大：说明服务速度估高了，不是运气不好。", tag="判断")
+errbars(40, [-0.5, -0.8, -1.6, -2.1, -2.4], "red", "旧模型：全偏一边、越来越大", "可能有系统性偏差")
+errbars(430, [0, 0.2, -0.1, -0.1, 0.1], "green", "新模型：有正有负、都很小", "新数据仍需检验")
+ask(f, 346, "误差持续为负且增大，提示服务速度可能估高。", tag="判断")
 f.save()
 
 print("done")

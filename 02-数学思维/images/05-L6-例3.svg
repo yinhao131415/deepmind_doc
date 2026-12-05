@@ -3,30 +3,30 @@
 <defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
 <rect x="0.5" y="0.5" width="799" height="379" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
 <text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">灯不亮了：用证据一个个排除</text>
-<text x="32" y="70" font-size="14" fill="#6B7280">结果只有一个，可能的原因有三个</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">一个结果可能对应多个原因</text>
 <rect x="32.0" y="100.0" width="234.7" height="56.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
 <text x="149.3" y="133.8" font-size="16" fill="#1F2937" text-anchor="middle">停电了</text>
 <line x1="149.3" y1="162.0" x2="149.3" y2="194.0" stroke="#6B7280" stroke-width="2" marker-end="url(#ah)"/>
 <rect x="32.0" y="200.0" width="234.7" height="56.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
 <text x="149.3" y="232.7" font-size="13" fill="#1F2937" text-anchor="middle">看别的灯：亮着</text>
 <rect x="128.3" y="272.5" width="42.0" height="23" rx="11.5" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
-<text x="149.3" y="288.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">排除</text>
+<text x="149.3" y="288.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">可能性降低</text>
 <rect x="282.7" y="100.0" width="234.7" height="56.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
 <text x="400.0" y="133.8" font-size="16" fill="#1F2937" text-anchor="middle">开关坏了</text>
 <line x1="400.0" y1="162.0" x2="400.0" y2="194.0" stroke="#6B7280" stroke-width="2" marker-end="url(#ah)"/>
 <rect x="282.7" y="200.0" width="234.7" height="56.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
 <text x="400.0" y="232.7" font-size="13" fill="#1F2937" text-anchor="middle">换上好灯泡：灯亮了</text>
 <rect x="379.0" y="272.5" width="42.0" height="23" rx="11.5" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
-<text x="400.0" y="288.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">排除</text>
+<text x="400.0" y="288.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">可能性降低</text>
 <rect x="533.3" y="100.0" width="234.7" height="56.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
 <text x="650.7" y="133.8" font-size="16" fill="#1F2937" text-anchor="middle">灯泡坏了</text>
 <line x1="650.7" y1="162.0" x2="650.7" y2="194.0" stroke="#6B7280" stroke-width="2" marker-end="url(#ah)"/>
 <rect x="533.3" y="200.0" width="234.7" height="56.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
 <text x="650.7" y="232.7" font-size="13" fill="#1F2937" text-anchor="middle">换上好灯泡：灯亮了</text>
 <rect x="623.2" y="272.5" width="55.0" height="23" rx="11.5" fill="#23845A" stroke="#23845A" stroke-width="1"/>
-<text x="650.7" y="288.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">就是它</text>
+<text x="650.7" y="288.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="600">支持该解释</text>
 <rect x="32.0" y="312.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
 <rect x="46.0" y="323.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
 <text x="66.0" y="338.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">记住</text>
-<text x="98.0" y="339.0" font-size="14" fill="#1F2937" text-anchor="start">证据不够时只能说“可能”；每找到一个证据，就排除一个原因。</text>
+<text x="98.0" y="339.0" font-size="14" fill="#1F2937" text-anchor="start">可靠证据可以缩小原因范围，但未必完全排除其他解释。</text>
 </svg>
