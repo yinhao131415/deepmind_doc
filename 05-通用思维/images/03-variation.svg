@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="365" viewBox="0 0 800 365" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>观察结果存在波动</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="363" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">观察结果存在波动</text>
+<text x="32" y="66" font-size="15" fill="#64748B">以下为虚构的纸飞机试飞数据，单位：米</text>
+<path d="M211 182 V230" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M589 182 V230" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="100" width="350" height="82" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="211" y="138" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">设计 A 的五次距离</text>
+<text x="211" y="158" font-size="13" text-anchor="middle" fill="#1F2937">4.2、4.8、4.5、5.1、4.4</text>
+<rect x="414" y="100" width="350" height="82" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="589" y="138" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">设计 B 的五次距离</text>
+<text x="589" y="158" font-size="13" text-anchor="middle" fill="#1F2937">4.0、5.4、4.6、4.3、4.8</text>
+<rect x="36" y="230" width="350" height="76" rx="9" fill="#F4F6F9" stroke="#64748B" stroke-width="1.3"/>
+<text x="211" y="265" font-size="16" text-anchor="middle" font-weight="600" fill="#64748B">A 中间值 4.5 米</text>
+<text x="211" y="285" font-size="13" text-anchor="middle" fill="#1F2937">最短 4.2，最长 5.1</text>
+<rect x="414" y="230" width="350" height="76" rx="9" fill="#F4F6F9" stroke="#64748B" stroke-width="1.3"/>
+<text x="589" y="265" font-size="16" text-anchor="middle" font-weight="600" fill="#64748B">B 中间值 4.6 米</text>
+<text x="589" y="285" font-size="13" text-anchor="middle" fill="#1F2937">最短 4.0，最长 5.4</text>
+<text x="32" y="349" font-size="14" fill="#475569">两组数值明显重叠；不能因为 B 的一次最远距离更大就断定 B 更好。</text>
+</svg>

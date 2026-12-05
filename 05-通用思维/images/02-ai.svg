@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>核查 AI 生成的历史说法</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="268" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">核查 AI 生成的历史说法</text>
+<text x="32" y="66" font-size="15" fill="#64748B">假设 AI 提供一段历史介绍并列出看似专业的引用</text>
+<path d="M196 156 H225" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M385 156 H414" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M574 156 H603" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="115" width="160" height="82" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="116" y="153" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">提取主张</text>
+<text x="116" y="173" font-size="13" text-anchor="middle" fill="#1F2937">人物、时间、事件</text>
+<rect x="225" y="115" width="160" height="82" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="305" y="153" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">核查引用</text>
+<text x="305" y="173" font-size="13" text-anchor="middle" fill="#1F2937">原文是否存在</text>
+<rect x="414" y="115" width="160" height="82" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="494" y="153" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">独立核实</text>
+<text x="494" y="173" font-size="13" text-anchor="middle" fill="#1F2937">可靠史料、出处</text>
+<rect x="603" y="115" width="160" height="82" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="683" y="153" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">形成判断</text>
+<text x="683" y="173" font-size="13" text-anchor="middle" fill="#1F2937">确认或保留</text>
+<text x="32" y="254" font-size="14" fill="#475569">表达流畅不等于准确；找不到依据时，不把主张当成已证实事实。</text>
+</svg>

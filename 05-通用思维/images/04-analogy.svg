@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>类比迁移：借用机制而非照搬外形</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="368" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">类比迁移：借用机制而非照搬外形</text>
+<text x="32" y="66" font-size="15" fill="#64748B">示例：借用餐厅菜单的组织方式设计图书推荐卡</text>
+<path d="M256 147 H290" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M510 147 H544" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M654 192 V218 H400 V245" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="102" width="220" height="90" rx="9" fill="#F4F6F9" stroke="#64748B" stroke-width="1.3"/>
+<text x="146" y="144" font-size="16" text-anchor="middle" font-weight="600" fill="#64748B">原有经验</text>
+<text x="146" y="164" font-size="13" text-anchor="middle" fill="#1F2937">菜单帮助快速选择</text>
+<rect x="290" y="102" width="220" height="90" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="400" y="144" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">提炼有效机制</text>
+<text x="400" y="164" font-size="13" text-anchor="middle" fill="#1F2937">分类、简短介绍、提示</text>
+<rect x="544" y="102" width="220" height="90" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="654" y="144" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">迁移到新场景</text>
+<text x="654" y="164" font-size="13" text-anchor="middle" fill="#1F2937">书籍主题与推荐理由</text>
+<rect x="170" y="245" width="460" height="65" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="400" y="274.5" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">检查差异</text>
+<text x="400" y="294.5" font-size="13" text-anchor="middle" fill="#1F2937">不能把食物价格直接当作书籍价值</text>
+<text x="32" y="354" font-size="14" fill="#475569">类比可以产生新想法，但相似之处不保证新方案一定适用。</text>
+</svg>

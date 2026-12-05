@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="355" viewBox="0 0 800 355" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>相关不等于因果</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="353" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">相关不等于因果</text>
+<text x="32" y="66" font-size="15" fill="#64748B">假设观察：炎热天气中冰饮销量与游泳人数同时增加</text>
+<path d="M400 160 V185 H211 V220" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M400 185 H589 V220" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="270" y="90" width="260" height="70" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="400" y="122" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">天气炎热</text>
+<text x="400" y="142" font-size="13" text-anchor="middle" fill="#1F2937">共同影响因素</text>
+<rect x="36" y="220" width="350" height="78" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="211" y="256" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">冰饮销量增加</text>
+<text x="211" y="276" font-size="13" text-anchor="middle" fill="#1F2937">观察到的变化 A</text>
+<rect x="414" y="220" width="350" height="78" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="589" y="256" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">游泳人数增加</text>
+<text x="589" y="276" font-size="13" text-anchor="middle" fill="#1F2937">观察到的变化 B</text>
+<text x="32" y="339" font-size="14" fill="#475569">共同变化不证明 A 导致 B；天气可能同时影响两者，也需证据检验。</text>
+</svg>

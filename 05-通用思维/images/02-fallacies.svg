@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>常见推理错误：找出论证缺口</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="348" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">常见推理错误：找出论证缺口</text>
+<text x="32" y="66" font-size="15" fill="#64748B">先理解对方在说什么，再指出证据与结论的差距</text>
+<rect x="36" y="100" width="350" height="72" rx="9" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.3"/>
+<text x="211" y="133" font-size="16" text-anchor="middle" font-weight="600" fill="#C2412D">以偏概全</text>
+<text x="211" y="153" font-size="13" text-anchor="middle" fill="#1F2937">几个成功个例 → 人人有效</text>
+<rect x="414" y="100" width="350" height="72" rx="9" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.3"/>
+<text x="589" y="133" font-size="16" text-anchor="middle" font-weight="600" fill="#C2412D">先后即因果</text>
+<text x="589" y="153" font-size="13" text-anchor="middle" fill="#1F2937">先有 A → A 必然导致 B</text>
+<rect x="36" y="220" width="350" height="75" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="211" y="254.5" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">虚假二选一</text>
+<text x="211" y="274.5" font-size="13" text-anchor="middle" fill="#1F2937">不赞成甲 → 必须赞成乙</text>
+<rect x="414" y="220" width="350" height="75" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="589" y="254.5" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">人身攻击</text>
+<text x="589" y="274.5" font-size="13" text-anchor="middle" fill="#1F2937">说话者有缺点 → 观点必错</text>
+<text x="32" y="334" font-size="14" fill="#475569">指出推理为何不成立比背诵谬误名称更重要。</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>证据质量：材料多不一定可信</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="348" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">证据质量：材料多不一定可信</text>
+<text x="32" y="66" font-size="15" fill="#64748B">检查来源、相关性、充分性、独立性</text>
+<rect x="36" y="100" width="350" height="72" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="211" y="133" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">来源是否可靠？</text>
+<text x="211" y="153" font-size="13" text-anchor="middle" fill="#1F2937">能找到原始记录和发布者吗？</text>
+<rect x="414" y="100" width="350" height="72" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="589" y="133" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">是否真正相关？</text>
+<text x="589" y="153" font-size="13" text-anchor="middle" fill="#1F2937">能回答当前主张吗？</text>
+<rect x="36" y="220" width="350" height="75" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="211" y="254.5" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">是否足够充分？</text>
+<text x="211" y="274.5" font-size="13" text-anchor="middle" fill="#1F2937">遗漏其他情况或反面材料吗？</text>
+<rect x="414" y="220" width="350" height="75" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="589" y="254.5" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">是否独立印证？</text>
+<text x="589" y="274.5" font-size="13" text-anchor="middle" fill="#1F2937">多次转述是否来自同一源头？</text>
+<text x="32" y="334" font-size="14" fill="#475569">证据没有固定的数量门槛；还需要核查时间和适用背景。</text>
+</svg>
