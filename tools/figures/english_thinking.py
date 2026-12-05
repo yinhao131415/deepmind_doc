@@ -24,7 +24,7 @@ def svg(o):
     a.append("</svg>")
     return "\n".join(a)+"\n"
 if __name__=="__main__":
-    out=Path(__file__).resolve().parents[2]/"06-英语思维"/"images"
+    out=Path(__file__).resolve().parents[2]/"02-学科思维/英语"/"images"
     out.mkdir(parents=True,exist_ok=True)
     for o in DATA:
         (out/(o["name"]+".svg")).write_text(svg(o),encoding="utf-8")

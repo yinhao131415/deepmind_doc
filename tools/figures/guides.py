@@ -7,7 +7,7 @@ import figlib
 from figlib import Fig, T, INK, MUTED, W, ask
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-figlib.set_out(os.path.join(ROOT, "02-数学思维", "images"))
+figlib.set_out(os.path.join(ROOT, "02-学科思维/数学", "images"))
 
 G = [
     ("01", "抽象思维", "把看起来不一样的东西，找出“其实是同一回事”，再用式子说清楚",

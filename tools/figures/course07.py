@@ -9,7 +9,7 @@ from figlib import Fig, T, INK, MUTED, LINE, W
 from figlib import ask, circle, box, line, axis_x
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-figlib.set_out(os.path.join(ROOT, "02-数学思维", "images"))
+figlib.set_out(os.path.join(ROOT, "02-学科思维/数学", "images"))
 
 
 class Plot:

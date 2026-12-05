@@ -16,7 +16,7 @@ def render(d):
     a.extend(['<path d="M378 107 H418 M411 102 L418 107 L411 112 M595 142 V155 H205 V174 M200 167 L205 174 L210 167 M378 209 H418 M411 204 L418 209 L411 214" fill="none" stroke="#94A3B8" stroke-width="2"/>','<text x="32" y="279" font-size="14" fill="#475569">按实际障碍调用；根据反馈调整，不是固定学习任务。</text>',"</svg>"])
     return "\n".join(a)+"\n"
 if __name__=="__main__":
-    out=Path(__file__).resolve().parents[2]/"07-通用学习方法"/"images"
+    out=Path(__file__).resolve().parents[2]/"03-通用学习方法"/"images"
     out.mkdir(parents=True,exist_ok=True)
     for d in DATA:
         (out/(d["name"]+".svg")).write_text(render(d),encoding="utf-8")
