@@ -139,7 +139,7 @@ D1 解释与复现；D2 独立选择方法、多步骤；D3 陌生情境、多�
 
 ![双向学习路径](images/双向学习路径.svg)
 
-每个思维任务标注前置知识、主训练思维、阶段、难度和达标证据；需要补学时链接 [Knowledge 数学导航](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/数学/00-学习导航.md)，不重复建设教材。跨仓库关联规则见 [数学知识与思维融合机制](https://github.com/yinhao131415/knowledge_doc/blob/main/00-顶层设计/README.md#43-知识与思维映射)。
+每个思维任务标注前置知识、主训练思维、阶段、难度和达标证据；需要补学时链接 [Knowledge 数学导航](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/数学/00-学习导航.md)，不重复建设教材。跨仓库关联规则见 [数学知识与思维融合机制](https://github.com/yinhao131415/knowledge_doc/blob/main/00-顶层设计/README.md#43-知识与思维映射)。
 
 ## 六、课程与训练：如何落实能力模型
 

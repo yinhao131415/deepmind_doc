@@ -32,9 +32,9 @@
 
 | Knowledge 知识点  | 卡点的数学结构                        | DeepMind 阶段                                                                                                           | 回到 Knowledge 检验                                                                                                                                                                                                                     | 状态  |
 | -------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| 有理数：绝对值多值与附加条件 | 一个条件给出多个候选值，另一个条件要筛选；漏情况或不回查条件 | [逻辑推理 L5 分类讨论](../02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证)；[逻辑推理 L4 检查是否满足条件](../02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法) | [A2 绝对值分类讨论](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/数学/综合应用专题/01-数与式难题.md#m7-tx-a2-绝对值分类讨论)                                                                                                                      | 待验证 |
-| 线段与角：无图多解      | 点或射线的位置有几种可能，需要不重不漏地列出并逐一画图    | [逻辑推理 L5 分类讨论](../02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证)；[数形结合 L3 线段图](../02-学科思维/数学/03-数形结合.md#l3-独立应用独立使用线段图)         | [D2 线段无图多解](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/数学/综合应用专题/04-线段与角难题.md#m7-tx-d2-线段无图多解)；学校讲完角平分线后做 [D4](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/数学/综合应用专题/04-线段与角难题.md#m7-tx-d4-角的多解与双角平分线) | 待验证 |
-| 一元一次方程：解完检验    | 求出的结果要代回原方程（原条件）核对，而不是代回变形后的式子 | [逆向思维 L1 倒序撤销与代回检验](../02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算)                                                              | [去分母与分数方程](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/数学/一元一次方程/一元一次方程.md#去分母与分数方程)、[综合求解与纠错](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/数学/一元一次方程/一元一次方程.md#综合求解与纠错)           | 待验证 |
+| 有理数：绝对值多值与附加条件 | 一个条件给出多个候选值，另一个条件要筛选；漏情况或不回查条件 | [逻辑推理 L5 分类讨论](../02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证)；[逻辑推理 L4 检查是否满足条件](../02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法) | [A2 绝对值分类讨论](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/数学/综合应用专题/01-数与式难题.md#m7-tx-a2-绝对值分类讨论)                                                                                                                      | 待验证 |
+| 线段与角：无图多解      | 点或射线的位置有几种可能，需要不重不漏地列出并逐一画图    | [逻辑推理 L5 分类讨论](../02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证)；[数形结合 L3 线段图](../02-学科思维/数学/03-数形结合.md#l3-独立应用独立使用线段图)         | [D2 线段无图多解](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/数学/综合应用专题/04-线段与角难题.md#m7-tx-d2-线段无图多解)；学校讲完角平分线后做 [D4](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/数学/综合应用专题/04-线段与角难题.md#m7-tx-d4-角的多解与双角平分线) | 待验证 |
+| 一元一次方程：解完检验    | 求出的结果要代回原方程（原条件）核对，而不是代回变形后的式子 | [逆向思维 L1 倒序撤销与代回检验](../02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算)                                                              | [去分母与分数方程](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/数学/一元一次方程/一元一次方程.md#去分母与分数方程)、[综合求解与纠错](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/数学/一元一次方程/一元一次方程.md#综合求解与纠错)           | 待验证 |
 
 说明：
 
@@ -42,7 +42,7 @@
 - 前两行共用“分类讨论”：如果第一行验证有效，第二行重点看能否从数迁移到图形，这本身就是 L4 迁移的证据。
 - **首轮优先验证前两行**，第一行按[首轮试用清单](首轮试用清单.md)操作；选择依据来自本地私有诊断中重复出现的失分结构；具体成绩和作答记录只保存在私有档案，不进入本仓库。
 
-**有理数评测已接入关联（2026-12-05，待验证）。** Knowledge 的有理数快速诊断中，15 个题位关联到本仓库的思维阶段：反例类边界题 → 逻辑推理 L4；逆向求值题 → 逻辑推理 L5 或逆向思维 L1；6 道选做挑战 → 逆向思维 L2/L3、数形结合 L2/L3、抽象思维 L3、整体与分解 L5。孩子核对后没做对时，插件结果页直接提示对应课程。完整对应表由 Knowledge 维护，见[有理数评测矩阵第 12 节](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/数学/有理数/有理数-评测矩阵.md#12-与-deepmind-思维方法的关联2026-12-05待验证)；本页第一行（绝对值）的首轮试用就走这条路径。验证方法不变：学完对应阶段后，回 Knowledge 做未见过的 B 题，并在适当间隔后复测。
+**有理数评测已接入关联（2026-12-05，待验证）。** Knowledge 的有理数快速诊断中，15 个题位关联到本仓库的思维阶段：反例类边界题 → 逻辑推理 L4；逆向求值题 → 逻辑推理 L5 或逆向思维 L1；6 道选做挑战 → 逆向思维 L2/L3、数形结合 L2/L3、抽象思维 L3、整体与分解 L5。孩子核对后没做对时，插件结果页直接提示对应课程。完整对应表由 Knowledge 维护，见[有理数评测矩阵第 12 节](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/数学/有理数/有理数-评测矩阵.md#12-与-deepmind-思维方法的关联2026-12-05待验证)；本页第一行（绝对值）的首轮试用就走这条路径。验证方法不变：学完对应阶段后，回 Knowledge 做未见过的 B 题，并在适当间隔后复测。
 
 ## 方法选择的实际观察
 
@@ -118,17 +118,17 @@
 
 | Knowledge 已有单元主题 | 建议调用的英语思维 |
 |---|---|
-| [U1 认识新同学](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/01-U1-You-and-Me-认识新同学.md) | 语义与语境、语言表达 |
-| [U2 介绍家人](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/02-U2-Were-Family-介绍家人.md) | 语言结构、语言表达 |
-| [U3 校园导览](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/03-U3-My-School-校园导览.md) | 语言结构、语义与语境 |
-| [U4 课程选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/04-U4-My-Favourite-Subject-课程选择.md) | 语篇与逻辑、表达与交际 |
-| [U5 社团选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/05-U5-Fun-Clubs-社团选择.md) | 语义与语境、语篇与逻辑、交际 |
-| [U6 作息安排](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/06-U6-A-Day-in-the-Life-作息安排.md) | 语言结构、规律归纳、语篇 |
-| [U7 生日计划](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/七上单元/07-U7-Happy-Birthday-生日计划.md) | 语境、交际 |
+| [U1 认识新同学](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/七上单元/01-U1-You-and-Me-认识新同学.md) | 语义与语境、语言表达 |
+| [U2 介绍家人](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/七上单元/02-U2-Were-Family-介绍家人.md) | 语言结构、语言表达 |
+| [U3 校园导览](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/七上单元/03-U3-My-School-校园导览.md) | 语言结构、语义与语境 |
+| [U4 课程选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/七上单元/04-U4-My-Favourite-Subject-课程选择.md) | 语篇与逻辑、表达与交际 |
+| [U5 社团选择](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/七上单元/05-U5-Fun-Clubs-社团选择.md) | 语义与语境、语篇与逻辑、交际 |
+| [U6 作息安排](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/七上单元/06-U6-A-Day-in-the-Life-作息安排.md) | 语言结构、规律归纳、语篇 |
+| [U7 生日计划](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/七上单元/07-U7-Happy-Birthday-生日计划.md) | 语境、交际 |
 
 上表沿用 Knowledge 已有七上单元主题，不是重新核实学校用书；具体版本和进度以课本为准。
 
-英语思维各课提到的知识补学，当前对应 Knowledge 七年级英语：[单元学习路线](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/00-七上单元学习路线.md) · [词汇与短语](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/01-单词与短语记忆.md) · [常用句型](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/08-常用句型与疑问词.md) · [一般现在时](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/一般现在时/一般现在时.md) · [阅读理解](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/09-阅读理解.md) · [英语作文](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级/英语/10-英语作文.md)。
+英语思维各课提到的知识补学，当前对应 Knowledge 七年级英语：[单元学习路线](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/00-七上单元学习路线.md) · [词汇与短语](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/01-单词与短语记忆.md) · [常用句型](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/08-常用句型与疑问词.md) · [一般现在时](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/一般现在时/一般现在时.md) · [阅读理解](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/09-阅读理解.md) · [英语作文](https://github.com/yinhao131415/knowledge_doc/blob/main/七年级上/英语/10-英语作文.md)。
 
 当前关联均为教学建议，尚未通过真实学习验证。优先使用正在学习的材料，区分词汇语法缺口与语言理解、组织、表达、迁移障碍；按需调用方法，再回原材料与新材料观察独立应用。具体知识点与评测关联由 Knowledge 维护，不重复建设。
 
