@@ -40,6 +40,28 @@ def angle_label(f, cx, cy, a1, a2, s, tone="blue", r=62, arc=26):
     f.text(lx, ly + 5, s, 15, T[tone][0], bold=True)
 
 
+# ---------------- 核心图 ----------------
+f = Fig("02-核心", W, 0, "逻辑推理：每一步都有依据", "从条件出发一步步推到结论；说法要先经得起反例检验")
+chain(f, 96, ["条件（已知）", "中间结论", "结论"], ["依据", "依据"], gap=120, h=52,
+      tones=["blue", "slate", "green"])
+y0, ph = 176, 176
+pw = (W - 64 - 16) / 2
+f.rect(32, y0, pw, ph, "slate")
+f.pill(46, y0 + 20, "方向不能随便反", "blue", 12, solid=True)
+ellipse(f, 32 + pw / 2, y0 + 92, 150, 46, "blue")
+ellipse(f, 32 + pw / 2 + 60, y0 + 98, 58, 28, "purple", fill="#F2EEFBdd")
+f.text(32 + pw / 2 - 80, y0 + 97, "长方形", 14, T["blue"][0], bold=True)
+f.text(32 + pw / 2 + 60, y0 + 103, "正方形", 13, T["purple"][0], bold=True)
+f.text(32 + pw / 2, y0 + ph - 14, "正方形 → 长方形 成立；反过来不一定", 12, MUTED)
+x1 = 32 + pw + 16
+f.rect(x1, y0, pw, ph, "red")
+f.pill(x1 + 14, y0 + 20, "一个反例就能推翻", "red", 12, solid=True)
+for j, s in enumerate(["说法：“所有……都……”", "找一个满足全部条件、", "结论却不成立的例子", "→ 说法被推翻"]):
+    f.text(x1 + 24, y0 + 60 + j * 24, s, 14, INK, "start", maxw=pw - 40)
+f.text(x1 + 24, y0 + ph - 14, "反过来，例子再多也不等于证明", 12, MUTED, "start")
+ask(f, y0 + ph + 24, "每一步的依据写出来了吗？反例满足题目的全部条件吗？", tag="检查")
+f.save()
+
 # ---------------- L1 ----------------
 # ---------------- L2 ----------------
 f = Fig("02-L2-题", W, 0, "几个例子能说明“所有”吗", "下面三个例子都对；要说明的是“任意两个偶数”")

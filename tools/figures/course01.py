@@ -5,7 +5,7 @@
 import os
 import figlib
 from figlib import Fig, T, INK, MUTED, LINE, W
-from figlib import ask, circle, box, line
+from figlib import ask, circle, box, line, chain
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 figlib.set_out(os.path.join(ROOT, "02-数学思维", "images"))
@@ -58,6 +58,33 @@ def table(f, X, Y, rows, cw, ch=34, first=110, tones=None):
                 f.rect(x, Y + r * ch, w_, ch, "slate", rx=0, fill="#FFFFFF")
             f.text(x + w_ / 2, Y + r * ch + ch / 2 + 5, s_, 13, INK, bold=(c == 0))
 
+
+# ---------------- 核心图 ----------------
+f = Fig("01-核心", W, 0, "抽象思维：留下结构，用符号说清", "先看目的再取舍；写成式子以后，换一个例子检验")
+chain(f, 96, ["看目的", "留下有关的", "用符号表示", "换例子检验"], ["", "", ""], gap=48, h=48, size=15,
+      tones=["slate", "blue", "purple", "green"])
+y0, ch, cw = 172, 134, 150
+for i, (nm, kind, tone, drop) in enumerate([("排队", "dot", "blue", "衣服颜色：不管"),
+                                             ("地砖", "sq", "amber", "花纹：不管"),
+                                             ("座位", "seat", "green", "桌椅样式：不管")]):
+    x0 = 32 + i * (cw + 12)
+    f.rect(x0, y0, cw, ch, "slate")
+    f.text(x0 + cw / 2, y0 + 24, nm, 14, INK, bold=True)
+    gx, gy, d = x0 + cw / 2 - 1.5 * 22, y0 + 44, 22
+    for r in range(3):
+        for c in range(4):
+            cx, cy = gx + c * d, gy + r * d
+            if kind == "dot":
+                circle(f, cx, cy, 7, tone, solid=True)
+            elif kind == "sq":
+                box(f, cx - 9, cy - 9, 18, 18, tone, rx=2)
+            else:
+                box(f, cx - 8, cy - 6, 16, 12, tone, rx=4)
+    f.text(x0 + cw / 2, y0 + ch - 12, drop, 12, MUTED)
+f.arrow(32 + 3 * cw + 2 * 12 + 6, y0 + ch / 2, 566 - 6, y0 + ch / 2)
+f.card(566, y0, W - 32 - 566, ch, "purple", ["都是 3 行，每行 4 个", "总数 = 行数 × 每行个数"], head="同一个结构", size=13, pad=10)
+ask(f, y0 + ch + 24, "几个例子对上不等于规律成立；目的变了，要留下的特征也会变。", tag="提醒")
+f.save()
 
 # ---------------- L1 ----------------
 # ---------------- L2 ----------------

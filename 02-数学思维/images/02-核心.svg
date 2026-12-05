@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 444" width="800" height="444" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>逻辑推理：每一步都有依据</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="443" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">逻辑推理：每一步都有依据</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">从条件出发一步步推到结论；说法要先经得起反例检验</text>
+<rect x="32.0" y="96.0" width="165.3" height="52.0" rx="12" fill="#EEF3FC" stroke="#C9D8F5" stroke-width="1.5"/>
+<text x="114.7" y="127.8" font-size="16" fill="#1F2937" text-anchor="middle">条件（已知）</text>
+<line x1="203.3" y1="122.0" x2="311.3" y2="122.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="239.3" y="98.2" width="36.0" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="257.3" y="112.7" font-size="13" fill="#1F2937" text-anchor="middle">依据</text>
+<rect x="317.3" y="96.0" width="165.3" height="52.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<text x="400.0" y="127.8" font-size="16" fill="#1F2937" text-anchor="middle">中间结论</text>
+<line x1="488.7" y1="122.0" x2="596.7" y2="122.0" stroke="#94A3B8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="524.7" y="98.2" width="36.0" height="19.5" rx="4" fill="#FFFFFF"/>
+<text x="542.7" y="112.7" font-size="13" fill="#1F2937" text-anchor="middle">依据</text>
+<rect x="602.7" y="96.0" width="165.3" height="52.0" rx="12" fill="#EAF6EF" stroke="#BFE3CF" stroke-width="1.5"/>
+<text x="685.3" y="127.8" font-size="16" fill="#1F2937" text-anchor="middle">结论</text>
+<rect x="32.0" y="176.0" width="360.0" height="176.0" rx="12" fill="#F4F6F9" stroke="#DCE1E8" stroke-width="1.5"/>
+<rect x="46.0" y="185.0" width="100.0" height="22" rx="11.0" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1"/>
+<text x="96.0" y="200.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">方向不能随便反</text>
+<ellipse cx="212.0" cy="268" rx="150" ry="46" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.5"/>
+<ellipse cx="272.0" cy="274" rx="58" ry="28" fill="#F2EEFBdd" stroke="#6B4FBF" stroke-width="1.5"/>
+<text x="132.0" y="273.0" font-size="14" fill="#2F5FC4" text-anchor="middle" font-weight="600">长方形</text>
+<text x="272.0" y="279.0" font-size="13" fill="#6B4FBF" text-anchor="middle" font-weight="600">正方形</text>
+<text x="212.0" y="338.0" font-size="12" fill="#6B7280" text-anchor="middle">正方形 → 长方形 成立；反过来不一定</text>
+<rect x="408.0" y="176.0" width="360.0" height="176.0" rx="12" fill="#FCEDEA" stroke="#F3C9C0" stroke-width="1.5"/>
+<rect x="422.0" y="185.0" width="112.0" height="22" rx="11.0" fill="#C2412D" stroke="#C2412D" stroke-width="1"/>
+<text x="478.0" y="200.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">一个反例就能推翻</text>
+<text x="432.0" y="236.0" font-size="14" fill="#1F2937" text-anchor="start">说法：“所有……都……”</text>
+<text x="432.0" y="260.0" font-size="14" fill="#1F2937" text-anchor="start">找一个满足全部条件、</text>
+<text x="432.0" y="284.0" font-size="14" fill="#1F2937" text-anchor="start">结论却不成立的例子</text>
+<text x="432.0" y="308.0" font-size="14" fill="#1F2937" text-anchor="start">→ 说法被推翻</text>
+<text x="432.0" y="338.0" font-size="12" fill="#6B7280" text-anchor="start">反过来，例子再多也不等于证明</text>
+<rect x="32.0" y="376.0" width="736.0" height="44.0" rx="12" fill="#FBF3E4" stroke="#F0D9AE" stroke-width="1.5"/>
+<rect x="46.0" y="387.0" width="40.0" height="22" rx="11.0" fill="#B26F12" stroke="#B26F12" stroke-width="1"/>
+<text x="66.0" y="402.3" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="600">检查</text>
+<text x="98.0" y="403.0" font-size="14" fill="#1F2937" text-anchor="start">每一步的依据写出来了吗？反例满足题目的全部条件吗？</text>
+</svg>
