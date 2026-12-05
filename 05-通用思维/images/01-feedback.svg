@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两类反馈：强化变化与抵消变化</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="368" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">两类反馈：强化变化与抵消变化</text>
+<text x="32" y="66" font-size="15" fill="#64748B">正负指环路的作用方向，不表示好坏</text>
+<path d="M150 178 V245" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="175" y="216" font-size="13" text-anchor="middle" fill="#475569" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">+ </text>
+<path d="M40 279 H22 V144 H40" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="30" y="210" font-size="13" text-anchor="middle" fill="#475569" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">+</text>
+<path d="M605 178 V245" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="632" y="215" font-size="13" text-anchor="middle" fill="#475569" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">+</text>
+<path d="M760 279 H780 V144 H760" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="775" y="210" font-size="13" text-anchor="middle" fill="#475569" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">−</text>
+<rect x="40" y="110" width="220" height="68" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="150" y="141" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">书架混乱增加</text>
+<text x="150" y="161" font-size="13" text-anchor="middle" fill="#1F2937">归还位置更难辨认</text>
+<rect x="40" y="245" width="220" height="68" rx="9" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.3"/>
+<text x="150" y="276" font-size="16" text-anchor="middle" font-weight="600" fill="#C2412D">放错位置的书增加</text>
+<text x="150" y="296" font-size="13" text-anchor="middle" fill="#1F2937">进一步增加混乱</text>
+<rect x="450" y="110" width="310" height="68" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="605" y="141" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">实际温度低于目标</text>
+<text x="605" y="161" font-size="13" text-anchor="middle" fill="#1F2937">温差增大</text>
+<rect x="450" y="245" width="310" height="68" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="605" y="276" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">加热作用增强</text>
+<text x="605" y="296" font-size="13" text-anchor="middle" fill="#1F2937">实际温度上升，温差缩小</text>
+<text x="32" y="354" font-size="14" fill="#475569">左：强化反馈；右：调节反馈（假设温控装置正常且能力足够）。</text>
+</svg>

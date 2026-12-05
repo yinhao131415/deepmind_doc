@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>交通拥堵：道路扩容可能带来新变化</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="378" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">交通拥堵：道路扩容可能带来新变化</text>
+<text x="32" y="66" font-size="15" fill="#64748B">简化假设模型；现实结果取决于出行需求、公交与路网条件</text>
+<path d="M256 143 H290" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M510 143 H544" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M654 178 V215 H510 V280" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M290 280 H146 V178" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="215" y="235" font-size="13" text-anchor="middle" fill="#475569" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">同时评估整体出行</text>
+<rect x="36" y="108" width="220" height="70" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="146" y="140" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">增加道路容量</text>
+<text x="146" y="160" font-size="13" text-anchor="middle" fill="#1F2937">短期通行可能改善</text>
+<rect x="290" y="108" width="220" height="70" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="400" y="140" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">开车吸引力增加</text>
+<text x="400" y="160" font-size="13" text-anchor="middle" fill="#1F2937">部分出行方式改变</text>
+<rect x="544" y="108" width="220" height="70" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="654" y="140" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">车辆需求增加</text>
+<text x="654" y="160" font-size="13" text-anchor="middle" fill="#1F2937">道路可能再次拥堵</text>
+<rect x="290" y="245" width="220" height="70" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="400" y="277" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">其他干预方式</text>
+<text x="400" y="297" font-size="13" text-anchor="middle" fill="#1F2937">公交、错峰、步行条件</text>
+<text x="32" y="364" font-size="14" fill="#475569">不要预设扩容必然失败；比较不同方案的时间、成本、安全与公平。</text>
+</svg>
