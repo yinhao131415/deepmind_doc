@@ -286,22 +286,6 @@ f.text(560, 290, "例：2×2×2 → n×n×n 共几根？", 13, INK)
 ask(f, 314, "逐个方格相加会重复；能不能按方向分类来数？")
 f.save()
 
-f = Fig("进阶-02-题", W, 0, "去掉两个对角格的棋盘", "能否用 31 块 1×2 骨牌不重叠地完整覆盖？")
-c, X, Y = 26, 70, 92
-for r in range(8):
-    for k in range(8):
-        removed = (r, k) in [(0, 0), (7, 7)]
-        f.rect(X + k * c, Y + r * c, c, c, "slate", rx=0, fill="#F1F5F9" if removed else "#FFFFFF")
-        if removed:
-            f.text(X + k * c + c / 2, Y + r * c + c / 2 + 6, "×", 17, T["red"][0], bold=True)
-box(f, 380, 150, 2 * c, c, "amber", rx=4)
-line(f, 380 + c, 150, 380 + c, 150 + c, T["amber"][0], 1.2)
-f.text(380 + c, 200, "一块骨牌盖住相邻两格", 12, MUTED)
-f.card(520, 100, 248, 100, "slate", ["8×8 棋盘去掉两个对角格", "剩 62 格", "骨牌 31 块"], size=14)
-f.card(520, 214, 248, 86, "red", ["格数刚好够，", "就一定能覆盖吗？"], size=14)
-ask(f, 318, "每块骨牌放下去时，盖住的两格有什么共同规律？")
-f.save()
-
 f = Fig("进阶-03-题", W, 0, "24 米围栏围长方形", "左：四边都围；右：借一面足够长的墙，只围三边")
 box(f, 80, 110, 200, 120, "green", rx=2)
 f.text(180, 102, "长 a", 13, INK)
@@ -608,21 +592,6 @@ cs, cw = flow(f, 96, [("① 先问", ["你理解了什么？", "卡在哪里？"
                       ("③ 拆小步", ["仍有困难时", "拆成小问题"], "amber"), ("④ 学生解释", ["说出依据", "完成一道变式"], "green")],
              h=96)
 ask(f, 216, "每次提示都记入“提示次数”，用于判断掌握等级。", tag="记录")
-f.save()
-
-out("04-实施路线")
-f = Fig("三年路线", W, 0, "初中三年：载体与重点阶段", "每周 2 次，每次 20–30 分钟；按真实掌握情况调整")
-steps = [("七年级", "代数、方阵、数轴", "L1–L3", "blue"), ("八年级", "几何和函数", "强化 L4", "green"),
-         ("九年级", "综合建模", "探索 L5–L6", "purple")]
-sw_ = (W - 64 - 2 * 16) / 3
-for i, (g, c_, l, tone) in enumerate(steps):
-    x = 32 + i * (sw_ + 16)
-    y = 196 - i * 48
-    f.rect(x, y, sw_, 300 - y, tone)
-    f.text(x + sw_ / 2, y + 32, g, 17, T[tone][0], bold=True)
-    f.text(x + sw_ / 2, y + 58, c_, 14, INK)
-    f.pill(x + sw_ / 2, y + 88, l, tone, 13, anchor="middle", solid=True)
-f.h = 300 + 28
 f.save()
 
 print("done")
