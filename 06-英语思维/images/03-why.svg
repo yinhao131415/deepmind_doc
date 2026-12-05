@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>规则不是无条件公式</title>
+<rect x="1" y="1" width="798" height="258" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="42" font-size="22" font-weight="700" fill="#1F2937">规则不是无条件公式</text>
+<rect x="32" y="85" width="346" height="56" rx="8" fill="#FCEDEA" stroke="#C2412D"/>
+<text x="205" y="119" text-anchor="middle" font-size="16" fill="#C2412D">只背一个例句</text>
+<path d="M378 113 H419 m-7 -5 l7 5 -7 5" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="422" y="85" width="346" height="56" rx="8" fill="#FCEDEA" stroke="#C2412D"/>
+<text x="595" y="119" text-anchor="middle" font-size="16" fill="#C2412D">换情境容易出错</text>
+<rect x="32" y="155" width="346" height="56" rx="8" fill="#EAF6EF" stroke="#23845A"/>
+<text x="205" y="189" text-anchor="middle" font-size="16" fill="#23845A">理解条件</text>
+<path d="M378 183 H419 m-7 -5 l7 5 -7 5" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="422" y="155" width="346" height="56" rx="8" fill="#EAF6EF" stroke="#23845A"/>
+<text x="595" y="189" text-anchor="middle" font-size="16" fill="#23845A">检查例外</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>表达是为了让人理解</title>
+<rect x="1" y="1" width="798" height="258" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="42" font-size="22" font-weight="700" fill="#1F2937">表达是为了让人理解</text>
+<rect x="32" y="105" width="166" height="56" rx="8" fill="#EEF3FC" stroke="#2F5FC4"/>
+<text x="115" y="139" text-anchor="middle" font-size="16" fill="#2F5FC4">交际目的</text>
+<path d="M198 133 H219 m-7 -5 l7 5 -7 5" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="222" y="105" width="166" height="56" rx="8" fill="#F2EEFB" stroke="#6B4FBF"/>
+<text x="305" y="139" text-anchor="middle" font-size="16" fill="#6B4FBF">选择信息</text>
+<path d="M388 133 H409 m-7 -5 l7 5 -7 5" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="412" y="105" width="166" height="56" rx="8" fill="#FBF3E4" stroke="#B26F12"/>
+<text x="495" y="139" text-anchor="middle" font-size="16" fill="#B26F12">组织语言</text>
+<path d="M578 133 H599 m-7 -5 l7 5 -7 5" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="602" y="105" width="166" height="56" rx="8" fill="#EAF6EF" stroke="#23845A"/>
+<text x="685" y="139" text-anchor="middle" font-size="16" fill="#23845A">对方反馈</text>
+</svg>
