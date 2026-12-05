@@ -2,6 +2,10 @@
 
 通用思维用于理解复杂事物、判断信息与证据、探索原因和改进方案。它不局限于数学，也不替代学科知识。
 
+## 学习方式
+
+每篇独立介绍以 What（本质与原理）、Why（价值与机制）、How（方法与应用）为主线；原理、价值对照、操作方法和案例分别配原创 SVG。先理解，再按真实需要选择应用，不要求顺序学习或完成所有任务。
+
 ## 核心能力
 
 | 能力 | 解决的问题 | 使用方法 | 边界 |
@@ -59,5 +63,19 @@
 | 元认知思维 | 观察自身理解与策略、主动调整和反思，贯穿自主学习过程 |
 
 上述能力暂不独立建课；只有出现现有五项无法充分覆盖的实际培养需求时再考虑拆分。具体数学方法见[数学思维](../02-数学思维/README.md)，实际任务中的证据记录见[学习与测评](../03-学习与测评/README.md)。
+
+## 建设参考
+
+以下资料用于建设者理解组织方式及方法，不是学生必读材料；课程图文为原创适龄改写，不照搬成人管理案例。
+
+| 项目 | 借鉴方向 |
+|---|---|
+| [Systems Thinking for All](https://github.com/dmccreary/systems-thinking) | 系统关系、反馈与动态变化 |
+| [Minerva Mental Models](https://github.com/heedongcho-xyz/mental-models) | 跨学科认知能力与判断 |
+| [Awesome Mental Models](https://github.com/machinarii/awesome-mental-models) | 独立主题、使用场景和边界 |
+| [Open Middle School Science](https://github.com/middle-school-science/curriculum) | 适龄科学现象与探究素材 |
+| [Design Thinking Education](https://github.com/djeich/Design-Thinking-Education) | 需求、创意、原型与反馈 |
+| [Thinking Toolkit](https://github.com/ponomr/thinking-toolkit/blob/main/references/minto-pyramid.md) | 结构化表达与论据分层 |
+| [Mental Model Map](https://github.com/MackDing/mentalModelMap) | 中文可视化信息组织 |
 
 [返回首页](../README.md)

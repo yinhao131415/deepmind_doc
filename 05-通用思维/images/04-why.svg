@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>重新定义问题能打开新的路径</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="368" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">重新定义问题能打开新的路径</text>
+<text x="32" y="66" font-size="15" fill="#64748B">读书分享参与度不高：不要只优化旧形式</text>
+<path d="M211 170 V224" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M589 170 V224" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="105" width="350" height="65" rx="9" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.3"/>
+<text x="211" y="134.5" font-size="16" text-anchor="middle" font-weight="600" fill="#C2412D">固定旧方法</text>
+<text x="211" y="154.5" font-size="13" text-anchor="middle" fill="#1F2937">要求每个人讲得更久</text>
+<rect x="414" y="105" width="350" height="65" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="589" y="134.5" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">重新理解目标</text>
+<text x="589" y="154.5" font-size="13" text-anchor="middle" fill="#1F2937">让同学发现好书、愿意交流</text>
+<rect x="36" y="224" width="350" height="75" rx="9" fill="#FCEDEA" stroke="#C2412D" stroke-width="1.3"/>
+<text x="211" y="258.5" font-size="16" text-anchor="middle" font-weight="600" fill="#C2412D">可能偏离需求</text>
+<text x="211" y="278.5" font-size="13" text-anchor="middle" fill="#1F2937">时间更长不等于参与更多</text>
+<rect x="414" y="224" width="350" height="75" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="589" y="258.5" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">出现新选择</text>
+<text x="589" y="278.5" font-size="13" text-anchor="middle" fill="#1F2937">推荐卡、小组讨论、主题书架</text>
+<text x="32" y="354" font-size="14" fill="#475569">先弄清真正需要解决的事，再决定是否保留原来的做法。</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>读书分享可以有多种形式</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="418" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">读书分享可以有多种形式</text>
+<text x="32" y="66" font-size="15" fill="#64748B">同一个目标：让更多同学发现值得阅读的书</text>
+<path d="M400 154 V175 H150 V198" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M400 154 V198" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M400 175 H650 V198" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M150 274 V292 H350 V310" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M400 274 V310" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M650 274 V292 H450 V310" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="290" y="88" width="220" height="66" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="400" y="118" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">真正目标</text>
+<text x="400" y="138" font-size="13" text-anchor="middle" fill="#1F2937">发现好书、愿意交流</text>
+<rect x="40" y="198" width="220" height="76" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="150" y="233" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">推荐卡</text>
+<text x="150" y="253" font-size="13" text-anchor="middle" fill="#1F2937">便于快速浏览</text>
+<rect x="290" y="198" width="220" height="76" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="400" y="233" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">小组讨论</text>
+<text x="400" y="253" font-size="13" text-anchor="middle" fill="#1F2937">增加交流机会</text>
+<rect x="540" y="198" width="220" height="76" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="650" y="233" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">主题书架</text>
+<text x="650" y="253" font-size="13" text-anchor="middle" fill="#1F2937">按兴趣发现书籍</text>
+<rect x="240" y="310" width="320" height="58" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="400" y="336" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">小范围尝试</text>
+<text x="400" y="356" font-size="13" text-anchor="middle" fill="#1F2937">比较参与感与实际负担</text>
+<text x="32" y="404" font-size="14" fill="#475569">没有脱离目标的唯一最佳创意；根据反馈比较和改进。</text>
+</svg>

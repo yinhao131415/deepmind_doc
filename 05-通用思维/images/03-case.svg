@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>研究机翼形状与飞行距离</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="418" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">研究机翼形状与飞行距离</text>
+<text x="32" y="66" font-size="15" fill="#64748B">对照设计：除了研究因素，尽量保持其他条件一致</text>
+<path d="M214 185 V215" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M586 185 V215" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M400 280 V306" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="44" y="100" width="340" height="85" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="214" y="139.5" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">设计 A</text>
+<text x="214" y="159.5" font-size="13" text-anchor="middle" fill="#1F2937">机翼形状 A，多次试飞</text>
+<rect x="416" y="100" width="340" height="85" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="586" y="139.5" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">设计 B</text>
+<text x="586" y="159.5" font-size="13" text-anchor="middle" fill="#1F2937">机翼形状 B，多次试飞</text>
+<rect x="44" y="215" width="712" height="65" rx="9" fill="#F4F6F9" stroke="#64748B" stroke-width="1.3"/>
+<text x="400" y="244.5" font-size="16" text-anchor="middle" font-weight="600" fill="#64748B">共同条件</text>
+<text x="400" y="264.5" font-size="13" text-anchor="middle" fill="#1F2937">相同纸张、场地、投掷者；随机交替试飞</text>
+<rect x="240" y="306" width="320" height="56" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="400" y="331" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">记录全部距离</text>
+<text x="400" y="351" font-size="13" text-anchor="middle" fill="#1F2937">比较典型表现和波动</text>
+<text x="32" y="404" font-size="14" fill="#475569">不要只保留最远的一次；结果不明显也要如实报告。</text>
+</svg>

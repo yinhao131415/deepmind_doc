@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>怎样分析一个系统</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/></marker></defs>
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="39" font-size="21" font-weight="700" fill="#1F2937">怎样分析一个系统</text>
+<text x="32" y="66" font-size="15" fill="#64748B">从问题出发，按证据调整关系图</text>
+<path d="M192 165 H228" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M382 165 H418" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M572 165 H608" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M685 215 V270 H115 V215" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="400" y="261" font-size="13" text-anchor="middle" fill="#475569" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">新证据促使重新分析</text>
+<rect x="38" y="115" width="154" height="100" rx="9" fill="#EEF3FC" stroke="#2F5FC4" stroke-width="1.3"/>
+<text x="115" y="162" font-size="16" text-anchor="middle" font-weight="600" fill="#2F5FC4">界定目标</text>
+<text x="115" y="182" font-size="13" text-anchor="middle" fill="#1F2937">范围、时间</text>
+<rect x="228" y="115" width="154" height="100" rx="9" fill="#F2EEFB" stroke="#6B4FBF" stroke-width="1.3"/>
+<text x="305" y="162" font-size="16" text-anchor="middle" font-weight="600" fill="#6B4FBF">识别要素</text>
+<text x="305" y="182" font-size="13" text-anchor="middle" fill="#1F2937">相关状态</text>
+<rect x="418" y="115" width="154" height="100" rx="9" fill="#FBF3E4" stroke="#B26F12" stroke-width="1.3"/>
+<text x="495" y="162" font-size="16" text-anchor="middle" font-weight="600" fill="#B26F12">建立关系</text>
+<text x="495" y="182" font-size="13" text-anchor="middle" fill="#1F2937">方向、反馈</text>
+<rect x="608" y="115" width="154" height="100" rx="9" fill="#EAF6EF" stroke="#23845A" stroke-width="1.3"/>
+<text x="685" y="162" font-size="16" text-anchor="middle" font-weight="600" fill="#23845A">试行与观察</text>
+<text x="685" y="182" font-size="13" text-anchor="middle" fill="#1F2937">效果、副作用</text>
+<text x="32" y="324" font-size="14" fill="#475569">简单问题不必画复杂系统图；先验证关键关系。</text>
+</svg>
