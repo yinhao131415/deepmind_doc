@@ -453,7 +453,7 @@ vals = [(10 + x) * (100 - 5 * x) for x in range(11)]
 tones = ["green" if x == 5 else "slate" for x in range(11)]
 vbars(f, 70, 330, vals, [f"{10 + x}元" for x in range(11)], 0.8, 50, 14, tones, 900, size=11)
 f.text(W / 2, 370, "售价", 12, MUTED)
-ask(f, 392, "售价 15 元、卖 75 件时收入最多，1125 元；涨得太多，卖得太少，收入反而下降。", tag="结论")
+ask(f, 392, "假设需求规律成立，售价15元时收入最多，为1125元。", tag="结论")
 f.save()
 
 # ---- L6 ----
