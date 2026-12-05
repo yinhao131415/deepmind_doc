@@ -556,7 +556,7 @@ for r, (a, b, c_, tone) in enumerate(rowsd):
 f.add(f'<path d="M{X + cw0 + 2 * cw + 4},{Y + rh + 2} h8 v{3 * rh - 8} h-8" fill="none" stroke="{MUTED}" stroke-width="1.5"/>')
 f.text(X + cw0 + 2 * cw + 18, Y + 2.5 * rh + 4, "三个条件一样", 13, MUTED, "start")
 f.text(X + cw0 + 2 * cw + 10, Y + 4 * rh + 24, "← 只差这一个", 13, T["red"][0], "start", bold=True)
-ask(f, Y + 5 * rh + 14, "一周后两盆不一样，差别才能归到光照上。", tag="为什么")
+ask(f, Y + 5 * rh + 14, "多盆重复比较，差异稳定才更支持光照的影响。", tag="为什么")
 f.save()
 
 print("done")

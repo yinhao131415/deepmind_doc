@@ -3,7 +3,7 @@
 <defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#94A3B8"/></marker></defs>
 <rect x="0.5" y="0.5" width="799" height="289" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
 <text x="32" y="44" font-size="20" font-weight="700" fill="#1F2937">长方形点阵的规律</text>
-<text x="32" y="70" font-size="14" fill="#6B7280">第 1 组 1 行 3 列，第 2 组 2 行 4 列，第 3 组 3 行 5 列……</text>
+<text x="32" y="70" font-size="14" fill="#6B7280">每增加一组，行数与列数各增加 1（每行点数相同）</text>
 <circle cx="60.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
 <circle cx="82.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
 <circle cx="104.0" cy="112.0" r="6" fill="#2F5FC4" stroke="#2F5FC4" stroke-width="1.5"/>
