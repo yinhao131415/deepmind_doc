@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>听力理解中的关键信息</title>
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="38" font-size="21" font-weight="700" fill="#1F2937">听力理解中的关键信息</text>
+<rect x="32" y="62" width="736" height="53" rx="7" fill="#EEF3FC" stroke="#2F5FC4"/>
+<text x="48" y="83" font-size="17" font-weight="600" fill="#1F2937">Our club meets ...</text>
+<text x="48" y="104" font-size="14" fill="#2F5FC4">先听活动与场景</text>
+<rect x="32" y="122" width="736" height="53" rx="7" fill="#F2EEFB" stroke="#6B4FBF"/>
+<text x="48" y="143" font-size="17" font-weight="600" fill="#1F2937">not on Tuesday, but on Thursday</text>
+<text x="48" y="164" font-size="14" fill="#6B4FBF">听清否定与转折</text>
+<rect x="32" y="182" width="736" height="53" rx="7" fill="#FBF3E4" stroke="#B26F12"/>
+<text x="48" y="203" font-size="17" font-weight="600" fill="#1F2937">at four thirty, in Room 205</text>
+<text x="48" y="224" font-size="14" fill="#B26F12">记录时间和地点</text>
+<rect x="32" y="242" width="736" height="53" rx="7" fill="#EAF6EF" stroke="#23845A"/>
+<text x="48" y="263" font-size="17" font-weight="600" fill="#1F2937">Do you mean Thursday?</text>
+<text x="48" y="284" font-size="14" fill="#23845A">不确定时确认</text>
+<text x="32" y="322" font-size="14" fill="#475569">图中例句为方法示意；真实听力需从声音获得信息。</text>
+</svg>

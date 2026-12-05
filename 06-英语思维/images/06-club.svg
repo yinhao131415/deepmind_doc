@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>社团选择：兴趣、时间与目标</title>
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="38" font-size="21" font-weight="700" fill="#1F2937">社团选择：兴趣、时间与目标</text>
+<rect x="32" y="62" width="736" height="53" rx="7" fill="#EEF3FC" stroke="#2F5FC4"/>
+<text x="48" y="83" font-size="17" font-weight="600" fill="#1F2937">Lily likes science and music.</text>
+<text x="48" y="104" font-size="14" fill="#2F5FC4">已知兴趣</text>
+<rect x="32" y="122" width="736" height="53" rx="7" fill="#F2EEFB" stroke="#6B4FBF"/>
+<text x="48" y="143" font-size="17" font-weight="600" fill="#1F2937">She is free on Wednesday.</text>
+<text x="48" y="164" font-size="14" fill="#6B4FBF">时间条件</text>
+<rect x="32" y="182" width="736" height="53" rx="7" fill="#FBF3E4" stroke="#B26F12"/>
+<text x="48" y="203" font-size="17" font-weight="600" fill="#1F2937">The science club meets on Wednesday.</text>
+<text x="48" y="224" font-size="14" fill="#B26F12">条件匹配</text>
+<rect x="32" y="242" width="736" height="53" rx="7" fill="#EAF6EF" stroke="#23845A"/>
+<text x="48" y="263" font-size="17" font-weight="600" fill="#1F2937">I think the science club is a good choice.</text>
+<text x="48" y="284" font-size="14" fill="#23845A">有依据的建议，仍需确认细节</text>
+<text x="32" y="322" font-size="14" fill="#475569">推荐并非唯一答案；需要考虑尚未提供的报名与活动信息。</text>
+</svg>
