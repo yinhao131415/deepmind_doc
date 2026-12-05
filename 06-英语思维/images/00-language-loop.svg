@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>语言理解与实际使用相互促进</title>
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="38" font-size="21" font-weight="700" fill="#1F2937">语言理解与实际使用相互促进</text>
+<rect x="32" y="62" width="736" height="53" rx="7" fill="#EEF3FC" stroke="#2F5FC4"/>
+<text x="48" y="83" font-size="17" font-weight="600" fill="#1F2937">听到或读到语言</text>
+<text x="48" y="104" font-size="14" fill="#2F5FC4">语言输入：词义、结构、语境</text>
+<rect x="32" y="122" width="736" height="53" rx="7" fill="#F2EEFB" stroke="#6B4FBF"/>
+<text x="48" y="143" font-size="17" font-weight="600" fill="#1F2937">理解意义与关系</text>
+<text x="48" y="164" font-size="14" fill="#6B4FBF">结合已有知识，核对信息</text>
+<rect x="32" y="182" width="736" height="53" rx="7" fill="#FBF3E4" stroke="#B26F12"/>
+<text x="48" y="203" font-size="17" font-weight="600" fill="#1F2937">尝试表达与主动提取</text>
+<text x="48" y="224" font-size="14" fill="#B26F12">根据实际目的组织语言</text>
+<rect x="32" y="242" width="736" height="53" rx="7" fill="#EAF6EF" stroke="#23845A"/>
+<text x="48" y="263" font-size="17" font-weight="600" fill="#1F2937">反馈与修正</text>
+<text x="48" y="284" font-size="14" fill="#23845A">发现缺口，回到理解或继续使用</text>
+<text x="32" y="322" font-size="14" fill="#475569">可从任一真实任务进入，不是固定四步学习流程。</text>
+</svg>

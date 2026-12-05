@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>理解随新文本信息不断修正</title>
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#FFFFFF" stroke="#DCE1E8"/>
+<text x="32" y="38" font-size="21" font-weight="700" fill="#1F2937">理解随新文本信息不断修正</text>
+<rect x="32" y="62" width="736" height="53" rx="7" fill="#EEF3FC" stroke="#2F5FC4"/>
+<text x="48" y="83" font-size="17" font-weight="600" fill="#1F2937">The town wants more visitors.</text>
+<text x="48" y="104" font-size="14" fill="#2F5FC4">初步理解：希望吸引游客</text>
+<rect x="32" y="122" width="736" height="53" rx="7" fill="#F2EEFB" stroke="#6B4FBF"/>
+<text x="48" y="143" font-size="17" font-weight="600" fill="#1F2937">However, some residents worry about noise.</text>
+<text x="48" y="164" font-size="14" fill="#6B4FBF">加入居民的顾虑</text>
+<rect x="32" y="182" width="736" height="53" rx="7" fill="#FBF3E4" stroke="#B26F12"/>
+<text x="48" y="203" font-size="17" font-weight="600" fill="#1F2937">A plan to limit visitor numbers</text>
+<text x="48" y="224" font-size="14" fill="#B26F12">若后文提出限流，补充解决方案</text>
+<rect x="32" y="242" width="736" height="53" rx="7" fill="#EAF6EF" stroke="#23845A"/>
+<text x="48" y="263" font-size="17" font-weight="600" fill="#1F2937">Tourism and local residents' needs</text>
+<text x="48" y="284" font-size="14" fill="#23845A">可能的整体主线，须核对全文</text>
+<text x="32" y="322" font-size="14" fill="#475569">后文可能改变理解；不要让初步印象替代证据。</text>
+</svg>
